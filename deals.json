@@ -14075,7 +14075,7 @@
     "category": "의류/잡화",
     "category_bucket": "패션",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "메종미네드",
@@ -14111,7 +14111,7 @@
     "category": "식품/건강",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "병아리콩",
@@ -14147,7 +14147,7 @@
     "category": "가전/가구",
     "category_bucket": "전자",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "오엘라",
@@ -14184,7 +14184,7 @@
     "category": "먹거리",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "신대장떡볶이",
@@ -14219,7 +14219,7 @@
     "category": "의류",
     "category_bucket": "패션",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "아디다스",
@@ -41645,7 +41645,7 @@
     "source_site": "ppomppu",
     "category": "기타",
     "category_bucket": "식품",
-    "is_end": false,
+    "is_end": true,
     "is_expired": true,
     "coupon_urls": [],
     "tags": [
