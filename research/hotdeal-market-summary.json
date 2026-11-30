@@ -17,12 +17,12 @@
     "comparison_baseline": "수집 시점에 같은 상품 후보로 자동 매칭한 네이버 쇼핑 비교가"
   },
   "metrics": {
-    "active_verified_deals": 315,
+    "active_verified_deals": 314,
     "strict_comparable_deals": 163,
     "median_savings_krw": 7210,
     "median_discount_percent": 24.6,
     "shipping_known_deals": 163,
-    "shipping_unknown_deals": 152,
+    "shipping_unknown_deals": 151,
     "coupang_deals": 39,
     "coupang_share_percent": 12.4,
     "identified_marketplace_labels": 41,
@@ -32,12 +32,12 @@
     {
       "name": "전자",
       "count": 63,
-      "share_percent": 20.0
+      "share_percent": 20.1
     },
     {
       "name": "식품",
       "count": 134,
-      "share_percent": 42.5
+      "share_percent": 42.7
     },
     {
       "name": "생활",
@@ -46,8 +46,8 @@
     },
     {
       "name": "패션",
-      "count": 81,
-      "share_percent": 25.7
+      "count": 80,
+      "share_percent": 25.5
     },
     {
       "name": "기타",
@@ -59,7 +59,7 @@
     {
       "name": "네이버 스마트스토어",
       "count": 52,
-      "share_percent": 16.5
+      "share_percent": 16.6
     },
     {
       "name": "무신사",
@@ -67,14 +67,14 @@
       "share_percent": 14.6
     },
     {
-      "name": "롯데ON",
+      "name": "쿠팡",
       "count": 39,
       "share_percent": 12.4
     },
     {
-      "name": "쿠팡",
-      "count": 39,
-      "share_percent": 12.4
+      "name": "롯데ON",
+      "count": 38,
+      "share_percent": 12.1
     },
     {
       "name": "11번가",
@@ -119,29 +119,29 @@
     {
       "name": "기타 판매처",
       "count": 42,
-      "share_percent": 13.3
+      "share_percent": 13.4
     }
   ],
   "source_communities": [
     {
       "name": "뽐뿌",
       "count": 174,
-      "share_percent": 55.2
+      "share_percent": 55.4
     },
     {
       "name": "에펨코리아",
-      "count": 76,
-      "share_percent": 24.1
+      "count": 75,
+      "share_percent": 23.9
     },
     {
       "name": "아카라이브",
       "count": 47,
-      "share_percent": 14.9
+      "share_percent": 15.0
     },
     {
       "name": "퀘이사존",
       "count": 14,
-      "share_percent": 4.4
+      "share_percent": 4.5
     },
     {
       "name": "루리웹",
