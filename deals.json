@@ -1,5 +1,42 @@
 [
   {
+    "deal_id": "0868052176ab",
+    "title": "크리넥스 데코 앤 소프트 화장지 3겹, 37m, 24개입, 1개",
+    "deal_total": 16910,
+    "shipping_known": false,
+    "shipping_fee": null,
+    "lprice": 26990,
+    "gap": 10080,
+    "mall_name": "네이버",
+    "buy_url": "https://link.coupang.com/a/i613hpOntI",
+    "source_url": "https://arca.live/b/hotdeal/190805642",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_6147421/61474216313.20260922235408.jpg?type=f300",
+    "created_iso": "2026-11-30T22:27:37.317991+00:00",
+    "naver_url": "https://search.shopping.naver.com/catalog/61474216313",
+    "naver_product_id": "61474216313",
+    "buy_url_orig": "https://www.coupang.com/vp/products/307020051?itemId=20484538120&vendorItemId=5375350783",
+    "price_label": "16,910원",
+    "discount_guide": "1. 24% 할인 적용가 16,910원 (정상가 22,320원, 10m당 190원)\n2. 와우할인 5,410원 추가 적용",
+    "product_summary": "유한킴벌리 크리넥스 데코 앤 소프트 3겹 화장지입니다.\n길이 37m 24롤 구성으로, 자사 25m 3겹 제품 대비 1.5배 더 오래 쓰는 메가롤입니다.\n무형광 100% 천연펄프에 천연코튼을 함유해 부드럽게 마무리했으며, 은은한 부케향이 더해졌습니다.\n기존 제품보다 더 도톰한 +14% 두께로 FSC 인증 펄프를 사용했습니다.",
+    "source_site": "arca",
+    "category": "생활용품",
+    "category_bucket": "생활",
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [],
+    "tags": [
+      "크리넥스",
+      "kleenex",
+      "유한킴벌리",
+      "화장지",
+      "데코앤소프트",
+      "3겹화장지",
+      "두루마리휴지",
+      "메가롤",
+      "천연코튼"
+    ]
+  },
+  {
     "deal_id": "c10a3c55ef59",
     "title": "삼성전자 갤럭시 버즈4 프로 블루투스 이어폰 라틴 아메리칸 버전",
     "deal_total": 178150,
@@ -14258,7 +14295,7 @@
     "source_site": "ruliweb",
     "category": "게임H/W",
     "category_bucket": "전자",
-    "is_end": false,
+    "is_end": true,
     "is_expired": true,
     "coupon_urls": [
       "https://brand.naver.com/playshop/products/9979302382?tr=oyp"
