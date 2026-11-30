@@ -1,5 +1,32 @@
 [
   {
+    "deal_id": "f890b957f3a4",
+    "title": "[CJ온스타일] 디스커버리 올튼 하이넥 퍼텍스 퀀텀 다운 숏패딩 (삼카 121,810원/무배)",
+    "deal_total": 121810,
+    "shipping_known": true,
+    "shipping_fee": 0,
+    "lprice": 129170,
+    "gap": 7360,
+    "mall_name": "네이버",
+    "buy_url": "https://cjon.style/30q1tStdWb",
+    "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&&no=752924",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_5717353/57173539178.20251012041136.jpg?type=f300",
+    "created_iso": "2026-11-30T13:58:26.598826+00:00",
+    "naver_url": "https://search.shopping.naver.com/catalog/57173539178",
+    "naver_product_id": "57173539178",
+    "buy_url_orig": "",
+    "price_label": "",
+    "discount_guide": null,
+    "product_summary": null,
+    "source_site": "ppomppu",
+    "category": "의류/잡화",
+    "category_bucket": null,
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [],
+    "tags": []
+  },
+  {
     "deal_id": "2a4fc2a6961d",
     "title": "[LG] 역대가 LG 울트라기어 게이밍모니터G6QHD 32G650B (398,000 / 무료 ) (카카오페이 370,140원 / 무료)",
     "deal_total": 370140,
@@ -12106,7 +12133,7 @@
     "category": "의류/잡화",
     "category_bucket": "패션",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "무신사",
@@ -12142,7 +12169,7 @@
     "category": "생활용품",
     "category_bucket": "생활",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "스너글",
@@ -12178,7 +12205,7 @@
     "category": "의류/잡화",
     "category_bucket": "패션",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "빠니깔레",
@@ -12214,7 +12241,7 @@
     "category": "식품/건강",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "반디품은사과즙",
@@ -12250,7 +12277,7 @@
     "category": "의류/잡화",
     "category_bucket": "패션",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "내셔널지오그래픽키즈",
@@ -12287,7 +12314,7 @@
     "category": "기타",
     "category_bucket": "전자",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "맥세이프 보조배터리",
@@ -12324,7 +12351,7 @@
     "category": "식품",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "우거지갈비탕",
@@ -12361,7 +12388,7 @@
     "category": "생활용품",
     "category_bucket": "생활",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "유한양행",
