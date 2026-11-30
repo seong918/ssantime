@@ -1,5 +1,40 @@
 [
   {
+    "deal_id": "f8cf8bbfe6bf",
+    "title": "[지마켓] 뚜레쥬르 홀리데이 스트로베리 퀸 (28,880원) (무료)",
+    "deal_total": 28880,
+    "shipping_known": true,
+    "shipping_fee": 0,
+    "lprice": 38000,
+    "gap": 9120,
+    "mall_name": "네이버",
+    "buy_url": "https://bitl.bz/api@82C06Oz5",
+    "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&&no=752977",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_5808607/58086072749.20251210115603.jpg?type=f300",
+    "created_iso": "2026-11-30T23:48:31.972146+00:00",
+    "naver_url": "https://search.shopping.naver.com/catalog/58086072749",
+    "naver_product_id": "58086072749",
+    "buy_url_orig": "https://link.gmarket.co.kr/Fx4VU6GDv",
+    "price_label": "",
+    "discount_guide": "1. 판매자 상품할인 7,980원 적용\n2. G마켓 쿠폰 중 'G마켓 상품할인' 1,140원 적용\n3. 또는 '[월첫세일] 1천원 이상 1% 최대 1,000원' 쿠폰(1,000원 이상 구매시 최대 1,000원, ~12/01)\n※ 상품가격 38,000원 - 할인금액 9,120원 = 총 상품금액 28,880원",
+    "product_summary": "뚜레쥬르 홀리데이 스트로베리 퀸 케이크입니다.\n흰 생크림 위에 딸기를 올리고 'Holiday Queen' 토퍼로 장식한 홀리데이 케이크입니다.\n지마켓에서 구매 가능한 e쿠폰 상품입니다.",
+    "source_site": "ppomppu",
+    "category": "식품/건강",
+    "category_bucket": "식품",
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [],
+    "tags": [
+      "뚜레쥬르",
+      "홀리데이 스트로베리 퀸",
+      "딸기케이크",
+      "생크림케이크",
+      "크리스마스케이크",
+      "케이크",
+      "e쿠폰"
+    ]
+  },
+  {
     "deal_id": "0868052176ab",
     "title": "크리넥스 데코 앤 소프트 화장지 3겹, 37m, 24개입, 1개",
     "deal_total": 16910,
@@ -58,7 +93,7 @@
     "source_site": "fmkorea",
     "category": "가전제품",
     "category_bucket": "전자",
-    "is_end": false,
+    "is_end": true,
     "is_expired": false,
     "coupon_urls": [],
     "tags": [
@@ -12127,7 +12162,7 @@
     "category": "SW/게임",
     "category_bucket": "전자",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "콜 오브 듀티",
@@ -12164,7 +12199,7 @@
     "category": "먹거리",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "다이마타이즈",
