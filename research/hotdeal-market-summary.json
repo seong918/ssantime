@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "dataset_name": "싼타임 현재 활성 온라인 핫딜 가격 비교 스냅샷",
   "canonical_url": "https://ssantime.com/research/",
-  "snapshot_updated_at": "2026-12-01T13:22:18.004049+00:00",
+  "snapshot_updated_at": "2026-12-01T14:38:05.716374+00:00",
   "active_record_span": {
-    "from": "2026-11-24T13:46:07.615962+00:00",
-    "to": "2026-12-01T13:22:18.004049+00:00",
+    "from": "2026-11-24T14:38:50.201226+00:00",
+    "to": "2026-12-01T14:38:05.716374+00:00",
     "from_date_kst": "2026-11-24",
     "to_date_kst": "2026-12-01",
     "retention_policy_days": 7
@@ -18,13 +18,13 @@
   },
   "metrics": {
     "active_verified_deals": 337,
-    "strict_comparable_deals": 183,
-    "median_savings_krw": 6750,
+    "strict_comparable_deals": 182,
+    "median_savings_krw": 6685,
     "median_discount_percent": 24.7,
-    "shipping_known_deals": 183,
-    "shipping_unknown_deals": 154,
-    "coupang_deals": 41,
-    "coupang_share_percent": 12.2,
+    "shipping_known_deals": 182,
+    "shipping_unknown_deals": 155,
+    "coupang_deals": 42,
+    "coupang_share_percent": 12.5,
     "identified_marketplace_labels": 46,
     "marketplace_unknown_deals": 0
   },
@@ -41,8 +41,8 @@
     },
     {
       "name": "생활",
-      "count": 37,
-      "share_percent": 11.0
+      "count": 36,
+      "share_percent": 10.7
     },
     {
       "name": "패션",
@@ -51,8 +51,8 @@
     },
     {
       "name": "기타",
-      "count": 6,
-      "share_percent": 1.8
+      "count": 7,
+      "share_percent": 2.1
     }
   ],
   "marketplaces": [
@@ -73,8 +73,8 @@
     },
     {
       "name": "쿠팡",
-      "count": 41,
-      "share_percent": 12.2
+      "count": 42,
+      "share_percent": 12.5
     },
     {
       "name": "11번가",
@@ -118,15 +118,15 @@
     },
     {
       "name": "기타 판매처",
-      "count": 46,
-      "share_percent": 13.6
+      "count": 45,
+      "share_percent": 13.4
     }
   ],
   "source_communities": [
     {
       "name": "뽐뿌",
-      "count": 190,
-      "share_percent": 56.4
+      "count": 189,
+      "share_percent": 56.1
     },
     {
       "name": "에펨코리아",
@@ -135,8 +135,8 @@
     },
     {
       "name": "아카라이브",
-      "count": 48,
-      "share_percent": 14.2
+      "count": 49,
+      "share_percent": 14.5
     },
     {
       "name": "퀘이사존",
