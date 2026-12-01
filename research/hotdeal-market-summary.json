@@ -17,11 +17,11 @@
     "comparison_baseline": "수집 시점에 같은 상품 후보로 자동 매칭한 네이버 쇼핑 비교가"
   },
   "metrics": {
-    "active_verified_deals": 334,
-    "strict_comparable_deals": 180,
-    "median_savings_krw": 6740,
+    "active_verified_deals": 333,
+    "strict_comparable_deals": 179,
+    "median_savings_krw": 6750,
     "median_discount_percent": 24.7,
-    "shipping_known_deals": 180,
+    "shipping_known_deals": 179,
     "shipping_unknown_deals": 154,
     "coupang_deals": 42,
     "coupang_share_percent": 12.6,
@@ -36,8 +36,8 @@
     },
     {
       "name": "식품",
-      "count": 146,
-      "share_percent": 43.7
+      "count": 145,
+      "share_percent": 43.5
     },
     {
       "name": "생활",
@@ -58,8 +58,8 @@
   "marketplaces": [
     {
       "name": "네이버 스마트스토어",
-      "count": 54,
-      "share_percent": 16.2
+      "count": 53,
+      "share_percent": 15.9
     },
     {
       "name": "롯데ON",
@@ -125,8 +125,8 @@
   "source_communities": [
     {
       "name": "뽐뿌",
-      "count": 187,
-      "share_percent": 56.0
+      "count": 186,
+      "share_percent": 55.9
     },
     {
       "name": "에펨코리아",
