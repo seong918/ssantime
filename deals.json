@@ -1,5 +1,43 @@
 [
   {
+    "deal_id": "ec87edd306dc",
+    "title": "[네이버] 멤버십 농심 신라면 선물용 120g 20입 (11,950원/무...",
+    "deal_total": 11950,
+    "shipping_known": false,
+    "shipping_fee": null,
+    "lprice": 18910,
+    "gap": 6960,
+    "mall_name": null,
+    "buy_url": "https://m.brand.naver.com/nongshim/products/13844422684",
+    "source_url": "https://bbs.ruliweb.com/market/board/1020/read/109538",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_6149228/61492286341.jpg?type=f300",
+    "created_iso": "2026-12-01T21:42:28.749052+00:00",
+    "naver_url": null,
+    "naver_product_id": "61492286341",
+    "buy_url_orig": "",
+    "price_label": "",
+    "discount_guide": "1. 네이버 멤버십 쿠폰 적용 시 16,610원 → 11,950원 멤버십쿠폰가\n2. 멤버십 최대 적립 포인트 1,583원\n3. 네이버 현대카드 Ed3 결제 시 최대 15% 포인트 적립\n4. 행사카드 결제 시 최대 50,000원 추가 할인\n※ 무료배송",
+    "product_summary": "농심 신라면 선물용 봉지라면입니다.\n120g 1봉 기준 20개입으로 구성되어 있습니다.\n원산지는 상세설명에 표시됩니다.",
+    "source_site": "ruliweb",
+    "category": "게임S/W",
+    "category_bucket": "식품",
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [
+      "https://shopping.naver.com/festa/onsale/699ceb9398f1530c6f40ef49"
+    ],
+    "tags": [
+      "농심",
+      "신라면",
+      "봉지라면",
+      "라면",
+      "인스턴트라면",
+      "선물용",
+      "신라면120g",
+      "20개입"
+    ]
+  },
+  {
     "deal_id": "626ea345dd6d",
     "title": "밀카요거트 12개",
     "deal_total": 24340,
@@ -21,7 +59,7 @@
     "source_site": "fmkorea",
     "category": "먹거리",
     "category_bucket": "식품",
-    "is_end": false,
+    "is_end": true,
     "is_expired": false,
     "coupon_urls": [],
     "tags": [
