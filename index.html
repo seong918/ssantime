@@ -48,7 +48,7 @@
     </div>
     <p class="lead">네이버보다 <b class="lead-em">싼</b> 핫딜만</p>
     <p class="lead-sub">네이버 최저가와 비교해 <b>더 싼 것</b>만 골라드려요.</p>
-    <p class="updated">지금 네이버보다 싼 딜 <span class="deal-count" id="deal-count">329개</span>를 엄선했어요 · <time id="updated-at" datetime="2026-12-01T05:17:31.599518+00:00" data-now>최근 딜 2026.12.01 05:17 등록</time></p>
+    <p class="updated">지금 네이버보다 싼 딜 <span class="deal-count" id="deal-count">333개</span>를 엄선했어요 · <time id="updated-at" datetime="2026-12-01T06:42:09.688052+00:00" data-now>최근 딜 2026.12.01 06:42 등록</time></p>
     <p class="time-note">⏱ 핫딜은 시점에 따라 가격·재고가 빠르게 바뀌거나 마감될 수 있어요.</p>
     <div id="home-banner">
     <div class="push-wrap push-wrap--index" data-push-wrap>
@@ -65,7 +65,7 @@
       <input class="search-input" id="search" type="search" inputmode="search" autocomplete="off" list="search-terms" placeholder="상품·판매몰 검색" aria-label="딜 검색">
       <button class="search-clear" id="search-clear" type="button" aria-label="검색어 지우기" hidden>×</button>
     </div>
-    <datalist id="search-terms"><option value="운동화"><option value="스니커즈"><option value="아디다스"><option value="러닝화"><option value="삼겹살"><option value="adidas"><option value="돼지고기"><option value="간편식"><option value="패딩"><option value="과자"><option value="구이용"><option value="한우"></datalist>
+    <datalist id="search-terms"><option value="운동화"><option value="스니커즈"><option value="아디다스"><option value="러닝화"><option value="삼겹살"><option value="간편식"><option value="adidas"><option value="패딩"><option value="돼지고기"><option value="과자"><option value="구이용"><option value="수산물"></datalist>
     <div class="search-sug" id="search-sug" hidden></div>
     <div class="sort-row">
       <div class="sort-seg" role="tablist" aria-label="정렬">
@@ -80,28 +80,196 @@
     </div>
     <div class="chips" role="group" aria-label="카테고리 필터">
       <a class="chip chip--active" href="./" data-cat-chip="" aria-current="true">전체</a>
-      <a class="chip" href="category/food.html" data-cat-chip="식품">식품<span class="chip-n">148</span></a>
-      <a class="chip" href="category/fashion.html" data-cat-chip="패션">패션<span class="chip-n">78</span></a>
-      <a class="chip" href="category/digital.html" data-cat-chip="전자">전자<span class="chip-n">63</span></a>
-      <a class="chip" href="category/living.html" data-cat-chip="생활">생활<span class="chip-n">34</span></a>
+      <a class="chip" href="category/food.html" data-cat-chip="식품">식품<span class="chip-n">151</span></a>
+      <a class="chip" href="category/fashion.html" data-cat-chip="패션">패션<span class="chip-n">79</span></a>
+      <a class="chip" href="category/digital.html" data-cat-chip="전자">전자<span class="chip-n">62</span></a>
+      <a class="chip" href="category/living.html" data-cat-chip="생활">생활<span class="chip-n">35</span></a>
       <a class="chip" href="category/etc.html" data-cat-chip="기타">기타<span class="chip-n">6</span></a>
     </div>
     <div class="chips" role="group" aria-label="판매몰 필터">
       <button class="chip chip--active" type="button" data-mall-chip="" aria-pressed="true">전체</button>
-      <button class="chip" type="button" data-mall-chip="네이버 스마트스토어" aria-pressed="false">네이버 스마트스토어<span class="chip-n">56</span></button>
-      <button class="chip" type="button" data-mall-chip="롯데ON" aria-pressed="false">롯데ON<span class="chip-n">43</span></button>
-      <button class="chip" type="button" data-mall-chip="무신사" aria-pressed="false">무신사<span class="chip-n">42</span></button>
-      <button class="chip" type="button" data-mall-chip="쿠팡" aria-pressed="false">쿠팡<span class="chip-n">42</span></button>
-      <button class="chip" type="button" data-mall-chip="G마켓" aria-pressed="false">G마켓<span class="chip-n">24</span></button>
-      <button class="chip" type="button" data-mall-chip="11번가" aria-pressed="false">11번가<span class="chip-n">23</span></button>
+      <button class="chip" type="button" data-mall-chip="네이버 스마트스토어" aria-pressed="false">네이버 스마트스토어<span class="chip-n">55</span></button>
+      <button class="chip" type="button" data-mall-chip="롯데ON" aria-pressed="false">롯데ON<span class="chip-n">44</span></button>
+      <button class="chip" type="button" data-mall-chip="무신사" aria-pressed="false">무신사<span class="chip-n">43</span></button>
+      <button class="chip" type="button" data-mall-chip="쿠팡" aria-pressed="false">쿠팡<span class="chip-n">41</span></button>
+      <button class="chip" type="button" data-mall-chip="G마켓" aria-pressed="false">G마켓<span class="chip-n">25</span></button>
+      <button class="chip" type="button" data-mall-chip="11번가" aria-pressed="false">11번가<span class="chip-n">24</span></button>
     </div>
   </div>
   <ul class="deal-grid" id="deal-grid">
+    <li class="card" data-pct="32" data-price="11500" data-gap="5430" data-ts="2026-12-01T06:42:09.688052+00:00" data-mall="11번가" data-category="식품" data-title="[11번가] 해남 호박고구마 특상 농할쿠폰가 5kg (11,500원/무료) [11번가]해남호박고구마특상농할쿠폰가5kg(11,500원/무료) ㅂㄱㅎㄴㅎㅂㄱㄱㅁㅌㅅㄴㅎㅋㅍㄱㅇㅁㄹ" data-search="[11번가] 해남 호박고구마 특상 농할쿠폰가 5kg (11,500원/무료) 11번가 호박고구마 해남 고구마 꿀고구마 호풍미고구마 고구마 햇고구마 5kg 특상 [11번가]해남호박고구마특상농할쿠폰가5kg(11,500원/무료)11번가호박고구마해남고구마꿀고구마호풍미고구마고구마햇고구마5kg특상 ㅂㄱㅎㄴㅎㅂㄱㄱㅁㅌㅅㄴㅎㅋㅍㄱㅇㅁㄹㅂㄱㅎㅂㄱㄱㅁㅎㄴㄱㄱㅁㄲㄱㄱㅁㅎㅍㅁㄱㄱㅁㄱㄱㅁㅎㄱㄱㅁㅌㅅ" data-id="546f8382acdc">
+      <button class="fav-btn" type="button" hidden data-fav="546f8382acdc" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
+      <a class="card-link" href="https://ssantime.com/deals/546f8382acdc.html">
+        <div class="thumb-wrap">
+        <img class="thumb" src="https://ssantime.com/img/546f8382acdc.jpg" alt="해남 호박고구마 특상 농할쿠폰가 5kg" fetchpriority="high" decoding="async" onerror="this.classList.add('thumb--broken');this.removeAttribute('src');">
+        <span class="card-badge" aria-label="네이버 최저가 대비 32% 저렴">32%<span class="off">↓</span></span>
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">해남 호박고구마 특상 농할쿠폰가 5kg</h2>
+          <div class="card-prices">
+          <div class="card-deal">11,500<span class="won">원</span></div>
+          <div class="card-save"><span class="save-basis">네이버 최저가보다</span><b>−5,430원</b></div>
+          <div class="card-lprice">네이버 <s>16,930</s>원</div>
+          </div>
+          <div class="card-foot">
+            <span class="card-mall card-mall--sell">11번가</span>
+            <time class="card-ago" datetime="2026-12-01T06:42:09.688052+00:00" data-ago="2026-12-01T06:42:09.688052+00:00">12-01</time>
+          </div>
+        </div>
+      </a>
+    </li>
+    <li class="card" data-pct="13" data-price="120170" data-gap="18830" data-ts="2026-12-01T06:42:15.546932+00:00" data-mall="무신사" data-category="패션" data-title="[무신사] 브라운브레스키즈 리버시블 덕다운 점퍼 (120,170원/무배) [무신사]브라운브레스키즈리버시블덕다운점퍼(120,170원/무배) ㅁㅅㅅㅂㄹㅇㅂㄹㅅㅋㅈㄹㅂㅅㅂㄷㄷㅇㅈㅍㅇㅁㅂ" data-search="[무신사] 브라운브레스키즈 리버시블 덕다운 점퍼 (120,170원/무배) 무신사 브라운브레스 brown breath 리버시블 덕다운 다운점퍼 키즈 패딩 점퍼 아우터 리버서블패딩 [무신사]브라운브레스키즈리버시블덕다운점퍼(120,170원/무배)무신사브라운브레스brownbreath리버시블덕다운다운점퍼키즈패딩점퍼아우터리버서블패딩 ㅁㅅㅅㅂㄹㅇㅂㄹㅅㅋㅈㄹㅂㅅㅂㄷㄷㅇㅈㅍㅇㅁㅂㅁㅅㅅㅂㄹㅇㅂㄹㅅㄹㅂㅅㅂㄷㄷㅇㄷㅇㅈㅍㅋㅈㅍㄷㅈㅍㅇㅇㅌㄹㅂㅅㅂㅍㄷ" data-id="94698c92c3e6">
+      <button class="fav-btn" type="button" hidden data-fav="94698c92c3e6" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
+      <a class="card-link" href="https://ssantime.com/deals/94698c92c3e6.html">
+        <div class="thumb-wrap">
+        <img class="thumb" src="https://ssantime.com/img/94698c92c3e6.jpg" alt="브라운브레스키즈 리버시블 덕다운 점퍼" decoding="async" onerror="this.classList.add('thumb--broken');this.removeAttribute('src');">
+        <span class="card-badge card-badge--soft" aria-label="네이버 최저가 대비 13% 저렴">13%<span class="off">↓</span></span>
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">브라운브레스키즈 리버시블 덕다운 점퍼</h2>
+          <div class="card-prices">
+          <div class="card-deal">120,170<span class="won">원</span></div>
+          <div class="card-save"><span class="save-basis">네이버 최저가보다</span><b>−18,830원</b></div>
+          <div class="card-lprice">네이버 <s>139,000</s>원</div>
+          </div>
+          <div class="card-foot">
+            <span class="card-mall card-mall--sell">무신사</span>
+            <time class="card-ago" datetime="2026-12-01T06:42:15.546932+00:00" data-ago="2026-12-01T06:42:15.546932+00:00">12-01</time>
+          </div>
+        </div>
+      </a>
+    </li>
+    <li class="card" data-pct="20" data-price="36140" data-gap="9220" data-ts="2026-12-01T06:42:19.511540+00:00" data-mall="무신사" data-category="패션" data-title="[무신사] 무신사스탠다드 속기모 벨티드 유틸리티 팬츠 (36,140원/무료) [무신사]무신사스탠다드속기모벨티드유틸리티팬츠(36,140원/무료) ㅁㅅㅅㅁㅅㅅㅅㅌㄷㄷㅅㄱㅁㅂㅌㄷㅇㅌㄹㅌㅍㅊㅇㅁㄹ" data-search="[무신사] 무신사스탠다드 속기모 벨티드 유틸리티 팬츠 (36,140원/무료) 무신사 무신사스탠다드 무신사 유틸리티팬츠 기모팬츠 속기모 벨티드팬츠 겨울바지 남성바지 [무신사]무신사스탠다드속기모벨티드유틸리티팬츠(36,140원/무료)무신사무신사스탠다드무신사유틸리티팬츠기모팬츠속기모벨티드팬츠겨울바지남성바지 ㅁㅅㅅㅁㅅㅅㅅㅌㄷㄷㅅㄱㅁㅂㅌㄷㅇㅌㄹㅌㅍㅊㅇㅁㄹㅁㅅㅅㅁㅅㅅㅅㅌㄷㄷㅁㅅㅅㅇㅌㄹㅌㅍㅊㄱㅁㅍㅊㅅㄱㅁㅂㅌㄷㅍㅊㄱㅇㅂㅈㄴㅅㅂㅈ" data-id="4f2a8d3b84d9">
+      <button class="fav-btn" type="button" hidden data-fav="4f2a8d3b84d9" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
+      <a class="card-link" href="https://ssantime.com/deals/4f2a8d3b84d9.html">
+        <div class="thumb-wrap">
+        <img class="thumb" src="https://ssantime.com/img/4f2a8d3b84d9.jpg" alt="무신사스탠다드 속기모 벨티드 유틸리티 팬츠" decoding="async" onerror="this.classList.add('thumb--broken');this.removeAttribute('src');">
+        <span class="card-badge" aria-label="네이버 최저가 대비 20% 저렴">20%<span class="off">↓</span></span>
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">무신사스탠다드 속기모 벨티드 유틸리티 팬츠</h2>
+          <div class="card-prices">
+          <div class="card-deal">36,140<span class="won">원</span></div>
+          <div class="card-save"><span class="save-basis">네이버 최저가보다</span><b>−9,220원</b></div>
+          <div class="card-lprice">네이버 <s>45,360</s>원</div>
+          </div>
+          <div class="card-foot">
+            <span class="card-mall card-mall--sell">무신사</span>
+            <time class="card-ago" datetime="2026-12-01T06:42:19.511540+00:00" data-ago="2026-12-01T06:42:19.511540+00:00">12-01</time>
+          </div>
+        </div>
+      </a>
+    </li>
+    <li class="card" data-pct="35" data-price="6790" data-gap="3710" data-ts="2026-12-01T06:42:35.131121+00:00" data-mall="home.gri…" data-category="식품" data-title="[그립] 고흥 홍가리비 1kg (12-18미)/ 추어탕 500g 3팩 (6,790원~/무료) [그립]고흥홍가리비1kg(12-18미)/추어탕500g3팩(6,790원~/무료) ㄱㄹㄱㅎㅎㄱㄹㅂㅁㅊㅇㅌㅍㅇㅁㄹ" data-search="[그립] 고흥 홍가리비 1kg (12-18미)/ 추어탕 500g 3팩 (6,790원~/무료) home.gri… 홍가리비 가리비 고흥 홍가리비 추어탕 남도식 추어탕 미꾸라지 생물 가리비 수산물 [그립]고흥홍가리비1kg(12-18미)/추어탕500g3팩(6,790원~/무료)home.gri…홍가리비가리비고흥홍가리비추어탕남도식추어탕미꾸라지생물가리비수산물 ㄱㄹㄱㅎㅎㄱㄹㅂㅁㅊㅇㅌㅍㅇㅁㄹㅎㄱㄹㅂㄱㄹㅂㄱㅎㅎㄱㄹㅂㅊㅇㅌㄴㄷㅅㅊㅇㅌㅁㄲㄹㅈㅅㅁㄱㄹㅂㅅㅅㅁ" data-id="c5712caf981b">
+      <button class="fav-btn" type="button" hidden data-fav="c5712caf981b" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
+      <a class="card-link" href="https://ssantime.com/deals/c5712caf981b.html">
+        <div class="thumb-wrap">
+        <img class="thumb" src="https://ssantime.com/img/c5712caf981b.jpg" alt="고흥 홍가리비 1kg (12-18미)/ 추어탕 500g 3팩" decoding="async" onerror="this.classList.add('thumb--broken');this.removeAttribute('src');">
+        <span class="card-badge" aria-label="네이버 최저가 대비 35% 저렴">35%<span class="off">↓</span></span>
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">고흥 홍가리비 1kg (12-18미)/ 추어탕 500g 3팩</h2>
+          <div class="card-prices">
+          <div class="card-deal">6,790<span class="won">원</span></div>
+          <div class="card-save"><span class="save-basis">네이버 최저가보다</span><b>−3,710원</b></div>
+          <div class="card-lprice">네이버 <s>10,500</s>원</div>
+          </div>
+          <div class="card-foot">
+            <span class="card-mall card-mall--sell">home.gri…</span>
+            <time class="card-ago" datetime="2026-12-01T06:42:35.131121+00:00" data-ago="2026-12-01T06:42:35.131121+00:00">12-01</time>
+          </div>
+        </div>
+      </a>
+    </li>
+    <li class="card" data-pct="30" data-price="11530" data-gap="5120" data-ts="2026-12-01T06:43:10.798483+00:00" data-mall="G마켓" data-category="식품" data-title="뚝배기불고기 500g 3팩 뚝배기불고기500g3팩 ㄸㅂㄱㅂㄱㄱㅍ" data-search="뚝배기불고기 500g 3팩 g마켓 뚝배기불고기 등심불고기 소노정 불고기 국내산 소고기 소등심 밀키트 간편식 뚝배기불고기500g3팩g마켓뚝배기불고기등심불고기소노정불고기국내산소고기소등심밀키트간편식 ㄸㅂㄱㅂㄱㄱㅍㅁㅋㄸㅂㄱㅂㄱㄱㄷㅅㅂㄱㄱㅅㄴㅈㅂㄱㄱㄱㄴㅅㅅㄱㄱㅅㄷㅅㅁㅋㅌㄱㅍㅅ" data-id="d993c9288712">
+      <button class="fav-btn" type="button" hidden data-fav="d993c9288712" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
+      <a class="card-link" href="https://ssantime.com/deals/d993c9288712.html">
+        <div class="thumb-wrap">
+        <img class="thumb" src="https://ssantime.com/img/d993c9288712.jpg" alt="뚝배기불고기 500g 3팩" loading="lazy" decoding="async" onerror="this.classList.add('thumb--broken');this.removeAttribute('src');">
+        <span class="card-badge" aria-label="네이버 최저가 대비 30% 저렴">30%<span class="off">↓</span></span>
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">뚝배기불고기 500g 3팩</h2>
+          <div class="card-prices">
+          <div class="card-deal">11,530<span class="won">원</span></div>
+          <div class="card-save"><span class="save-basis">네이버 최저가보다</span><b>−5,120원</b></div>
+          <div class="card-lprice">네이버 <s>16,650</s>원</div>
+          </div>
+          <div class="card-foot">
+            <span class="card-mall card-mall--sell">G마켓</span>
+            <time class="card-ago" datetime="2026-12-01T06:43:10.798483+00:00" data-ago="2026-12-01T06:43:10.798483+00:00">12-01</time>
+          </div>
+        </div>
+      </a>
+    </li>
+    <li class="card" data-pct="32" data-price="12020" data-gap="5880" data-ts="2026-12-01T06:43:49.206353+00:00" data-mall="11번가" data-category="식품" data-title="웅진 하늘보리 유/무라벨 랜덤 500ml 24개 웅진하늘보리유/무라벨랜덤500ml24개 ㅇㅈㅎㄴㅂㄹㅇㅁㄹㅂㄹㄷㄱ" data-search="웅진 하늘보리 유/무라벨 랜덤 500ml 24개 11번가 웅진 하늘보리 보리차 보리음료 무라벨 500ml 페트 차음료 음료 웅진하늘보리유/무라벨랜덤500ml24개11번가웅진하늘보리보리차보리음료무라벨500ml페트차음료음료 ㅇㅈㅎㄴㅂㄹㅇㅁㄹㅂㄹㄷㄱㅂㄱㅇㅈㅎㄴㅂㄹㅂㄹㅊㅂㄹㅇㄹㅁㄹㅂㅍㅌㅊㅇㄹㅇㄹ" data-id="2c3bde89b2d0">
+      <button class="fav-btn" type="button" hidden data-fav="2c3bde89b2d0" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
+      <a class="card-link" href="https://ssantime.com/deals/2c3bde89b2d0.html">
+        <div class="thumb-wrap">
+        <img class="thumb" src="https://ssantime.com/img/2c3bde89b2d0.jpg" alt="웅진 하늘보리 유/무라벨 랜덤 500ml 24개" loading="lazy" decoding="async" onerror="this.classList.add('thumb--broken');this.removeAttribute('src');">
+        <span class="card-badge" aria-label="네이버 최저가 대비 32% 저렴">32%<span class="off">↓</span></span>
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">웅진 하늘보리 유/무라벨 랜덤 500ml 24개</h2>
+          <div class="card-prices">
+          <div class="card-deal">12,020<span class="won">원</span></div>
+          <div class="card-save"><span class="save-basis">네이버 최저가보다</span><b>−5,880원</b></div>
+          <div class="card-lprice">네이버 <s>17,900</s>원</div>
+          </div>
+          <div class="card-foot">
+            <span class="card-mall card-mall--sell">11번가</span>
+            <time class="card-ago" datetime="2026-12-01T06:43:49.206353+00:00" data-ago="2026-12-01T06:43:49.206353+00:00">12-01</time>
+          </div>
+        </div>
+      </a>
+    </li>
+    <li class="card" data-pct="15" data-price="23520" data-gap="4160" data-ts="2026-12-01T06:43:54.765589+00:00" data-mall="29CM" data-category="생활" data-title="프로쉬 비건 식기세척기세제 미니 50개입 2개 프로쉬비건식기세척기세제미니50개입2개 ㅍㄹㅅㅂㄱㅅㄱㅅㅊㄱㅅㅈㅁㄴㄱㅇㄱ" data-search="프로쉬 비건 식기세척기세제 미니 50개입 2개 29cm 프로쉬 frosch 식기세척기세제 식세기세제 식기세척기 태블릿 미니탭 비건세제 그린레몬 올인원 독일세제 프로쉬비건식기세척기세제미니50개입2개29cm프로쉬frosch식기세척기세제식세기세제식기세척기태블릿미니탭비건세제그린레몬올인원독일세제 ㅍㄹㅅㅂㄱㅅㄱㅅㅊㄱㅅㅈㅁㄴㄱㅇㄱㅍㄹㅅㅅㄱㅅㅊㄱㅅㅈㅅㅅㄱㅅㅈㅅㄱㅅㅊㄱㅌㅂㄹㅁㄴㅌㅂㄱㅅㅈㄱㄹㄹㅁㅇㅇㅇㄷㅇㅅㅈ" data-id="e2a8eb83063a">
+      <button class="fav-btn" type="button" hidden data-fav="e2a8eb83063a" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
+      <a class="card-link" href="https://ssantime.com/deals/e2a8eb83063a.html">
+        <div class="thumb-wrap">
+        <img class="thumb" src="https://ssantime.com/img/e2a8eb83063a.jpg" alt="프로쉬 비건 식기세척기세제 미니 50개입 2개" loading="lazy" decoding="async" onerror="this.classList.add('thumb--broken');this.removeAttribute('src');">
+        <span class="card-badge" aria-label="네이버 최저가 대비 15% 저렴">15%<span class="off">↓</span></span>
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">프로쉬 비건 식기세척기세제 미니 50개입 2개</h2>
+          <div class="card-prices">
+          <div class="card-deal">23,520<span class="won">원</span></div>
+          <div class="card-save"><span class="save-basis">네이버 최저가보다</span><b>−4,160원</b></div>
+          <div class="card-lprice">네이버 <s>27,680</s>원</div>
+          </div>
+          <div class="card-foot">
+            <span class="card-mall card-mall--sell">29CM</span>
+            <time class="card-ago" datetime="2026-12-01T06:43:54.765589+00:00" data-ago="2026-12-01T06:43:54.765589+00:00">12-01</time>
+          </div>
+        </div>
+      </a>
+    </li>
+    <li class="card" data-pct="27" data-price="15740" data-gap="6010" data-ts="2026-12-01T06:44:12.358013+00:00" data-mall="롯데ON" data-category="식품" data-title="마니커 리얼통살 치킨너겟 300g 6봉 마니커리얼통살치킨너겟300g6봉 ㅁㄴㅋㄹㅇㅌㅅㅊㅋㄴㄱㅂ" data-search="마니커 리얼통살 치킨너겟 300g 6봉 롯데on 마니커 마니커에프앤지 치킨너겟 너겟 통살너겟 치킨 냉동식품 에어프라이어 마니커리얼통살치킨너겟300g6봉롯데on마니커마니커에프앤지치킨너겟너겟통살너겟치킨냉동식품에어프라이어 ㅁㄴㅋㄹㅇㅌㅅㅊㅋㄴㄱㅂㄹㄷㅁㄴㅋㅁㄴㅋㅇㅍㅇㅈㅊㅋㄴㄱㄴㄱㅌㅅㄴㄱㅊㅋㄴㄷㅅㅍㅇㅇㅍㄹㅇㅇ" data-id="382c052337f8">
+      <button class="fav-btn" type="button" hidden data-fav="382c052337f8" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
+      <a class="card-link" href="https://ssantime.com/deals/382c052337f8.html">
+        <div class="thumb-wrap">
+        <img class="thumb" src="https://ssantime.com/img/382c052337f8.jpg" alt="마니커 리얼통살 치킨너겟 300g 6봉" loading="lazy" decoding="async" onerror="this.classList.add('thumb--broken');this.removeAttribute('src');">
+        <span class="card-badge" aria-label="네이버 최저가 대비 27% 저렴">27%<span class="off">↓</span></span>
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">마니커 리얼통살 치킨너겟 300g 6봉</h2>
+          <div class="card-prices">
+          <div class="card-deal">15,740<span class="won">원</span></div>
+          <div class="card-save"><span class="save-basis">네이버 최저가보다</span><b>−6,010원</b></div>
+          <div class="card-lprice">네이버 <s>21,750</s>원</div>
+          </div>
+          <div class="card-foot">
+            <span class="card-mall card-mall--sell">롯데ON</span>
+            <time class="card-ago" datetime="2026-12-01T06:44:12.358013+00:00" data-ago="2026-12-01T06:44:12.358013+00:00">12-01</time>
+          </div>
+        </div>
+      </a>
+    </li>
     <li class="card" data-pct="29" data-price="18330" data-gap="7840" data-ts="2026-12-01T05:17:31.599518+00:00" data-mall="쿠팡" data-category="기타" data-title="개빼로 10개 개빼로10개 ㄱㅃㄹㄱ" data-search="개빼로 10개 쿠팡 개빼로 슈퍼츄개빼로 gaepero 강아지껌 강아지간식 반려견간식 닭고기껌 치즈껌 애견간식 개빼로10개쿠팡개빼로슈퍼츄개빼로gaepero강아지껌강아지간식반려견간식닭고기껌치즈껌애견간식 ㄱㅃㄹㄱㅋㅍㄱㅃㄹㅅㅍㅊㄱㅃㄹㄱㅇㅈㄲㄱㅇㅈㄱㅅㅂㄹㄱㄱㅅㄷㄱㄱㄲㅊㅈㄲㅇㄱㄱㅅ" data-id="7f27f0be329b">
       <button class="fav-btn" type="button" hidden data-fav="7f27f0be329b" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/7f27f0be329b.html">
         <div class="thumb-wrap">
-        <img class="thumb" src="https://ssantime.com/img/7f27f0be329b.jpg" alt="개빼로 10개" fetchpriority="high" decoding="async" onerror="this.classList.add('thumb--broken');this.removeAttribute('src');">
+        <img class="thumb" src="https://ssantime.com/img/7f27f0be329b.jpg" alt="개빼로 10개" loading="lazy" decoding="async" onerror="this.classList.add('thumb--broken');this.removeAttribute('src');">
         <span class="card-badge" aria-label="네이버 최저가 대비 29% 저렴">29%<span class="off">↓</span></span>
         </div>
         <div class="card-body">
@@ -122,7 +290,7 @@
       <button class="fav-btn" type="button" hidden data-fav="51b4ea00afb9" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/51b4ea00afb9.html">
         <div class="thumb-wrap">
-        <img class="thumb" src="https://ssantime.com/img/51b4ea00afb9.jpg" alt="아디다스 에센셜 다운 자켓" decoding="async" onerror="this.classList.add('thumb--broken');this.removeAttribute('src');">
+        <img class="thumb" src="https://ssantime.com/img/51b4ea00afb9.jpg" alt="아디다스 에센셜 다운 자켓" loading="lazy" decoding="async" onerror="this.classList.add('thumb--broken');this.removeAttribute('src');">
         <span class="card-badge" aria-label="네이버 최저가 대비 29% 저렴">29%<span class="off">↓</span></span>
         </div>
         <div class="card-body">
@@ -143,7 +311,7 @@
       <button class="fav-btn" type="button" hidden data-fav="d860ec7a4982" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/d860ec7a4982.html">
         <div class="thumb-wrap">
-        <img class="thumb" src="https://ssantime.com/img/d860ec7a4982.jpg" alt="(네멤) 풀무원생수 2L 24개" decoding="async" onerror="this.classList.add('thumb--broken');this.removeAttribute('src');">
+        <img class="thumb" src="https://ssantime.com/img/d860ec7a4982.jpg" alt="(네멤) 풀무원생수 2L 24개" loading="lazy" decoding="async" onerror="this.classList.add('thumb--broken');this.removeAttribute('src');">
         <span class="card-badge" aria-label="네이버 최저가 대비 36% 저렴">36%<span class="off">↓</span></span>
         </div>
         <div class="card-body">
@@ -164,7 +332,7 @@
       <button class="fav-btn" type="button" hidden data-fav="e5384b87b01b" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/e5384b87b01b.html">
         <div class="thumb-wrap">
-        <img class="thumb" src="https://ssantime.com/img/e5384b87b01b.jpg" alt="이카룩 남녀 운동용 긴팔 티셔츠" decoding="async" onerror="this.classList.add('thumb--broken');this.removeAttribute('src');">
+        <img class="thumb" src="https://ssantime.com/img/e5384b87b01b.jpg" alt="이카룩 남녀 운동용 긴팔 티셔츠" loading="lazy" decoding="async" onerror="this.classList.add('thumb--broken');this.removeAttribute('src');">
         <span class="card-badge" aria-label="네이버 최저가 대비 35% 저렴">35%<span class="off">↓</span></span>
         </div>
         <div class="card-body">
@@ -2029,174 +2197,6 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="19" data-price="16900" data-gap="4000" data-ts="2026-11-29T08:13:00.228295+00:00" data-mall="네이버 스마트스토어" data-category="식품" data-title="맥시칸 크리스피 텐더 350g x 4개 + 소스기획팩 맥시칸크리스피텐더350gx4개+소스기획팩 ㅁㅅㅋㅋㄹㅅㅍㅌㄷㄱㅅㅅㄱㅎㅍ" data-search="맥시칸 크리스피 텐더 350g x 4개 + 소스기획팩 네이버 스마트스토어 하림 맥시칸 크리스피 텐더 치킨텐더 닭텐더 냉동치킨 소스기획팩 치킨 맥시칸크리스피텐더350gx4개+소스기획팩네이버스마트스토어하림맥시칸크리스피텐더치킨텐더닭텐더냉동치킨소스기획팩치킨 ㅁㅅㅋㅋㄹㅅㅍㅌㄷㄱㅅㅅㄱㅎㅍㄴㅇㅂㅅㅁㅌㅅㅌㅇㅎㄹㅁㅅㅋㅋㄹㅅㅍㅌㄷㅊㅋㅌㄷㄷㅌㄷㄴㄷㅊㅋㅅㅅㄱㅎㅍㅊㅋ" data-id="f4a83c3aa142">
-      <button class="fav-btn" type="button" hidden data-fav="f4a83c3aa142" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
-      <a class="card-link" href="https://ssantime.com/deals/f4a83c3aa142.html">
-        <div class="thumb-wrap">
-        <img class="thumb" src="https://ssantime.com/img/f4a83c3aa142.jpg" alt="맥시칸 크리스피 텐더 350g x 4개 + 소스기획팩" loading="lazy" decoding="async" onerror="this.classList.add('thumb--broken');this.removeAttribute('src');">
-        <span class="card-badge" aria-label="네이버 최저가 대비 19% 저렴">19%<span class="off">↓</span></span>
-        </div>
-        <div class="card-body">
-          <h2 class="card-title">맥시칸 크리스피 텐더 350g x 4개 + 소스기획팩</h2>
-          <div class="card-prices">
-          <div class="card-deal">16,900<span class="won">원</span></div>
-          <div class="card-save"><span class="save-basis">네이버 최저가보다</span><b>−4,000원</b></div>
-          <div class="card-lprice">네이버 <s>20,900</s>원</div>
-          </div>
-          <div class="card-foot">
-            <span class="card-mall card-mall--sell">네이버 스마트스토어</span>
-            <time class="card-ago" datetime="2026-11-29T08:13:00.228295+00:00" data-ago="2026-11-29T08:13:00.228295+00:00">11-29</time>
-          </div>
-        </div>
-      </a>
-    </li>
-    <li class="card" data-pct="21" data-price="16720" data-gap="4580" data-ts="2026-11-29T07:24:45.092839+00:00" data-mall="네이버 스마트스토어" data-category="패션" data-title="[네이버] 질러팬티 모달 프리사이즈 5매 (16,720원/무료) [네이버]질러팬티모달프리사이즈5매(16,720원/무료) ㄴㅇㅂㅈㄹㅍㅌㅁㄷㅍㄹㅅㅇㅈㅁㅇㅁㄹ" data-search="[네이버] 질러팬티 모달 프리사이즈 5매 (16,720원/무료) 네이버 스마트스토어 질러팬티 gillerfit 여성팬티 모달팬티 모달 프리사이즈 속옷 노라인팬티 [네이버]질러팬티모달프리사이즈5매(16,720원/무료)네이버스마트스토어질러팬티gillerfit여성팬티모달팬티모달프리사이즈속옷노라인팬티 ㄴㅇㅂㅈㄹㅍㅌㅁㄷㅍㄹㅅㅇㅈㅁㅇㅁㄹㄴㅇㅂㅅㅁㅌㅅㅌㅇㅈㄹㅍㅌㅇㅅㅍㅌㅁㄷㅍㅌㅁㄷㅍㄹㅅㅇㅈㅅㅇㄴㄹㅇㅍㅌ" data-id="11920907fbc5">
-      <button class="fav-btn" type="button" hidden data-fav="11920907fbc5" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
-      <a class="card-link" href="https://ssantime.com/deals/11920907fbc5.html">
-        <div class="thumb-wrap">
-        <img class="thumb" src="https://ssantime.com/img/11920907fbc5.jpg" alt="질러팬티 모달 프리사이즈 5매" loading="lazy" decoding="async" onerror="this.classList.add('thumb--broken');this.removeAttribute('src');">
-        <span class="card-badge" aria-label="네이버 최저가 대비 21% 저렴">21%<span class="off">↓</span></span>
-        </div>
-        <div class="card-body">
-          <h2 class="card-title">질러팬티 모달 프리사이즈 5매</h2>
-          <div class="card-prices">
-          <div class="card-deal">16,720<span class="won">원</span></div>
-          <div class="card-save"><span class="save-basis">네이버 최저가보다</span><b>−4,580원</b></div>
-          <div class="card-lprice">네이버 <s>21,300</s>원</div>
-          </div>
-          <div class="card-foot">
-            <span class="card-mall card-mall--sell">네이버 스마트스토어</span>
-            <time class="card-ago" datetime="2026-11-29T07:24:45.092839+00:00" data-ago="2026-11-29T07:24:45.092839+00:00">11-29</time>
-          </div>
-        </div>
-      </a>
-    </li>
-    <li class="card" data-pct="29" data-price="18590" data-gap="7810" data-ts="2026-11-29T07:24:47.284503+00:00" data-mall="롯데ON" data-category="식품" data-title="[롯데온] 국내산 보성녹돈 벌집 오겹살 900g (18,590원/무료) [롯데온]국내산보성녹돈벌집오겹살900g(18,590원/무료) ㄹㄷㅇㄱㄴㅅㅂㅅㄴㄷㅂㅈㅇㄱㅅㅇㅁㄹ" data-search="[롯데온] 국내산 보성녹돈 벌집 오겹살 900g (18,590원/무료) 롯데on 보성녹돈 오겹살 벌집오겹살 삼겹살 국내산돼지고기 하림 돼지고기 구이용 [롯데온]국내산보성녹돈벌집오겹살900g(18,590원/무료)롯데on보성녹돈오겹살벌집오겹살삼겹살국내산돼지고기하림돼지고기구이용 ㄹㄷㅇㄱㄴㅅㅂㅅㄴㄷㅂㅈㅇㄱㅅㅇㅁㄹㄹㄷㅂㅅㄴㄷㅇㄱㅅㅂㅈㅇㄱㅅㅅㄱㅅㄱㄴㅅㄷㅈㄱㄱㅎㄹㄷㅈㄱㄱㄱㅇㅇ" data-id="9dae729a50c7">
-      <button class="fav-btn" type="button" hidden data-fav="9dae729a50c7" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
-      <a class="card-link" href="https://ssantime.com/deals/9dae729a50c7.html">
-        <div class="thumb-wrap">
-        <img class="thumb" src="https://ssantime.com/img/9dae729a50c7.jpg" alt="국내산 보성녹돈 벌집 오겹살 900g" loading="lazy" decoding="async" onerror="this.classList.add('thumb--broken');this.removeAttribute('src');">
-        <span class="card-badge" aria-label="네이버 최저가 대비 29% 저렴">29%<span class="off">↓</span></span>
-        </div>
-        <div class="card-body">
-          <h2 class="card-title">국내산 보성녹돈 벌집 오겹살 900g</h2>
-          <div class="card-prices">
-          <div class="card-deal">18,590<span class="won">원</span></div>
-          <div class="card-save"><span class="save-basis">네이버 최저가보다</span><b>−7,810원</b></div>
-          <div class="card-lprice">네이버 <s>26,400</s>원</div>
-          </div>
-          <div class="card-foot">
-            <span class="card-mall card-mall--sell">롯데ON</span>
-            <time class="card-ago" datetime="2026-11-29T07:24:47.284503+00:00" data-ago="2026-11-29T07:24:47.284503+00:00">11-29</time>
-          </div>
-        </div>
-      </a>
-    </li>
-    <li class="card" data-pct="24" data-price="53990" data-gap="17310" data-ts="2026-11-29T07:24:49.367568+00:00" data-mall="무신사" data-category="패션" data-title="[무신사] 아디다스 에센셜 패커블 인슐레이션 경량 패딩 (53,990원/무료) [무신사]아디다스에센셜패커블인슐레이션경량패딩(53,990원/무료) ㅁㅅㅅㅇㄷㄷㅅㅇㅅㅅㅍㅋㅂㅇㅅㄹㅇㅅㄱㄹㅍㄷㅇㅁㄹ" data-search="[무신사] 아디다스 에센셜 패커블 인슐레이션 경량 패딩 (53,990원/무료) 무신사 아디다스 adidas 경량패딩 패딩 인슐레이션 패딩 패커블 패딩 후드패딩 에센셜 패딩 [무신사]아디다스에센셜패커블인슐레이션경량패딩(53,990원/무료)무신사아디다스adidas경량패딩패딩인슐레이션패딩패커블패딩후드패딩에센셜패딩 ㅁㅅㅅㅇㄷㄷㅅㅇㅅㅅㅍㅋㅂㅇㅅㄹㅇㅅㄱㄹㅍㄷㅇㅁㄹㅁㅅㅅㅇㄷㄷㅅㄱㄹㅍㄷㅍㄷㅇㅅㄹㅇㅅㅍㄷㅍㅋㅂㅍㄷㅎㄷㅍㄷㅇㅅㅅㅍㄷ" data-id="4a8b6c2344b8">
-      <button class="fav-btn" type="button" hidden data-fav="4a8b6c2344b8" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
-      <a class="card-link" href="https://ssantime.com/deals/4a8b6c2344b8.html">
-        <div class="thumb-wrap">
-        <img class="thumb" src="https://ssantime.com/img/4a8b6c2344b8.jpg" alt="아디다스 에센셜 패커블 인슐레이션 경량 패딩" loading="lazy" decoding="async" onerror="this.classList.add('thumb--broken');this.removeAttribute('src');">
-        <span class="card-badge" aria-label="네이버 최저가 대비 24% 저렴">24%<span class="off">↓</span></span>
-        </div>
-        <div class="card-body">
-          <h2 class="card-title">아디다스 에센셜 패커블 인슐레이션 경량 패딩</h2>
-          <div class="card-prices">
-          <div class="card-deal">53,990<span class="won">원</span></div>
-          <div class="card-save"><span class="save-basis">네이버 최저가보다</span><b>−17,310원</b></div>
-          <div class="card-lprice">네이버 <s>71,300</s>원</div>
-          </div>
-          <div class="card-foot">
-            <span class="card-mall card-mall--sell">무신사</span>
-            <time class="card-ago" datetime="2026-11-29T07:24:49.367568+00:00" data-ago="2026-11-29T07:24:49.367568+00:00">11-29</time>
-          </div>
-        </div>
-      </a>
-    </li>
-    <li class="card" data-pct="33" data-price="15900" data-gap="8000" data-ts="2026-11-29T07:24:51.764273+00:00" data-mall="11번가" data-category="식품" data-title="[11번가] 국내산 1등급 목살 1kg (15,900원/무배) [11번가]국내산1등급목살1kg(15,900원/무배) ㅂㄱㄱㄴㅅㄷㄱㅁㅅㅇㅁㅂ" data-search="[11번가] 국내산 1등급 목살 1kg (15,900원/무배) 11번가 국내산 돼지고기 한돈 목살 삼겹살 오겹살 냉장육 1등급 돼지고기 11번가 [11번가]국내산1등급목살1kg(15,900원/무배)11번가국내산돼지고기한돈목살삼겹살오겹살냉장육1등급돼지고기11번가 ㅂㄱㄱㄴㅅㄷㄱㅁㅅㅇㅁㅂㅂㄱㄱㄴㅅㄷㅈㄱㄱㅎㄷㅁㅅㅅㄱㅅㅇㄱㅅㄴㅈㅇㄷㄱㄷㅈㄱㄱㅂㄱ" data-id="cb8cb313332f">
-      <button class="fav-btn" type="button" hidden data-fav="cb8cb313332f" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
-      <a class="card-link" href="https://ssantime.com/deals/cb8cb313332f.html">
-        <div class="thumb-wrap">
-        <img class="thumb" src="https://ssantime.com/img/cb8cb313332f.jpg" alt="국내산 1등급 목살 1kg" loading="lazy" decoding="async" onerror="this.classList.add('thumb--broken');this.removeAttribute('src');">
-        <span class="card-badge" aria-label="네이버 최저가 대비 33% 저렴">33%<span class="off">↓</span></span>
-        </div>
-        <div class="card-body">
-          <h2 class="card-title">국내산 1등급 목살 1kg</h2>
-          <div class="card-prices">
-          <div class="card-deal">15,900<span class="won">원</span></div>
-          <div class="card-save"><span class="save-basis">네이버 최저가보다</span><b>−8,000원</b></div>
-          <div class="card-lprice">네이버 <s>23,900</s>원</div>
-          </div>
-          <div class="card-foot">
-            <span class="card-mall card-mall--sell">11번가</span>
-            <time class="card-ago" datetime="2026-11-29T07:24:51.764273+00:00" data-ago="2026-11-29T07:24:51.764273+00:00">11-29</time>
-          </div>
-        </div>
-      </a>
-    </li>
-    <li class="card" data-pct="20" data-price="13780" data-gap="3620" data-ts="2026-11-29T07:25:29.659234+00:00" data-mall="롯데ON" data-category="식품" data-title="오리온 무뚝뚝감자칩 갈릭솔트106g 3개+통후추소금60g 3개+고구마칩56g 3개 오리온무뚝뚝감자칩갈릭솔트106g3개+통후추소금60g3개+고구마칩56g3개 ㅇㄹㅇㅁㄸㄸㄱㅈㅊㄱㄹㅅㅌㄱㅌㅎㅊㅅㄱㄱㄱㄱㅁㅊㄱ" data-search="오리온 무뚝뚝감자칩 갈릭솔트106g 3개+통후추소금60g 3개+고구마칩56g 3개 롯데on 오리온 무뚝뚝감자칩 감자칩 갈릭솔트 통후추소금 고구마칩 스낵 과자 오리온무뚝뚝감자칩갈릭솔트106g3개+통후추소금60g3개+고구마칩56g3개롯데on오리온무뚝뚝감자칩감자칩갈릭솔트통후추소금고구마칩스낵과자 ㅇㄹㅇㅁㄸㄸㄱㅈㅊㄱㄹㅅㅌㄱㅌㅎㅊㅅㄱㄱㄱㄱㅁㅊㄱㄹㄷㅇㄹㅇㅁㄸㄸㄱㅈㅊㄱㅈㅊㄱㄹㅅㅌㅌㅎㅊㅅㄱㄱㄱㅁㅊㅅㄴㄱㅈ" data-id="2d5ef1707d7e">
-      <button class="fav-btn" type="button" hidden data-fav="2d5ef1707d7e" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
-      <a class="card-link" href="https://ssantime.com/deals/2d5ef1707d7e.html">
-        <div class="thumb-wrap">
-        <img class="thumb" src="https://ssantime.com/img/2d5ef1707d7e.jpg" alt="오리온 무뚝뚝감자칩 갈릭솔트106g 3개+통후추소금60g 3개+고구마칩56g 3개" loading="lazy" decoding="async" onerror="this.classList.add('thumb--broken');this.removeAttribute('src');">
-        <span class="card-badge" aria-label="네이버 최저가 대비 20% 저렴">20%<span class="off">↓</span></span>
-        </div>
-        <div class="card-body">
-          <h2 class="card-title">오리온 무뚝뚝감자칩 갈릭솔트106g 3개+통후추소금60g 3개+고구마칩56g 3개</h2>
-          <div class="card-prices">
-          <div class="card-deal">13,780<span class="won">원</span></div>
-          <div class="card-save"><span class="save-basis">네이버 최저가보다</span><b>−3,620원</b></div>
-          <div class="card-lprice">네이버 <s>17,400</s>원</div>
-          </div>
-          <div class="card-foot">
-            <span class="card-mall card-mall--sell">롯데ON</span>
-            <time class="card-ago" datetime="2026-11-29T07:25:29.659234+00:00" data-ago="2026-11-29T07:25:29.659234+00:00">11-29</time>
-          </div>
-        </div>
-      </a>
-    </li>
-    <li class="card" data-pct="35" data-price="9960" data-gap="5540" data-ts="2026-11-29T06:27:54.291869+00:00" data-mall="G마켓" data-category="패션" data-title="[지마켓] 베이직하우스 여성 기모 레귤러핏 맨투맨. 9960원 무배 [지마켓]베이직하우스여성기모레귤러핏맨투맨.9960원무배 ㅈㅁㅋㅂㅇㅈㅎㅇㅅㅇㅅㄱㅁㄹㄱㄹㅍㅁㅌㅁㅇㅁㅂ" data-search="[지마켓] 베이직하우스 여성 기모 레귤러핏 맨투맨. 9960원 무배 g마켓 베이직하우스 basichouse 맨투맨 기모맨투맨 여성맨투맨 레귤러핏 기모 스웨트셔츠 [지마켓]베이직하우스여성기모레귤러핏맨투맨.9960원무배g마켓베이직하우스basichouse맨투맨기모맨투맨여성맨투맨레귤러핏기모스웨트셔츠 ㅈㅁㅋㅂㅇㅈㅎㅇㅅㅇㅅㄱㅁㄹㄱㄹㅍㅁㅌㅁㅇㅁㅂㅁㅋㅂㅇㅈㅎㅇㅅㅁㅌㅁㄱㅁㅁㅌㅁㅇㅅㅁㅌㅁㄹㄱㄹㅍㄱㅁㅅㅇㅌㅅㅊ" data-id="b51ea910383d">
-      <button class="fav-btn" type="button" hidden data-fav="b51ea910383d" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
-      <a class="card-link" href="https://ssantime.com/deals/b51ea910383d.html">
-        <div class="thumb-wrap">
-        <img class="thumb" src="https://ssantime.com/img/b51ea910383d.jpg" alt="베이직하우스 여성 기모 레귤러핏 맨투맨." loading="lazy" decoding="async" onerror="this.classList.add('thumb--broken');this.removeAttribute('src');">
-        <span class="card-badge" aria-label="네이버 최저가 대비 35% 저렴">35%<span class="off">↓</span></span>
-        </div>
-        <div class="card-body">
-          <h2 class="card-title">베이직하우스 여성 기모 레귤러핏 맨투맨.</h2>
-          <div class="card-prices">
-          <div class="card-deal">9,960<span class="won">원</span></div>
-          <div class="card-save"><span class="save-basis">네이버 최저가보다</span><b>−5,540원</b></div>
-          <div class="card-lprice">네이버 <s>15,500</s>원</div>
-          </div>
-          <div class="card-foot">
-            <span class="card-mall card-mall--sell">G마켓</span>
-            <time class="card-ago" datetime="2026-11-29T06:27:54.291869+00:00" data-ago="2026-11-29T06:27:54.291869+00:00">11-29</time>
-          </div>
-        </div>
-      </a>
-    </li>
-    <li class="card" data-pct="15" data-price="36900" data-gap="7000" data-ts="2026-11-29T06:28:01.482857+00:00" data-mall="네이버 스마트스토어" data-category="식품" data-title="[네이버] 블랙모어스 100억 프로바이오틱스 30캡슐*4병 (36,900원/무료) [네이버]블랙모어스100억프로바이오틱스30캡슐*4병(36,900원/무료) ㄴㅇㅂㅂㄹㅁㅇㅅㅇㅍㄹㅂㅇㅇㅌㅅㅋㅅㅂㅇㅁㄹ" data-search="[네이버] 블랙모어스 100억 프로바이오틱스 30캡슐*4병 (36,900원/무료) 네이버 스마트스토어 블랙모어스 blackmores 프로바이오틱스 유산균 장건강 건강기능식품 영양제 100억유산균 [네이버]블랙모어스100억프로바이오틱스30캡슐*4병(36,900원/무료)네이버스마트스토어블랙모어스blackmores프로바이오틱스유산균장건강건강기능식품영양제100억유산균 ㄴㅇㅂㅂㄹㅁㅇㅅㅇㅍㄹㅂㅇㅇㅌㅅㅋㅅㅂㅇㅁㄹㄴㅇㅂㅅㅁㅌㅅㅌㅇㅂㄹㅁㅇㅅㅍㄹㅂㅇㅇㅌㅅㅇㅅㄱㅈㄱㄱㄱㄱㄱㄴㅅㅍㅇㅇㅈㅇㅇㅅㄱ" data-id="7ba5fe303072">
-      <button class="fav-btn" type="button" hidden data-fav="7ba5fe303072" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
-      <a class="card-link" href="https://ssantime.com/deals/7ba5fe303072.html">
-        <div class="thumb-wrap">
-        <img class="thumb" src="https://ssantime.com/img/7ba5fe303072.jpg" alt="블랙모어스 100억 프로바이오틱스 30캡슐*4병" loading="lazy" decoding="async" onerror="this.classList.add('thumb--broken');this.removeAttribute('src');">
-        <span class="card-badge" aria-label="네이버 최저가 대비 15% 저렴">15%<span class="off">↓</span></span>
-        </div>
-        <div class="card-body">
-          <h2 class="card-title">블랙모어스 100억 프로바이오틱스 30캡슐*4병</h2>
-          <div class="card-prices">
-          <div class="card-deal">36,900<span class="won">원</span></div>
-          <div class="card-save"><span class="save-basis">네이버 최저가보다</span><b>−7,000원</b></div>
-          <div class="card-lprice">네이버 <s>43,900</s>원</div>
-          </div>
-          <div class="card-foot">
-            <span class="card-mall card-mall--sell">네이버 스마트스토어</span>
-            <time class="card-ago" datetime="2026-11-29T06:28:01.482857+00:00" data-ago="2026-11-29T06:28:01.482857+00:00">11-29</time>
-          </div>
-        </div>
-      </a>
-    </li>
   </ul>
   <div class="no-results" id="no-results" hidden>
     <p class="no-results-msg"><b class="no-results-q" id="no-results-q"></b> 딜은 아직 없어요.</p>
@@ -2211,8 +2211,8 @@
 
   </div>
   <div class="more-wrap">
-    <button class="more-btn" id="more-btn" type="button" hidden data-rest="cards-rest.html" data-rest-count="229" data-page-size="100">
-      딜 더 보기 <span class="more-rest">229개 남음</span>
+    <button class="more-btn" id="more-btn" type="button" hidden data-rest="cards-rest.html" data-rest-count="233" data-page-size="100">
+      딜 더 보기 <span class="more-rest">233개 남음</span>
     </button>
     <p class="more-hint" id="more-hint" hidden>불러오는 중…</p>
   </div>
