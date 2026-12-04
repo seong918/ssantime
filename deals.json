@@ -1,5 +1,43 @@
 [
   {
+    "deal_id": "eb2e54a0af3e",
+    "title": "[롯데온] 빙그레 따옴 주스 4종 20병 (24,500원/무료)",
+    "deal_total": 24500,
+    "shipping_known": true,
+    "shipping_fee": 0,
+    "lprice": 27540,
+    "gap": 3040,
+    "mall_name": null,
+    "buy_url": "https://www.lotteon.com/p/product/LO2183901421",
+    "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&&no=754008",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_6010863/60108636097.jpg?type=f300",
+    "created_iso": "2026-12-04T05:09:27.955091+00:00",
+    "naver_url": null,
+    "naver_product_id": "60108636097",
+    "buy_url_orig": "",
+    "price_label": "",
+    "discount_guide": null,
+    "product_summary": "빙그레 따옴 주스 20병 구성 상품입니다.\n천혜향, 오렌지, 자몽, 사과 4종 맛으로 구성되어 있습니다.\n총 20병 기준 병당 1,200원 꼴입니다.",
+    "source_site": "ppomppu",
+    "category": "식품/건강",
+    "category_bucket": "식품",
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [],
+    "tags": [
+      "빙그레",
+      "따옴",
+      "따옴주스",
+      "주스",
+      "천혜향",
+      "오렌지",
+      "자몽",
+      "사과",
+      "과일주스",
+      "음료"
+    ]
+  },
+  {
     "deal_id": "11b7846cd3ff",
     "title": "[CJ온스타일] 밀 MILL WiFi 전기 컨벡터 히터 (259,000원)",
     "deal_total": 259000,
@@ -14115,7 +14153,7 @@
     "category": "의류/잡화",
     "category_bucket": "패션",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "폴햄",
@@ -14153,7 +14191,7 @@
     "category": "의류/잡화",
     "category_bucket": "패션",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "아디다스",
@@ -14189,7 +14227,7 @@
     "category": "식품/건강",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "코카콜라",
@@ -14227,7 +14265,7 @@
     "category": "전자제품",
     "category_bucket": "생활",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "브리타",
@@ -14264,7 +14302,7 @@
     "category": "먹거리",
     "category_bucket": "기타",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "쉬바",
@@ -14301,7 +14339,7 @@
     "category": "의류",
     "category_bucket": "패션",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "양말",
