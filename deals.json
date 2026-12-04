@@ -1,5 +1,41 @@
 [
   {
+    "deal_id": "6973cd54feca",
+    "title": "국내산 냉장 생닭가슴살 1kg 진공포장",
+    "deal_total": 6500,
+    "shipping_known": false,
+    "shipping_fee": null,
+    "lprice": 10000,
+    "gap": 3500,
+    "mall_name": null,
+    "buy_url": "https://smartstore.naver.com/avvio86/products/11027933610",
+    "source_url": "https://www.fmkorea.com/10623584671",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_8857243/88572439817.2.jpg?type=f300",
+    "created_iso": "2026-12-04T03:16:02.444371+00:00",
+    "naver_url": null,
+    "naver_product_id": "88572439817",
+    "buy_url_orig": "",
+    "price_label": "6,500원",
+    "discount_guide": "1. 쿠폰 받기: 쿠폰 적용 시 7,500원 → 6,500원 최대할인가\n2. 적립: 최대 적립 포인트 2,025원\n3. 네이버 현대카드 Ed3 결제 시 최대 15% 포인트 적립\n4. 행사카드 결제 시 최대 50,000원 추가할인\n※ 배송비 3,500원 (6개마다 부과)",
+    "product_summary": "국내산 냉장 생닭가슴살 1kg 진공포장 제품입니다.\n원산지는 국산이며, 냉장 상태로 진공포장되어 제공됩니다.\n밀프랩이나 식단 관리용으로 활용하기 좋습니다.",
+    "source_site": "fmkorea",
+    "category": "먹거리",
+    "category_bucket": "식품",
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [],
+    "tags": [
+      "닭가슴살",
+      "생닭가슴살",
+      "냉장닭가슴살",
+      "국내산닭가슴살",
+      "진공포장",
+      "밀프랩",
+      "식단관리",
+      "다이어트식단"
+    ]
+  },
+  {
     "deal_id": "e23f5a98447a",
     "title": "[무신사] 뉴건담 메탈 스트럭쳐 RX-93 1,440,000원 구매권 응...",
     "deal_total": 1440000,
@@ -14338,7 +14374,7 @@
     "category": "기타",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "이클립스",
@@ -14376,7 +14412,7 @@
     "category": "의류/잡화",
     "category_bucket": "패션",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [
       "https://www.musinsa.com/onboarding/engagement/footwearbrandnew"
     ],
@@ -14415,7 +14451,7 @@
     "category": "가전/가구",
     "category_bucket": "전자",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [
       "https://zigzag.kr/catalog/products/173327822"
     ],
@@ -14454,7 +14490,7 @@
     "category": "노트북/모바일",
     "category_bucket": "전자",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "Toocki",
@@ -14491,7 +14527,7 @@
     "category": "의류",
     "category_bucket": "패션",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "세터",
@@ -14527,7 +14563,7 @@
     "category": "기타",
     "category_bucket": "생활",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "지니비",
@@ -14565,7 +14601,7 @@
     "category": "먹거리",
     "category_bucket": "전자",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "레노버",
@@ -14603,7 +14639,7 @@
     "category": "생활용품",
     "category_bucket": "패션",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "코닥캐리어",
