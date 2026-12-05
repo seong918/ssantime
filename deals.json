@@ -1,5 +1,81 @@
 [
   {
+    "deal_id": "306ef2267200",
+    "title": "[올리브영] 그래비티 헤어 리커버리 탈모케어 샴푸 350m+ 50ml 증정 (27,000원/2,500원)",
+    "deal_total": 27000,
+    "shipping_known": false,
+    "shipping_fee": null,
+    "lprice": 33900,
+    "gap": 6900,
+    "mall_name": null,
+    "buy_url": "https://oy.run/oXxjOvMqIsXLy6",
+    "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&&no=754267",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_9123216/91232168373.4.jpg?type=f300",
+    "created_iso": "2026-12-05T06:36:16.523737+00:00",
+    "naver_url": null,
+    "naver_product_id": "91232168373",
+    "buy_url_orig": "",
+    "price_label": "",
+    "discount_guide": "1. 올리브영 올영세일 7일특가(11/29~12/5) 기간에 구매하면 정가 29,000원에서 27,000원(6% 할인)에 구매할 수 있습니다.\n2. 구매 시 여행용 50ml 1개가 증정됩니다.",
+    "product_summary": "카이스트 기술로 개발된 그래비티 g0.0 헤어 리커버리 PDRN 탈모케어 샴푸입니다.\n본품 350ml에 여행용 50ml가 증정으로 함께 구성됩니다.\n100ml당 7,714원이며, 올리브영 단독 기획 상품입니다.",
+    "source_site": "ppomppu",
+    "category": "기타",
+    "category_bucket": "생활",
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [],
+    "tags": [
+      "그래비티",
+      "grabity",
+      "탈모샴푸",
+      "탈모케어",
+      "PDRN샴푸",
+      "헤어리커버리",
+      "카이스트샴푸",
+      "두피케어",
+      "올리브영"
+    ]
+  },
+  {
+    "deal_id": "59893928fea1",
+    "title": "[컬리] 아망떼 물티슈 75평량 72매 20팩 (19,920원/무료)",
+    "deal_total": 19920,
+    "shipping_known": true,
+    "shipping_fee": 0,
+    "lprice": 28200,
+    "gap": 8280,
+    "mall_name": "네이버",
+    "buy_url": "https://www.kurly.com/goods/1001471995",
+    "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&&no=754266",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_5192949/51929491115.20250425174442.jpg?type=f300",
+    "created_iso": "2026-12-05T06:36:18.219728+00:00",
+    "naver_url": "https://search.shopping.naver.com/catalog/51929491115",
+    "naver_product_id": "51929491115",
+    "buy_url_orig": "",
+    "price_label": "",
+    "discount_guide": "1. 20% 쿠폰 적용 시 19,920원 (정가 39,900원, 쿠폰 할인 -4,980원)\n2. 3개월 이상 미구매 고객은 토스 8천원 쿠폰 추가 적용 가능\n3. 30팩 구매 시 두 쿠폰 모두 적용하면 23,120원 (10팩당 약 7,700원)\n4. 토스쇼핑 > 컬리 검색 > 쿠폰받기 > 토스페이 결제 (토스쿠폰링크 https://toss.im/_m/TkQ0mx7f)",
+    "product_summary": "아망떼 BOLD 프리미엄 아기 물티슈입니다.\n75평량의 두꺼운 고평량 엠보싱 물티슈로, 한 팩당 72매가 들어 있습니다.\n20팩 구성으로 판매됩니다.",
+    "source_site": "ppomppu",
+    "category": "기타",
+    "category_bucket": "생활",
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [
+      "https://toss.im/_m/TkQ0mx7f"
+    ],
+    "tags": [
+      "아망떼",
+      "a:mante",
+      "물티슈",
+      "아기물티슈",
+      "75평량",
+      "고평량",
+      "엠보싱물티슈",
+      "컬리",
+      "BOLD"
+    ]
+  },
+  {
     "deal_id": "fcd1d53b22bc",
     "title": "롯데온] 멀티비타민 바이탈 식물성구미 (60구미) 2통 (15,900원/무료)",
     "deal_total": 15900,
@@ -14551,7 +14627,7 @@
     "category": "식품/건강",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "감귤",
@@ -14587,7 +14663,7 @@
     "category": "기타",
     "category_bucket": "생활",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "코코도르",
@@ -14624,7 +14700,7 @@
     "category": "화장품",
     "category_bucket": "생활",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "리우젤",
@@ -14660,7 +14736,7 @@
     "category": "먹거리",
     "category_bucket": "식품",
     "is_end": true,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "쟌슨빌",
@@ -14696,7 +14772,7 @@
     "category": "화장품",
     "category_bucket": "생활",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [
       "https://www.musinsa.com/products/1847455"
     ],
@@ -14736,7 +14812,7 @@
     "category": "먹거리",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [
       "https://on.lotteon.com/ys3cdml"
     ],
