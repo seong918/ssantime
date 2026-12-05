@@ -1,5 +1,42 @@
 [
   {
+    "deal_id": "eea7c40ad9e4",
+    "title": "도브 센스티브 스킨 바디워시 1kg + 릴랙싱 시어버터 바디워시 1kg 세트",
+    "deal_total": 9900,
+    "shipping_known": false,
+    "shipping_fee": null,
+    "lprice": 14800,
+    "gap": 4900,
+    "mall_name": null,
+    "buy_url": "https://link.coupang.com/a/jeSO4CYe84",
+    "source_url": "https://www.fmkorea.com/10629254490",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_5928322/59283220632.54.jpg?type=f300",
+    "created_iso": "2026-12-05T15:59:19.064058+00:00",
+    "naver_url": null,
+    "naver_product_id": "59283220632",
+    "buy_url_orig": "https://link.coupang.com/a/jeOthGDrSC",
+    "price_label": "9,900원",
+    "discount_guide": "1. 25% 할인가 9,900원 (100ml당 990원, 정가 13,350원)\n2. 3,450원 쿠폰할인 적용",
+    "product_summary": "도브 센스티브 스킨 바디워시 1kg와 릴랙싱 시어버터 바디워시 1kg로 구성된 세트입니다.\n개당 용량은 1L이며 각 1개씩 들어 있습니다.\n센스티브 스킨은 민감한 피부에 저자극 케어, 릴랙싱 시어버터는 진한 보습으로 매끄러운 피부를 위한 제품입니다.\n두 제품 모두 스킨 러빙 프리바이오틱스를 함유하고 있습니다.",
+    "source_site": "fmkorea",
+    "category": "먹거리",
+    "category_bucket": "생활",
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [],
+    "tags": [
+      "도브",
+      "Dove",
+      "바디워시",
+      "센스티브 스킨",
+      "릴랙싱 시어버터",
+      "시어버터",
+      "body wash",
+      "프리바이오틱스",
+      "바디클렌저"
+    ]
+  },
+  {
     "deal_id": "81a135044970",
     "title": "[네이버] 레이먼킴 셰프의 양념 LA갈비 400g x 3팩 (27,900원/무료)",
     "deal_total": 27900,
@@ -14485,7 +14522,7 @@
     "category": "식품/건강",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "간장찜닭",
@@ -14521,7 +14558,7 @@
     "category": "식품/건강",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "약과",
@@ -14556,7 +14593,7 @@
     "category": "의류/잡화",
     "category_bucket": "패션",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "반스",
@@ -14592,7 +14629,7 @@
     "category": "가전/가구",
     "category_bucket": "전자",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "삼성",
