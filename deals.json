@@ -1,5 +1,43 @@
 [
   {
+    "deal_id": "9557ed227383",
+    "title": "오뚜기 진라면 매운맛20개+열라면20개",
+    "deal_total": 18900,
+    "shipping_known": false,
+    "shipping_fee": null,
+    "lprice": 24700,
+    "gap": 5800,
+    "mall_name": null,
+    "buy_url": "https://bitl.bz/api@9u7hRe0G",
+    "source_url": "https://www.fmkorea.com/10632860978",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_5438308/54383083023.3.jpg?type=f300",
+    "created_iso": "2026-12-06T15:52:25.476333+00:00",
+    "naver_url": null,
+    "naver_product_id": "54383083023",
+    "buy_url_orig": "https://m.gmarket.co.kr/vi/product/3782617204",
+    "price_label": "18,900원",
+    "discount_guide": "1. 지마켓 오뚜기 쿠폰 페이지(https://www.gmarket.co.kr/e/spt/otoki)에서 쿠폰을 받아 적용합니다.",
+    "product_summary": "오뚜기 진라면 매운맛과 열라면을 함께 구성한 봉지라면 세트입니다.\n진라면 매운맛 120g 20개와 열라면 120g 20개로, 총 40개입입니다.\n오뚜기스타배송 공식 상품으로 판매됩니다.",
+    "source_site": "fmkorea",
+    "category": "먹거리",
+    "category_bucket": "식품",
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [
+      "https://www.gmarket.co.kr/e/spt/otoki"
+    ],
+    "tags": [
+      "오뚜기",
+      "진라면",
+      "진라면 매운맛",
+      "열라면",
+      "봉지라면",
+      "라면",
+      "인스턴트라면",
+      "오뚜기 라면"
+    ]
+  },
+  {
     "deal_id": "86d174965067",
     "title": "[네이버] 광동 생강쌍화 120ml 20병+핫팩 (9,980원/네멤무료)",
     "deal_total": 9980,
@@ -202,7 +240,7 @@
     "source_site": "fmkorea",
     "category": "생활용품",
     "category_bucket": "패션",
-    "is_end": false,
+    "is_end": true,
     "is_expired": false,
     "coupon_urls": [],
     "tags": [
@@ -14582,7 +14620,7 @@
     "category": "기타",
     "category_bucket": "생활",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "참그린",
