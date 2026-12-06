@@ -1,5 +1,42 @@
 [
   {
+    "deal_id": "8ae6c4fe165d",
+    "title": "[카카오] 부산 초량 기사식당 고추장 제육볶음 1kg x 2팩 (19,900원/무료)",
+    "deal_total": 19900,
+    "shipping_known": true,
+    "shipping_fee": 0,
+    "lprice": 23900,
+    "gap": 4000,
+    "mall_name": null,
+    "buy_url": "https://store.kakao.com/chamdoggaebi/products/564936553",
+    "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&&no=754420",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_8792585/87925850213.1.jpg?type=f300",
+    "created_iso": "2026-12-06T09:12:23.632277+00:00",
+    "naver_url": null,
+    "naver_product_id": "87925850213",
+    "buy_url_orig": "",
+    "price_label": "",
+    "discount_guide": "1. 쿠폰 받기로 1,000원 할인쿠폰을 받아 적용합니다 (톡딜가 20,900원 → 최대혜택가 19,900원).\n※ 쿠폰 적용 시 키로당 9,950원꼴입니다.",
+    "product_summary": "참도깨비 부산 초량 기사식당 고추장 제육볶음입니다.\n1kg 2팩 구성으로, 저온숙성 고추장 특제비법소스를 사용한 매콤달콤한 양념육입니다.\n원산지는 상세설명에 표시되어 있으며, 무료배송으로 제공됩니다.\n한 끼 식사나 술안주로 두고 간편하게 볶아 드실 수 있습니다.",
+    "source_site": "ppomppu",
+    "category": "식품/건강",
+    "category_bucket": "식품",
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [],
+    "tags": [
+      "제육볶음",
+      "고추장제육",
+      "기사식당제육",
+      "참도깨비",
+      "부산초량",
+      "양념육",
+      "매콤달콤",
+      "간편조리",
+      "술안주"
+    ]
+  },
+  {
     "deal_id": "1f11d7cb46b5",
     "title": "[스팀] 삼국지8 리메이크 pk 48000원",
     "deal_total": 48000,
@@ -14365,7 +14402,7 @@
     "category": "식품/건강",
     "category_bucket": "식품",
     "is_end": true,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [
       "https://shopping.naver.com/event/6af5033b185886265bbfd413"
     ],
@@ -14404,7 +14441,7 @@
     "category": "식품/건강",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "양배추즙",
@@ -14441,7 +14478,7 @@
     "category": "식품/건강",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "일리",
@@ -14479,7 +14516,7 @@
     "category": "기타",
     "category_bucket": "패션",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "레토",
@@ -14517,7 +14554,7 @@
     "category": "식품",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [
       "https://shopping.naver.com/event/6af5033b185886265bbfd413"
     ],
