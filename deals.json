@@ -1,5 +1,44 @@
 [
   {
+    "deal_id": "1b3623b3e601",
+    "title": "동원 양반 두배진한 사골곰탕 육수 460g 20개",
+    "deal_total": 17730,
+    "shipping_known": false,
+    "shipping_fee": null,
+    "lprice": 26200,
+    "gap": 8470,
+    "mall_name": "네이버",
+    "buy_url": "https://brand.naver.com/dongwon/products/12995940661",
+    "source_url": "https://www.fmkorea.com/10632639096",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_6059838/60598389904.20260625123651.jpg?type=f300",
+    "created_iso": "2026-12-07T00:21:41.049672+00:00",
+    "naver_url": "https://search.shopping.naver.com/catalog/60598389904",
+    "naver_product_id": "60598389904",
+    "buy_url_orig": "",
+    "price_label": "17,730원",
+    "discount_guide": "1. 상품 상세페이지에서 'N 쿠폰 받기'로 쿠폰을 받습니다.\n2. 쿠폰 적용 시 45% 21,900원에서 멤버십쿠폰가 17,730원으로 결제됩니다(한 팩당 약 887원).\n※ 쿠폰을 받아야 해당 가격이 적용됩니다.\n※ 무료배송입니다.",
+    "product_summary": "동원 양반 두배진한 사골곰탕 육수 460g 20개입 상품입니다.\n정성껏 고아 진한 풍미를 낸 사골곰탕 육수로, 한 팩(460g)은 1~2인분 분량입니다.\n원산지는 상세설명에 표시되어 있으며, 전자레인지 조리로 간편하게 즐길 수 있습니다.",
+    "source_site": "fmkorea",
+    "category": "먹거리",
+    "category_bucket": "식품",
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [
+      "https://shopping.naver.com/event/6ae7fc4499587a3115b63cfc"
+    ],
+    "tags": [
+      "동원",
+      "양반",
+      "두배진한사골곰탕",
+      "사골곰탕",
+      "사골육수",
+      "곰탕",
+      "간편식",
+      "즉석국",
+      "Dongwon"
+    ]
+  },
+  {
     "deal_id": "c47b5265454f",
     "title": "오뚜기 진짬뽕 130g, 12개",
     "deal_total": 11180,
@@ -14544,7 +14583,7 @@
     "category": "식품",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "홍영의",
@@ -14581,7 +14620,7 @@
     "category": "먹거리",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "치큐",
