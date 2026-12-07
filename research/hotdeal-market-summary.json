@@ -17,11 +17,11 @@
     "comparison_baseline": "수집 시점에 같은 상품 후보로 자동 매칭한 네이버 쇼핑 비교가"
   },
   "metrics": {
-    "active_verified_deals": 405,
-    "strict_comparable_deals": 226,
-    "median_savings_krw": 6015,
-    "median_discount_percent": 23.5,
-    "shipping_known_deals": 226,
+    "active_verified_deals": 404,
+    "strict_comparable_deals": 225,
+    "median_savings_krw": 6020,
+    "median_discount_percent": 23.3,
+    "shipping_known_deals": 225,
     "shipping_unknown_deals": 179,
     "coupang_deals": 53,
     "coupang_share_percent": 13.1,
@@ -36,8 +36,8 @@
     },
     {
       "name": "식품",
-      "count": 187,
-      "share_percent": 46.2
+      "count": 186,
+      "share_percent": 46.0
     },
     {
       "name": "생활",
@@ -47,7 +47,7 @@
     {
       "name": "패션",
       "count": 79,
-      "share_percent": 19.5
+      "share_percent": 19.6
     },
     {
       "name": "기타",
@@ -64,7 +64,7 @@
     {
       "name": "네이버 스마트스토어",
       "count": 71,
-      "share_percent": 17.5
+      "share_percent": 17.6
     },
     {
       "name": "쿠팡",
@@ -74,7 +74,7 @@
     {
       "name": "G마켓",
       "count": 35,
-      "share_percent": 8.6
+      "share_percent": 8.7
     },
     {
       "name": "11번가",
@@ -84,7 +84,7 @@
     {
       "name": "무신사",
       "count": 20,
-      "share_percent": 4.9
+      "share_percent": 5.0
     },
     {
       "name": "카카오 스토어",
@@ -98,8 +98,8 @@
     },
     {
       "name": "토스쇼핑",
-      "count": 9,
-      "share_percent": 2.2
+      "count": 8,
+      "share_percent": 2.0
     },
     {
       "name": "clink.ka…",
@@ -125,8 +125,8 @@
   "source_communities": [
     {
       "name": "뽐뿌",
-      "count": 229,
-      "share_percent": 56.5
+      "count": 228,
+      "share_percent": 56.4
     },
     {
       "name": "에펨코리아",
