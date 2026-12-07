@@ -1,5 +1,45 @@
 [
   {
+    "deal_id": "d6a8c4e3455f",
+    "title": "신세계푸드 파운드 케익 2개 세트 (소프트 제리롤 외 4종)",
+    "deal_total": 13108,
+    "shipping_known": false,
+    "shipping_fee": null,
+    "lprice": 17770,
+    "gap": 4662,
+    "mall_name": "네이버",
+    "buy_url": "https://store.ohou.se/goods/3515223",
+    "source_url": "https://www.fmkorea.com/10636264507",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_6140204/61402042488.20260830112416.jpg?type=f300",
+    "created_iso": "2026-12-07T17:23:57.295902+00:00",
+    "naver_url": "https://search.shopping.naver.com/catalog/61402042488",
+    "naver_product_id": "61402042488",
+    "buy_url_orig": "",
+    "price_label": "13,108원",
+    "discount_guide": "1. 상품 금액 17,400원 (특별인증가 41%, 정가 29,900원)\n2. 7% 선착순 장바구니 쿠폰 받기 → 장바구니 쿠폰 -1,096원\n3. 상품 쿠폰 -1,740원 적용 (쿠폰 할인 합계 -2,836원)\n4. 토스 결제 시 토스 할인 -1,456원 + 최대 876P 적립\n→ 최종 결제 13,108원 (배송비 0원)",
+    "product_summary": "신세계푸드 파운드 케익 2개 세트로, 소프트 제리롤 외 4종 중 2종을 골라 담는 구성입니다.\n선택 가능한 종류는 레몬 버터 파운드, 월넛 파운드 케이크, 초콜릿 파운드 케이크, 잉글리쉬 파운드 케이크, 소프트제리 롤케이크입니다.\n식품 > 베이커리·잼 > 간식빵·디저트 카테고리의 디저트 제품이며, 원산지는 상세정보를 참고하시면 됩니다.",
+    "source_site": "fmkorea",
+    "category": "먹거리",
+    "category_bucket": "식품",
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [
+      "https://store.ohou.se/exhibitions/13062"
+    ],
+    "tags": [
+      "신세계푸드",
+      "파운드케이크",
+      "파운드케익",
+      "소프트제리롤",
+      "롤케이크",
+      "초콜릿파운드",
+      "잉글리쉬파운드",
+      "월넛파운드",
+      "레몬버터파운드",
+      "디저트"
+    ]
+  },
+  {
     "deal_id": "127c03ee1d70",
     "title": "[지마켓] 탈리다쿰 화이트 단델리온 쿠션 본품 2개+리필2개+손종원립밤(97,390원/무배)",
     "deal_total": 97390,
@@ -15480,7 +15520,7 @@
     "category": "식품",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "누룽지차",
@@ -15516,7 +15556,7 @@
     "category": "생활용품",
     "category_bucket": "생활",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "도브",
@@ -15553,7 +15593,7 @@
     "category": "식품/건강",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "베니하루카",
@@ -15589,7 +15629,7 @@
     "category": "식품",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "몰티져스",
@@ -15625,7 +15665,7 @@
     "category": "식품",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "삼양식품",
@@ -15663,7 +15703,7 @@
     "category": "의류",
     "category_bucket": "패션",
     "is_end": true,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "보아털",
