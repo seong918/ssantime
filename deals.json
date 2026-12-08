@@ -1,5 +1,32 @@
 [
   {
+    "deal_id": "83cf25073829",
+    "title": "[톡딜] 홍영의 붉은대게 백간장 500ML 1병+어간장 500M L1병 (13,400원~/무료)",
+    "deal_total": 13400,
+    "shipping_known": true,
+    "shipping_fee": 0,
+    "lprice": 18280,
+    "gap": 4880,
+    "mall_name": "네이버",
+    "buy_url": "https://store.kakao.com/theeast/products/773494834",
+    "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&&no=755007",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_5938648/59386488039.20260325140654.jpg?type=f300",
+    "created_iso": "2026-12-08T12:46:11.627993+00:00",
+    "naver_url": "https://search.shopping.naver.com/catalog/59386488039",
+    "naver_product_id": "59386488039",
+    "buy_url_orig": "",
+    "price_label": "",
+    "discount_guide": null,
+    "product_summary": null,
+    "source_site": "ppomppu",
+    "category": "식품/건강",
+    "category_bucket": null,
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [],
+    "tags": []
+  },
+  {
     "deal_id": "f1fda68239b8",
     "title": "[카카오] 국내산 들깨현미곤약 가래떡 1kg (9,700원/무료)",
     "deal_total": 9700,
@@ -14481,7 +14508,7 @@
     "category": "식품/건강",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "한돈",
@@ -14517,7 +14544,7 @@
     "category": "가전/가구",
     "category_bucket": "생활",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "올스텐",
@@ -14554,7 +14581,7 @@
     "category": "의류/잡화",
     "category_bucket": "패션",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "CQR",
@@ -14591,7 +14618,7 @@
     "category": "의류/잡화",
     "category_bucket": "패션",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "누아트 스튜디오",
@@ -14626,7 +14653,7 @@
     "category": "가전/가구",
     "category_bucket": "전자",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "필립스",
