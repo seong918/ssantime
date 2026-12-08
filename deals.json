@@ -1,5 +1,42 @@
 [
   {
+    "deal_id": "d1e0a9598993",
+    "title": "오뚜기 라면사리 멀티팩 110g, 40개",
+    "deal_total": 9170,
+    "shipping_known": false,
+    "shipping_fee": null,
+    "lprice": 12970,
+    "gap": 3800,
+    "mall_name": "네이버",
+    "buy_url": "https://link.coupang.com/a/jkiIOxaCR2",
+    "source_url": "https://www.fmkorea.com/10639641387",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_5300002/53000029231.20250213151341.jpg?type=f300",
+    "created_iso": "2026-12-08T22:19:46.046837+00:00",
+    "naver_url": "https://search.shopping.naver.com/catalog/53000029231",
+    "naver_product_id": "53000029231",
+    "buy_url_orig": "https://link.coupang.com/a/jkiFzEwZj2",
+    "price_label": "9,170원",
+    "discount_guide": "1. 42% 할인가 9,170원 (정상가 15,980원)\n2. 추가로 4,130원 할인이 적용되어 13,300원에서 9,170원으로 구매할 수 있습니다 (17시간 남음)",
+    "product_summary": "오뚜기 라면사리 멀티팩 110g 제품입니다.\n한 봉에 5개입이며, 총 40개(110g) 구성입니다.\n전골·찌개 요리에 활용할 수 있고, 무설탕에 트랜스지방 0g입니다.",
+    "source_site": "fmkorea",
+    "category": "먹거리",
+    "category_bucket": "식품",
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [],
+    "tags": [
+      "오뚜기",
+      "라면사리",
+      "ramensari",
+      "멀티팩",
+      "사리면",
+      "전골사리",
+      "찌개사리",
+      "110g",
+      "라면"
+    ]
+  },
+  {
     "deal_id": "45f22971be93",
     "title": "[카카오] 순성 카시트 페스타 3종 최대혜택 168,655원 (195,000원~/무료)",
     "deal_total": 195000,
@@ -14141,7 +14178,7 @@
     "category": "게임S/W",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [
       "https://shopping.naver.com/festa/onsale/699ceb9398f1530c6f40ef49"
     ],
