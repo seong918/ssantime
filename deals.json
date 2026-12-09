@@ -1,5 +1,43 @@
 [
   {
+    "deal_id": "3b03c578abce",
+    "title": "[네이버] 반스 LX 어센틱 남녀공용 옐로우 더스트 (37,420원/무료)",
+    "deal_total": 37420,
+    "shipping_known": true,
+    "shipping_fee": 0,
+    "lprice": 45780,
+    "gap": 8360,
+    "mall_name": null,
+    "buy_url": "https://smartstore.naver.com/giheung106/products/13766119528",
+    "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&&no=755230",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_9095860/90958607993.jpg?type=f300",
+    "created_iso": "2026-12-09T08:14:58.244857+00:00",
+    "naver_url": null,
+    "naver_product_id": "90958607993",
+    "buy_url_orig": "",
+    "price_label": "",
+    "discount_guide": "1. 상품 쿠폰 발급 후 적용 시 41,580원 → 37,420원(최대할인가)\n2. 무료배송",
+    "product_summary": "반스 LX 어센틱 Lx Authentic Yellow Dust(VN000D9NFLR) 남녀공용 신발입니다.\n옐로우 더스트 컬러의 캔버스 로우탑 스니커즈입니다.\n남녀공용 사이즈로 다양하게 사이즈를 선택할 수 있습니다.",
+    "source_site": "ppomppu",
+    "category": "의류/잡화",
+    "category_bucket": "패션",
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [],
+    "tags": [
+      "반스",
+      "vans",
+      "어센틱",
+      "authentic",
+      "LX 어센틱",
+      "옐로우 더스트",
+      "Yellow Dust",
+      "스니커즈",
+      "캔버스화",
+      "VN000D9NFLR"
+    ]
+  },
+  {
     "deal_id": "b7741eef552c",
     "title": "Midea 인덕션 3구",
     "deal_total": 178790,
@@ -13400,7 +13438,7 @@
     "category": "기타",
     "category_bucket": "패션",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "아메리칸투어리스터",
@@ -13437,7 +13475,7 @@
     "category": "기타",
     "category_bucket": "생활",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "쥬비렉스",
@@ -13473,7 +13511,7 @@
     "category": "식품/건강",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "칸쵸호빵",
@@ -13510,7 +13548,7 @@
     "category": "PC/하드웨어",
     "category_bucket": "전자",
     "is_end": true,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "필립스",
@@ -13548,7 +13586,7 @@
     "category": "먹거리",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [
       "https://shopping.naver.com/festa/onsale/699ceb9398f1530c6f40ef49"
     ],
@@ -13586,7 +13624,7 @@
     "category": "먹거리",
     "category_bucket": "식품",
     "is_end": true,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "오리온",
