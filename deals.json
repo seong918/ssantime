@@ -1,5 +1,42 @@
 [
   {
+    "deal_id": "c191c55871f4",
+    "title": "김해 뒷고기 한돈1+ 1kg(500gx2팩)",
+    "deal_total": 11350,
+    "shipping_known": false,
+    "shipping_fee": null,
+    "lprice": 14470,
+    "gap": 3120,
+    "mall_name": null,
+    "buy_url": "https://www.lotteon.com/p/product/LO2823127258?entryPoint=bo",
+    "source_url": "https://arca.live/b/hotdeal/191635634",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_6070521/60705213616.jpg?type=f300",
+    "created_iso": "2026-12-09T00:05:08.024102+00:00",
+    "naver_url": null,
+    "naver_product_id": "60705213616",
+    "buy_url_orig": "",
+    "price_label": "11,350원",
+    "discount_guide": "1. 상품할인: 스토어 즉시할인 10% -2,410원\n2. 상품할인: 롯데ON 즉시할인 30% -6,530원\n3. 상품할인: 소담상회 서울숲 20% 12월 -3,050원 (3장)\n4. 결제할인: NH농협카드 7% 즉시할인 -850원\n5. 결제할인: 카카오페이 머니 7% 즉시할인 -850원\n6. 결제할인: KB국민카드 5% 즉시할인 -610원\n7. 결제할인: 네이버페이 5% 즉시할인 -610원\n8. 결제할인: 삼성페이 롯데카드 5% 즉시할인 -610원\n9. 결제할인: 삼성페이 삼성카드 5% 즉시할인 -610원\n10. 결제할인: 삼성페이 우리BC카드 5% 즉시할인 -610원\n11. 결제할인: 삼성페이 우리카드 5% 즉시할인 -610원\n※ 롯데멤버스카드 20% 즉시할인, 롯데카드 3% 즉시할인은 주문금액 부족으로 적용되지 않습니다.\n※ 상품할인과 결제할인을 모두 적용하면 11,350원입니다.",
+    "product_summary": "국내산 한돈 1+등급 쫄깃한 모둠 뒷고기입니다.\n500g 2팩으로 총 1kg 구성입니다.\n구이와 찌개용으로 활용하기 좋습니다.\n원산지는 상품상세를 참조하시기 바랍니다.",
+    "source_site": "arca",
+    "category": "식품",
+    "category_bucket": "식품",
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [],
+    "tags": [
+      "한돈",
+      "뒷고기",
+      "모둠뒷고기",
+      "돼지고기",
+      "1+등급",
+      "국내산",
+      "구이",
+      "찌개",
+      "1kg"
+    ]
+  },
+  {
     "deal_id": "57d8a20d4240",
     "title": "지아자 산양유 나이트크림, 50ml, 3개",
     "deal_total": 10900,
@@ -2268,7 +2305,7 @@
     "source_site": "ppomppu",
     "category": "식품/건강",
     "category_bucket": "식품",
-    "is_end": false,
+    "is_end": true,
     "is_expired": false,
     "coupon_urls": [],
     "tags": [
@@ -14104,7 +14141,7 @@
     "category": "게임S/W",
     "category_bucket": "전자",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "니어오토마타",
@@ -14141,7 +14178,7 @@
     "category": "의류",
     "category_bucket": "패션",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "아디다스",
@@ -14178,7 +14215,7 @@
     "category": "먹거리",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "암바사",

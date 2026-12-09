@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://ssantime.com/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://ssantime.com/category/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://ssantime.com/category/digital.html</loc>
@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://ssantime.com/category/food.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://ssantime.com/category/living.html</loc>
@@ -118,7 +118,7 @@
   </url>
   <url>
     <loc>https://ssantime.com/k/index.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://ssantime.com/k/%EB%AA%A8%EB%8B%88%ED%84%B0.html</loc>
@@ -130,7 +130,7 @@
   </url>
   <url>
     <loc>https://ssantime.com/k/%EC%9E%90%EC%BC%93.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://ssantime.com/k/%EC%B2%AD%EC%86%8C%EA%B8%B0.html</loc>
@@ -454,7 +454,7 @@
   </url>
   <url>
     <loc>https://ssantime.com/k/%EC%BB%A4%ED%94%BC%EB%A8%B8%EC%8B%A0.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://ssantime.com/k/%EC%BB%A4%ED%94%BC%EB%AF%B9%EC%8A%A4.html</loc>
@@ -550,7 +550,7 @@
   </url>
   <url>
     <loc>https://ssantime.com/k/%ED%83%84%EC%82%B0%EC%9D%8C%EB%A3%8C.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://ssantime.com/k/%ED%95%B8%EB%93%9C%EC%9B%8C%EC%8B%9C.html</loc>
@@ -1299,6 +1299,10 @@
   <url>
     <loc>https://ssantime.com/k/%ED%9B%84%EB%94%94.html</loc>
     <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://ssantime.com/deals/c191c55871f4.html</loc>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://ssantime.com/deals/57d8a20d4240.html</loc>
