@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "dataset_name": "싼타임 현재 활성 온라인 핫딜 가격 비교 스냅샷",
   "canonical_url": "https://ssantime.com/research/",
-  "snapshot_updated_at": "2026-12-09T02:30:32.241865+00:00",
+  "snapshot_updated_at": "2026-12-09T03:33:05.496768+00:00",
   "active_record_span": {
     "from": "2026-12-02T03:52:20.106236+00:00",
-    "to": "2026-12-09T02:30:32.241865+00:00",
+    "to": "2026-12-09T03:33:05.496768+00:00",
     "from_date_kst": "2026-12-02",
     "to_date_kst": "2026-12-09",
     "retention_policy_days": 7
@@ -17,74 +17,74 @@
     "comparison_baseline": "수집 시점에 같은 상품 후보로 자동 매칭한 네이버 쇼핑 비교가"
   },
   "metrics": {
-    "active_verified_deals": 364,
-    "strict_comparable_deals": 195,
-    "median_savings_krw": 5900,
+    "active_verified_deals": 368,
+    "strict_comparable_deals": 196,
+    "median_savings_krw": 5895,
     "median_discount_percent": 23.8,
-    "shipping_known_deals": 195,
-    "shipping_unknown_deals": 169,
+    "shipping_known_deals": 196,
+    "shipping_unknown_deals": 172,
     "coupang_deals": 54,
-    "coupang_share_percent": 14.8,
+    "coupang_share_percent": 14.7,
     "identified_marketplace_labels": 54,
     "marketplace_unknown_deals": 0
   },
   "categories": [
     {
       "name": "전자",
-      "count": 63,
-      "share_percent": 17.3
+      "count": 64,
+      "share_percent": 17.4
     },
     {
       "name": "식품",
-      "count": 176,
-      "share_percent": 48.4
+      "count": 179,
+      "share_percent": 48.6
     },
     {
       "name": "생활",
       "count": 53,
-      "share_percent": 14.6
+      "share_percent": 14.4
     },
     {
       "name": "패션",
       "count": 63,
-      "share_percent": 17.3
+      "share_percent": 17.1
     },
     {
       "name": "기타",
       "count": 9,
-      "share_percent": 2.5
+      "share_percent": 2.4
     }
   ],
   "marketplaces": [
     {
       "name": "네이버 스마트스토어",
-      "count": 60,
-      "share_percent": 16.5
+      "count": 61,
+      "share_percent": 16.6
     },
     {
       "name": "롯데ON",
       "count": 57,
-      "share_percent": 15.7
+      "share_percent": 15.5
     },
     {
       "name": "쿠팡",
       "count": 54,
-      "share_percent": 14.8
+      "share_percent": 14.7
     },
     {
       "name": "G마켓",
-      "count": 32,
-      "share_percent": 8.8
+      "count": 33,
+      "share_percent": 9.0
+    },
+    {
+      "name": "11번가",
+      "count": 21,
+      "share_percent": 5.7
     },
     {
       "name": "카카오 스토어",
       "count": 21,
-      "share_percent": 5.8
-    },
-    {
-      "name": "11번가",
-      "count": 19,
-      "share_percent": 5.2
+      "share_percent": 5.7
     },
     {
       "name": "무신사",
@@ -99,7 +99,7 @@
     {
       "name": "jnmall",
       "count": 9,
-      "share_percent": 2.5
+      "share_percent": 2.4
     },
     {
       "name": "clink.ka…",
@@ -119,29 +119,29 @@
     {
       "name": "기타 판매처",
       "count": 70,
-      "share_percent": 19.2
+      "share_percent": 19.0
     }
   ],
   "source_communities": [
     {
       "name": "뽐뿌",
-      "count": 200,
-      "share_percent": 54.9
+      "count": 201,
+      "share_percent": 54.6
     },
     {
       "name": "에펨코리아",
-      "count": 102,
-      "share_percent": 28.0
+      "count": 104,
+      "share_percent": 28.3
     },
     {
       "name": "아카라이브",
       "count": 51,
-      "share_percent": 14.0
+      "share_percent": 13.9
     },
     {
       "name": "루리웹",
-      "count": 11,
-      "share_percent": 3.0
+      "count": 12,
+      "share_percent": 3.3
     }
   ],
   "methodology": [
