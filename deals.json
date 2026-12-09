@@ -1,5 +1,32 @@
 [
   {
+    "deal_id": "ed555738e1d0",
+    "title": "LG 오브제 제습기 13L 타임딜 + 라이브쿠폰",
+    "deal_total": 339300,
+    "shipping_known": false,
+    "shipping_fee": null,
+    "lprice": 376370,
+    "gap": 37070,
+    "mall_name": null,
+    "buy_url": "https://bitl.bz/api@MEjlJS2L",
+    "source_url": "https://www.fmkorea.com/10642062157",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_4857951/48579518324.jpg?type=f300",
+    "created_iso": "2026-12-09T14:14:31.059818+00:00",
+    "naver_url": null,
+    "naver_product_id": "48579518324",
+    "buy_url_orig": "https://www.lge.co.kr/product/dehumidifiers/dq134mwec-akor?sKwd=%EC%A0%9C%EC%8A%B5%EA%B8%B0&sTab=unit_product_list&sRank=2",
+    "price_label": "339,300원",
+    "discount_guide": null,
+    "product_summary": null,
+    "source_site": "fmkorea",
+    "category": "가전제품",
+    "category_bucket": null,
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [],
+    "tags": []
+  },
+  {
     "deal_id": "767c5011eb5f",
     "title": "[11번가] NEW 카스0.00 제로 350ml 24캔 + 캠핑용 버킷백1개 (18,880원/무배)",
     "deal_total": 18880,
@@ -12840,7 +12867,7 @@
     "category": "식품/건강",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "올반",
@@ -12876,7 +12903,7 @@
     "category": "식품/건강",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "퓨어스",
@@ -12912,7 +12939,7 @@
     "category": "가전/가구",
     "category_bucket": "전자",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "경동나비엔",
@@ -12949,7 +12976,7 @@
     "category": "의류",
     "category_bucket": "패션",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "아디다스",
@@ -12985,7 +13012,7 @@
     "category": "의류",
     "category_bucket": "패션",
     "is_end": true,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "무신사 스탠다드",
