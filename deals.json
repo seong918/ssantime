@@ -1,5 +1,32 @@
 [
   {
+    "deal_id": "e67fcf125a1a",
+    "title": "[네이버] 오울트리 바나나칩 60g 3+3봉 (10,500원/무료배송)",
+    "deal_total": 10500,
+    "shipping_known": true,
+    "shipping_fee": 0,
+    "lprice": 13500,
+    "gap": 3000,
+    "mall_name": null,
+    "buy_url": "https://smartstore.naver.com/ehglobal_official/products/7618037408",
+    "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&&no=755608",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_8928652/89286523853.jpg?type=f300",
+    "created_iso": "2026-12-10T11:15:32.295337+00:00",
+    "naver_url": null,
+    "naver_product_id": "89286523853",
+    "buy_url_orig": "",
+    "price_label": "",
+    "discount_guide": null,
+    "product_summary": null,
+    "source_site": "ppomppu",
+    "category": "식품/건강",
+    "category_bucket": null,
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [],
+    "tags": []
+  },
+  {
     "deal_id": "82eb1821ad6e",
     "title": "[네이버] 오브룸 탑미스트 순환식 가습기 10L+무빙휠 (134,850원/무료)",
     "deal_total": 134850,
@@ -12631,7 +12658,7 @@
     "category": "의류/잡화",
     "category_bucket": "패션",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "아이더",
@@ -12668,7 +12695,7 @@
     "category": "식품/건강",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "한우",
@@ -12706,7 +12733,7 @@
     "category": "의류/잡화",
     "category_bucket": "패션",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "베네통",
@@ -12743,7 +12770,7 @@
     "category": "의류/잡화",
     "category_bucket": "패션",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "에어워크",
@@ -12778,7 +12805,7 @@
     "category": "기타",
     "category_bucket": "전자",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "알록",
@@ -12816,7 +12843,7 @@
     "category": "식품/건강",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "약선푸드",
@@ -12853,7 +12880,7 @@
     "category": "의류",
     "category_bucket": "패션",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "테슬라",
