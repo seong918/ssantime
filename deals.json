@@ -1,5 +1,41 @@
 [
   {
+    "deal_id": "8f00971833e0",
+    "title": "농심 사리곰탕면 110g 15개",
+    "deal_total": 11470,
+    "shipping_known": false,
+    "shipping_fee": null,
+    "lprice": 15250,
+    "gap": 3780,
+    "mall_name": null,
+    "buy_url": "https://link.coupang.com/a/joTj75cC4G",
+    "source_url": "https://arca.live/b/hotdeal/191928016",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_3914750/39147500622.57.jpg?type=f300",
+    "created_iso": "2026-12-11T16:42:23.046516+00:00",
+    "naver_url": null,
+    "naver_product_id": "39147500622",
+    "buy_url_orig": "https://www.coupang.com/vp/products/2437845?itemId=1044016&vendorItemId=3000415630",
+    "price_label": "11,470원",
+    "discount_guide": "1. 15% 할인가 적용: 11,470원 (100g당 695원, 정가 13,550원)\n2. 2,080원 쿠폰할인 적용",
+    "product_summary": "농심 사리곰탕면 110g 15개입(5개입 X 3개 X 1개) 구성의 봉지라면입니다.\n개당 중량 110g, 봉지당 490kcal이며 15개 총 중량은 550g(110g×5입) 단위로 구성됩니다.\n진한 곰탕 국물 맛을 담은 사리곰탕면 제품입니다.",
+    "source_site": "arca",
+    "category": "식품",
+    "category_bucket": "식품",
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [],
+    "tags": [
+      "농심",
+      "사리곰탕면",
+      "곰탕면",
+      "봉지라면",
+      "라면",
+      "곰탕",
+      "농심라면",
+      "110g"
+    ]
+  },
+  {
     "deal_id": "2830e5686047",
     "title": "[카카오] PC소재 금고형 알루미늄 프레임 여행용 캐리어 (59,900원/무료)",
     "deal_total": 59900,
@@ -12560,7 +12596,7 @@
     "category": "컴퓨터",
     "category_bucket": "전자",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "다얼유",
@@ -12597,7 +12633,7 @@
     "category": "식품/건강",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "떡볶이",
@@ -12634,7 +12670,7 @@
     "category": "SW/게임",
     "category_bucket": "전자",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "프래그마타",
