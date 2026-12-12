@@ -17,11 +17,11 @@
     "comparison_baseline": "수집 시점에 같은 상품 후보로 자동 매칭한 네이버 쇼핑 비교가"
   },
   "metrics": {
-    "active_verified_deals": 334,
-    "strict_comparable_deals": 172,
-    "median_savings_krw": 6037,
-    "median_discount_percent": 24.9,
-    "shipping_known_deals": 172,
+    "active_verified_deals": 333,
+    "strict_comparable_deals": 171,
+    "median_savings_krw": 6075,
+    "median_discount_percent": 24.7,
+    "shipping_known_deals": 171,
     "shipping_unknown_deals": 162,
     "coupang_deals": 54,
     "coupang_share_percent": 16.2,
@@ -36,8 +36,8 @@
     },
     {
       "name": "식품",
-      "count": 160,
-      "share_percent": 47.9
+      "count": 159,
+      "share_percent": 47.7
     },
     {
       "name": "생활",
@@ -73,8 +73,8 @@
     },
     {
       "name": "G마켓",
-      "count": 30,
-      "share_percent": 9.0
+      "count": 29,
+      "share_percent": 8.7
     },
     {
       "name": "카카오 스토어",
@@ -125,13 +125,13 @@
   "source_communities": [
     {
       "name": "뽐뿌",
-      "count": 177,
-      "share_percent": 53.0
+      "count": 176,
+      "share_percent": 52.9
     },
     {
       "name": "에펨코리아",
       "count": 99,
-      "share_percent": 29.6
+      "share_percent": 29.7
     },
     {
       "name": "아카라이브",
