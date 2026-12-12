@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "dataset_name": "싼타임 현재 활성 온라인 핫딜 가격 비교 스냅샷",
   "canonical_url": "https://ssantime.com/research/",
-  "snapshot_updated_at": "2026-12-12T00:33:59.868105+00:00",
+  "snapshot_updated_at": "2026-12-12T01:06:34.893878+00:00",
   "active_record_span": {
-    "from": "2026-12-05T00:55:34.683480+00:00",
-    "to": "2026-12-12T00:33:59.868105+00:00",
+    "from": "2026-12-05T02:52:20.291674+00:00",
+    "to": "2026-12-12T01:06:34.893878+00:00",
     "from_date_kst": "2026-12-05",
     "to_date_kst": "2026-12-12",
     "retention_policy_days": 7
@@ -17,14 +17,14 @@
     "comparison_baseline": "수집 시점에 같은 상품 후보로 자동 매칭한 네이버 쇼핑 비교가"
   },
   "metrics": {
-    "active_verified_deals": 334,
+    "active_verified_deals": 333,
     "strict_comparable_deals": 168,
     "median_savings_krw": 6097,
     "median_discount_percent": 25.2,
     "shipping_known_deals": 168,
-    "shipping_unknown_deals": 166,
-    "coupang_deals": 52,
-    "coupang_share_percent": 15.6,
+    "shipping_unknown_deals": 165,
+    "coupang_deals": 51,
+    "coupang_share_percent": 15.3,
     "identified_marketplace_labels": 46,
     "marketplace_unknown_deals": 0
   },
@@ -37,12 +37,12 @@
     {
       "name": "식품",
       "count": 161,
-      "share_percent": 48.2
+      "share_percent": 48.3
     },
     {
       "name": "생활",
-      "count": 39,
-      "share_percent": 11.7
+      "count": 38,
+      "share_percent": 11.4
     },
     {
       "name": "패션",
@@ -63,8 +63,8 @@
     },
     {
       "name": "쿠팡",
-      "count": 52,
-      "share_percent": 15.6
+      "count": 51,
+      "share_percent": 15.3
     },
     {
       "name": "롯데ON",
@@ -83,13 +83,13 @@
     },
     {
       "name": "토스쇼핑",
-      "count": 22,
-      "share_percent": 6.6
+      "count": 21,
+      "share_percent": 6.3
     },
     {
       "name": "11번가",
-      "count": 16,
-      "share_percent": 4.8
+      "count": 17,
+      "share_percent": 5.1
     },
     {
       "name": "무신사",
@@ -126,17 +126,17 @@
     {
       "name": "뽐뿌",
       "count": 174,
-      "share_percent": 52.1
+      "share_percent": 52.3
     },
     {
       "name": "에펨코리아",
       "count": 101,
-      "share_percent": 30.2
+      "share_percent": 30.3
     },
     {
       "name": "아카라이브",
-      "count": 52,
-      "share_percent": 15.6
+      "count": 51,
+      "share_percent": 15.3
     },
     {
       "name": "루리웹",
