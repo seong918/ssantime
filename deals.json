@@ -1,5 +1,41 @@
 [
   {
+    "deal_id": "26c7e6e5243a",
+    "title": "[네이버] 데카트론 아동용 인라인스케이트 피트3 (59,770원/무료)",
+    "deal_total": 59770,
+    "shipping_known": true,
+    "shipping_fee": 0,
+    "lprice": 63920,
+    "gap": 4150,
+    "mall_name": "네이버",
+    "buy_url": "https://brand.naver.com/decathlonkorea/products/13365021897",
+    "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&&no=755997",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_5962921/59629214871.20260827100820.jpg?type=f300",
+    "created_iso": "2026-12-12T04:40:14.213990+00:00",
+    "naver_url": "https://search.shopping.naver.com/catalog/59629214871",
+    "naver_product_id": "59629214871",
+    "buy_url_orig": "",
+    "price_label": "",
+    "discount_guide": "1. 쿠폰 받기 적용 시 20% 할인된 63,920원, 최대할인가 59,770원\n2. 네이버 현대카드 Ed3 결제 시 최대 5,977 포인트 적립 가능\n3. 행사카드 결제 시 최대 50,000원 추가 할인\n4. 최대 적립 포인트 9,114원 / 최대 12개월 무이자 할부\n※ 무료배송",
+    "product_summary": "데카트론 아동용 인라인스케이트 피트3(FIT3)입니다.\n손목·팔꿈치·무릎 보호대와 헬멧을 추가 옵션으로 선택할 수 있습니다.\n성장기 아이의 발 크기를 고려해 10~20mm 정도 여유 있는 사이즈 구매가 권장됩니다.\n전국 스타필드 내 데카트론 매장에서 실물을 확인한 뒤 구매하실 수 있습니다.",
+    "source_site": "ppomppu",
+    "category": "기타",
+    "category_bucket": "패션",
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [],
+    "tags": [
+      "데카트론",
+      "decathlon",
+      "인라인스케이트",
+      "피트3",
+      "FIT3",
+      "아동용",
+      "어린이 인라인",
+      "보호대"
+    ]
+  },
+  {
     "deal_id": "b5ed266f0a47",
     "title": "[29CM] 블랙야크 공용 클라이밍 스톤마스터 라이트 다운자켓 (카카오194,000원/무료)",
     "deal_total": 194000,
@@ -12567,7 +12603,7 @@
     "category": "음식",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "오리온",
@@ -12604,7 +12640,7 @@
     "category": "식품/건강",
     "category_bucket": "식품",
     "is_end": true,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "풀무원",
@@ -12640,7 +12676,7 @@
     "category": "먹거리",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "라인바싸",
