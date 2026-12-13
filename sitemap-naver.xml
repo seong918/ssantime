@@ -33,7 +33,7 @@
   </url>
   <url>
     <loc>https://ssantime.com/research/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://ssantime.com/landing.html</loc>
@@ -118,7 +118,7 @@
   </url>
   <url>
     <loc>https://ssantime.com/k/index.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://ssantime.com/k/%EB%AA%A8%EB%8B%88%ED%84%B0.html</loc>
@@ -305,11 +305,11 @@
     <lastmod>2026-12-13</lastmod>
   </url>
   <url>
-    <loc>https://ssantime.com/k/%EB%B0%98%ED%8C%94%ED%8B%B0.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <loc>https://ssantime.com/k/%EC%9C%A0%EC%A0%95%EB%9E%80.html</loc>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
-    <loc>https://ssantime.com/k/%EC%9C%A0%EC%A0%95%EB%9E%80.html</loc>
+    <loc>https://ssantime.com/k/%EB%B0%98%ED%8C%94%ED%8B%B0.html</loc>
     <lastmod>2026-12-10</lastmod>
   </url>
   <url>
@@ -881,6 +881,10 @@
     <lastmod>2026-12-13</lastmod>
   </url>
   <url>
+    <loc>https://ssantime.com/k/%EC%B9%AB%EC%86%94.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
     <loc>https://ssantime.com/k/%ED%81%B4%EB%A6%AC%EB%84%88.html</loc>
     <lastmod>2026-11-23</lastmod>
   </url>
@@ -981,10 +985,6 @@
     <lastmod>2026-12-03</lastmod>
   </url>
   <url>
-    <loc>https://ssantime.com/k/%EB%B3%B6%EC%9D%8C%EB%A9%B4.html</loc>
-    <lastmod>2026-12-08</lastmod>
-  </url>
-  <url>
     <loc>https://ssantime.com/k/%EB%B6%80%EC%B8%A0.html</loc>
     <lastmod>2026-12-07</lastmod>
   </url>
@@ -1050,15 +1050,11 @@
   </url>
   <url>
     <loc>https://ssantime.com/k/%EC%A7%84%EB%9D%BC%EB%A9%B4.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://ssantime.com/k/%EC%B6%94%EC%96%B4%ED%83%95.html</loc>
     <lastmod>2026-12-08</lastmod>
-  </url>
-  <url>
-    <loc>https://ssantime.com/k/%EC%B9%AB%EC%86%94.html</loc>
-    <lastmod>2026-11-17</lastmod>
   </url>
   <url>
     <loc>https://ssantime.com/k/%EC%BA%94%EA%B9%80.html</loc>
@@ -1195,6 +1191,10 @@
   <url>
     <loc>https://ssantime.com/k/%EB%B2%A0%EA%B0%9C%EC%BB%A4%EB%B2%84.html</loc>
     <lastmod>2026-11-27</lastmod>
+  </url>
+  <url>
+    <loc>https://ssantime.com/k/%EB%B6%88%EB%8B%AD%EB%B3%B6%EC%9D%8C%EB%A9%B4.html</loc>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://ssantime.com/k/%EB%B8%94%EB%A0%8C%EB%8D%94.html</loc>
@@ -1339,6 +1339,26 @@
   <url>
     <loc>https://ssantime.com/k/%ED%9B%84%EB%94%94.html</loc>
     <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://ssantime.com/deals/7f0b60123f16.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://ssantime.com/deals/4dc411d017a7.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://ssantime.com/deals/878e55f33ec8.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://ssantime.com/deals/8715c5e4f189.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://ssantime.com/deals/d568a3a519f8.html</loc>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://ssantime.com/deals/ed5b8ab6b907.html</loc>
