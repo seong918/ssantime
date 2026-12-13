@@ -1,5 +1,42 @@
 [
   {
+    "deal_id": "ccf0e6bc4b02",
+    "title": "아우라 실내건조 5.7L 고농축 섬유유연제(향 2종 중 택1 )+(증정)프라몬 탈취제 140ml (유클)",
+    "deal_total": 14590,
+    "shipping_known": false,
+    "shipping_fee": null,
+    "lprice": 20790,
+    "gap": 6200,
+    "mall_name": null,
+    "buy_url": "https://bitl.bz/api@9ZwhNCHd",
+    "source_url": "https://www.fmkorea.com/10653229240",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_5909322/59093227428.jpg?type=f300",
+    "created_iso": "2026-12-13T07:52:29.960321+00:00",
+    "naver_url": null,
+    "naver_product_id": "59093227428",
+    "buy_url_orig": "https://link.gmarket.co.kr/apBsD7e1u",
+    "price_label": "14,590원",
+    "discount_guide": "1. 상품 페이지에서 \"쿠폰받기\"를 눌러 쿠폰을 받습니다.\n2. 정상가 17,500원에서 16% 할인된 17,160원이 적용되며, 쿠폰 적용 시 최종 쿠폰가 14,590원이 됩니다.",
+    "product_summary": "LG생활건강 아우라 실내건조 고농축 섬유유연제입니다.\n용량은 5.7L이며, 제공되는 2종의 향 중 1종을 선택할 수 있습니다.\n프라몬 탈취제 140ml가 증정품으로 함께 구성됩니다.",
+    "source_site": "fmkorea",
+    "category": "생활용품",
+    "category_bucket": "생활",
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [],
+    "tags": [
+      "아우라",
+      "AURA",
+      "섬유유연제",
+      "실내건조",
+      "고농축 섬유유연제",
+      "LG생활건강",
+      "프라몬",
+      "탈취제",
+      "샤프란"
+    ]
+  },
+  {
     "deal_id": "a969b25c8f9d",
     "title": "오레오 민트초코 샌드위치 쿠키, 80g, 6개",
     "deal_total": 5810,
@@ -12374,7 +12411,7 @@
     "category": "의류/잡화",
     "category_bucket": "패션",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "무신사",
@@ -12410,7 +12447,7 @@
     "category": "기타",
     "category_bucket": "생활",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "3M",
@@ -12446,7 +12483,7 @@
     "category": "의류/잡화",
     "category_bucket": "패션",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [
       "https://www.hfashionmall.com/event/EV202611230009150/view"
     ],
@@ -12485,7 +12522,7 @@
     "category": "의류",
     "category_bucket": "패션",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "푸마",
@@ -12521,7 +12558,7 @@
     "category": "생활용품",
     "category_bucket": "생활",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "네이처하이크",
