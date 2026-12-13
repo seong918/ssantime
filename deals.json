@@ -1,5 +1,40 @@
 [
   {
+    "deal_id": "13239b1d862c",
+    "title": "(농할) 국내산 햇 양파 8kg 중품",
+    "deal_total": 8990,
+    "shipping_known": false,
+    "shipping_fee": null,
+    "lprice": 12840,
+    "gap": 3850,
+    "mall_name": null,
+    "buy_url": "https://bitl.bz/api@xxmePW34",
+    "source_url": "https://www.fmkorea.com/10652849218",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_6279368/62793686494.jpg?type=f300",
+    "created_iso": "2026-12-13T04:43:58.337271+00:00",
+    "naver_url": null,
+    "naver_product_id": "62793686494",
+    "buy_url_orig": "http://www.11st.co.kr/products/9817268512",
+    "price_label": "8,990원",
+    "discount_guide": "1. 상품 가격은 7% 할인된 12,840원입니다(정상가 13,950원).\n2. '쿠폰받기'로 쿠폰을 적용하면 35% 할인된 최대할인가 8,990원이 됩니다.\n3. 연말 감사제로 최대 5만P 적립을 받을 수 있습니다.",
+    "product_summary": "국내산 햇 양파 8kg 중품입니다.\n원산지는 국내입니다.\n중품 등급의 햇양파로 구성되어 있습니다.",
+    "source_site": "fmkorea",
+    "category": "먹거리",
+    "category_bucket": "식품",
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [],
+    "tags": [
+      "양파",
+      "햇양파",
+      "국내산 양파",
+      "양파 8kg",
+      "중품 양파",
+      "onion",
+      "농산물"
+    ]
+  },
+  {
     "deal_id": "134edc439966",
     "title": "[롯데온] 하우스 황금향 3kg (9,650원/무료)",
     "deal_total": 9650,
@@ -12558,7 +12593,7 @@
     "category": "의류/잡화",
     "category_bucket": "패션",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "네파",
@@ -12595,7 +12630,7 @@
     "category": "먹거리",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "스타벅스",
