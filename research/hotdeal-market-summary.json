@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "dataset_name": "싼타임 현재 활성 온라인 핫딜 가격 비교 스냅샷",
   "canonical_url": "https://ssantime.com/research/",
-  "snapshot_updated_at": "2026-12-15T15:31:37.718922+00:00",
+  "snapshot_updated_at": "2026-12-15T16:02:15.687605+00:00",
   "active_record_span": {
-    "from": "2026-12-08T15:44:53.425816+00:00",
-    "to": "2026-12-15T15:31:37.718922+00:00",
+    "from": "2026-12-08T19:42:13.684025+00:00",
+    "to": "2026-12-15T16:02:15.687605+00:00",
     "from_date_kst": "2026-12-09",
     "to_date_kst": "2026-12-16",
     "retention_policy_days": 7
@@ -23,9 +23,9 @@
     "median_discount_percent": 22.4,
     "shipping_known_deals": 151,
     "shipping_unknown_deals": 176,
-    "coupang_deals": 45,
-    "coupang_share_percent": 13.8,
-    "identified_marketplace_labels": 53,
+    "coupang_deals": 44,
+    "coupang_share_percent": 13.5,
+    "identified_marketplace_labels": 54,
     "marketplace_unknown_deals": 0
   },
   "categories": [
@@ -63,8 +63,8 @@
     },
     {
       "name": "쿠팡",
-      "count": 45,
-      "share_percent": 13.8
+      "count": 44,
+      "share_percent": 13.5
     },
     {
       "name": "롯데ON",
@@ -118,8 +118,8 @@
     },
     {
       "name": "기타 판매처",
-      "count": 53,
-      "share_percent": 16.2
+      "count": 54,
+      "share_percent": 16.5
     }
   ],
   "source_communities": [
@@ -130,13 +130,13 @@
     },
     {
       "name": "에펨코리아",
-      "count": 107,
-      "share_percent": 32.7
+      "count": 106,
+      "share_percent": 32.4
     },
     {
       "name": "아카라이브",
-      "count": 56,
-      "share_percent": 17.1
+      "count": 57,
+      "share_percent": 17.4
     },
     {
       "name": "루리웹",
