@@ -1,5 +1,42 @@
 [
   {
+    "deal_id": "fe5b5f92cd57",
+    "title": "이디야 아이스 아메리카노 100T + 오리지널 아메 60T",
+    "deal_total": 12084,
+    "shipping_known": false,
+    "shipping_fee": null,
+    "lprice": 17900,
+    "gap": 5816,
+    "mall_name": "네이버",
+    "buy_url": "https://bitl.bz/api@pF5vYB4C",
+    "source_url": "https://www.fmkorea.com/10663355843",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_5985507/59855070284.20260430122618.jpg?type=f300",
+    "created_iso": "2026-12-16T12:34:30.633473+00:00",
+    "naver_url": "https://search.shopping.naver.com/catalog/59855070284",
+    "naver_product_id": "59855070284",
+    "buy_url_orig": "https://www.wconcept.co.kr/Product/308902734",
+    "price_label": "12,084원",
+    "discount_guide": "1. 상품 페이지에서 '쿠폰받기'를 눌러 쿠폰을 받습니다.\n2. 쿠폰 적용 시 정상가 20,800원에서 41% 할인된 12,084원에 구매합니다.\n3. 무료배송으로 받습니다.",
+    "product_summary": "이디야 아이스 아메리카노 스틱커피입니다.\n아이스 아메리카노 100T(100g, 1g×100개입)에 오리지널 아메리카노 60T가 증정으로 포함되어 총 160T 구성입니다.\n대한민국에서 제조된 스틱형 커피로 물에 타 간편하게 즐길 수 있습니다.",
+    "source_site": "fmkorea",
+    "category": "먹거리",
+    "category_bucket": "식품",
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [],
+    "tags": [
+      "이디야",
+      "EDIYA",
+      "스틱커피",
+      "아이스 아메리카노",
+      "오리지널 아메리카노",
+      "아메리카노",
+      "커피믹스",
+      "인스턴트커피",
+      "이디야커피"
+    ]
+  },
+  {
     "deal_id": "66032e8a0966",
     "title": "[네이버] 프로젝트엠 플레스 투웨이 후드집업 (18,140원/유배)",
     "deal_total": 18140,
@@ -12686,7 +12723,7 @@
     "category": "의류/잡화",
     "category_bucket": null,
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [
       "https://www.lfmall.co.kr/app/event/115958",
       "https://www.lfmall.co.kr/app/product/TNJU6E109BK?has_init=Y"
@@ -12716,7 +12753,7 @@
     "category": "식품",
     "category_bucket": null,
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": []
   },
@@ -12743,7 +12780,7 @@
     "category": "식품",
     "category_bucket": null,
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": []
   },
@@ -12770,7 +12807,7 @@
     "category": "의류",
     "category_bucket": null,
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": []
   },
