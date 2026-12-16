@@ -1,5 +1,43 @@
 [
   {
+    "deal_id": "cc2a9b55f4d7",
+    "title": "다얼유 A87 MASTER 8K LCD 텐키리스 게이밍 기계식 키보드",
+    "deal_total": 44690,
+    "shipping_known": false,
+    "shipping_fee": null,
+    "lprice": 49000,
+    "gap": 4310,
+    "mall_name": "네이버",
+    "buy_url": "https://ko.aliexpress.com/item/1005010382507715.html",
+    "source_url": "https://arca.live/b/hotdeal/192349080",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_5919028/59190284173.20260309113649.jpg?type=f300",
+    "created_iso": "2026-12-16T03:12:44.302899+00:00",
+    "naver_url": "https://search.shopping.naver.com/catalog/59190284173",
+    "naver_product_id": "59190284173",
+    "buy_url_orig": "",
+    "price_label": "44,690원",
+    "discount_guide": "1. 결제 시 할인 코드 OQNDS99 입력 (상품 할인 금액 -70,210원, 48,790원)\n2. 프로모션 ₩40,000 구매 시 ₩4,100 할인 적용 (할인 금액 -4,100원)\n3. 코인 사용 시 추가 할인 (코인 5%, 예시 -2,440원 → 총 합계 42,250원)",
+    "product_summary": "다얼유 A87 MASTER 8K는 텐키리스(87키) 게이밍 기계식 키보드입니다.\n8000Hz 폴링레이트와 유선·2.4G·블루투스 3모드 연결을 지원하며, 1.9인치 LCD 스크린과 핫스왑을 갖추고 있습니다.\n가스켓 마운트 구조에 이중사출 PBT 키캡(체리 프로파일)과 DAREU 특주 스위치를 적용했습니다.\n구버전 A87 PRO의 리마스터링 업그레이드 모델로, 기존의 채터링을 개선했습니다.",
+    "source_site": "arca",
+    "category": "전자제품",
+    "category_bucket": "전자",
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [],
+    "tags": [
+      "다얼유",
+      "DAREU",
+      "A87 MASTER",
+      "기계식 키보드",
+      "게이밍 키보드",
+      "텐키리스",
+      "87키",
+      "핫스왑",
+      "무선 키보드",
+      "LCD 키보드"
+    ]
+  },
+  {
     "deal_id": "c7f1baa88a6f",
     "title": "[네이버] 할리스 바닐라 딜라이트 로우슈거 450mlx6병+시그니처 아메리카노 550mlx6병(16,490원/무료배송)",
     "deal_total": 16490,
@@ -1613,7 +1651,7 @@
     "source_site": "ppomppu",
     "category": "식품/건강",
     "category_bucket": "식품",
-    "is_end": false,
+    "is_end": true,
     "is_expired": false,
     "coupon_urls": [
       "https://naver.me/F4WqreWl"
