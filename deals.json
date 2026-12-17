@@ -1,5 +1,41 @@
 [
   {
+    "deal_id": "493434a9b99c",
+    "title": "[토스] 날아라 병아리콩 50g 10개 (9,460원/무배)",
+    "deal_total": 9460,
+    "shipping_known": true,
+    "shipping_fee": 0,
+    "lprice": 14700,
+    "gap": 5240,
+    "mall_name": "네이버",
+    "buy_url": "https://toss.shopping/t/2176978631",
+    "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&&no=757338",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_6241608/62416087385.20261117151027.jpg?type=f300",
+    "created_iso": "2026-12-17T16:41:59.318831+00:00",
+    "naver_url": "https://search.shopping.naver.com/catalog/62416087385",
+    "naver_product_id": "62416087385",
+    "buy_url_orig": "",
+    "price_label": "",
+    "discount_guide": "1. 선착순특가로 정가 14,900원에서 36% 할인된 9,460원에 구매합니다 (무료배송)\n2. 토스프라임 가입 시 최대 661원 적립됩니다\n※ 이 상품은 하루 최대 1개까지 구매할 수 있습니다",
+    "product_summary": "무가당 건조 병아리콩 간식으로, 50g 봉지 10개 구성입니다.\n한 봉지는 병아리콩 99%로 만들어졌으며, 50g당 77kcal입니다.\n식물성 단백질과 식이섬유를 함유하고 있습니다.\n100g당 1,892원이며, 봉당 946원 수준입니다.",
+    "source_site": "ppomppu",
+    "category": "식품/건강",
+    "category_bucket": "식품",
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [],
+    "tags": [
+      "병아리콩",
+      "날아라병아리콩",
+      "이집트콩",
+      "무가당",
+      "식물성단백질",
+      "식이섬유",
+      "건강간식",
+      "병아리콩스낵"
+    ]
+  },
+  {
     "deal_id": "47bc062d2510",
     "title": "[오늘의집] 비트 딥클린 파워 액체세제 3L x 2개 + 겸용 300g 증정 (13,940원/무배)",
     "deal_total": 13940,
@@ -12172,7 +12208,7 @@
     "category": "PC/가전",
     "category_bucket": "전자",
     "is_end": true,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "레노버",
@@ -12210,7 +12246,7 @@
     "category": "식품/건강",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "딸기",
@@ -12245,7 +12281,7 @@
     "category": "식품/건강",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [
       "https://shopping.naver.com/event/6ae80bb199587a3115b64f94"
     ],
@@ -12284,7 +12320,7 @@
     "category": "식품",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "리솔라",
@@ -12320,7 +12356,7 @@
     "category": "식품",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "아미고",
