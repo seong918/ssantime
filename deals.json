@@ -1,5 +1,41 @@
 [
   {
+    "deal_id": "a51625d9a329",
+    "title": "대광어회/도다리회 500g",
+    "deal_total": 17580,
+    "shipping_known": false,
+    "shipping_fee": null,
+    "lprice": 20670,
+    "gap": 3090,
+    "mall_name": null,
+    "buy_url": "https://bitl.bz/api@5vFEMAMB",
+    "source_url": "https://www.fmkorea.com/10666279802",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_6168184/61681840539.3.jpg?type=f300",
+    "created_iso": "2026-12-17T11:22:25.349016+00:00",
+    "naver_url": null,
+    "naver_product_id": "61681840539",
+    "buy_url_orig": "https://link.gmarket.co.kr/LYGNrQ7tUk",
+    "price_label": "17,580원",
+    "discount_guide": "1. 상품 상세의 '쿠폰 더받기'로 쿠폰을 받으면 18,590원에서 쿠폰가 17,580원이 적용됩니다\n2. 2개 이상 구매 시 개당 500원 추가 할인됩니다",
+    "product_summary": "국내산 자연산 대광어회 400g+100g 또는 자연산 도다리회 400g+100g 회 상품입니다.\n각 팩은 400g에 100g이 추가된 구성이며, 원산지는 상세설명 참조로 안내됩니다.\n기본 형태는 필렛이며, 썰어져서 오는 형태는 추가금이 있습니다.",
+    "source_site": "fmkorea",
+    "category": "먹거리",
+    "category_bucket": "식품",
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [],
+    "tags": [
+      "광어회",
+      "대광어회",
+      "도다리회",
+      "자연산회",
+      "회",
+      "횟감",
+      "필렛",
+      "국내산"
+    ]
+  },
+  {
     "deal_id": "9b58a4ae0b9b",
     "title": "[네이버] 서울우유 초코우유 냉장 300ml x 10개 (11,900원/무료)",
     "deal_total": 11900,
@@ -12066,7 +12102,7 @@
     "category": "식품/건강",
     "category_bucket": null,
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": []
   },
@@ -12093,7 +12129,7 @@
     "category": "가전/가구",
     "category_bucket": null,
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": []
   },
@@ -12120,7 +12156,7 @@
     "category": "식품/건강",
     "category_bucket": null,
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": []
   },
@@ -12147,7 +12183,7 @@
     "category": "식품/건강",
     "category_bucket": null,
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": []
   },
@@ -12174,7 +12210,7 @@
     "category": "전자제품",
     "category_bucket": null,
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": []
   },
@@ -12201,7 +12237,7 @@
     "category": "PC제품",
     "category_bucket": null,
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [
       "https://shopping.naver.com/event/6ae80bb199587a3115b64f94"
     ],
