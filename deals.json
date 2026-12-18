@@ -1,5 +1,42 @@
 [
   {
+    "deal_id": "97f8f24dbded",
+    "title": "[네이버] 맛난 구운란 대란 60구 (11,550원/무료)",
+    "deal_total": 11550,
+    "shipping_known": true,
+    "shipping_fee": 0,
+    "lprice": 15890,
+    "gap": 4340,
+    "mall_name": null,
+    "buy_url": "https://view.shoppinglive.naver.com/lives/2134407",
+    "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&&no=757449",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_6211048/62110486855.jpg?type=f300",
+    "created_iso": "2026-12-18T07:41:06.380442+00:00",
+    "naver_url": null,
+    "naver_product_id": "62110486855",
+    "buy_url_orig": "",
+    "price_label": "",
+    "discount_guide": "1. 알림받기 쿠폰 발급 시 1,000원 추가 할인\n2. 멤버십 가입 시 최대 적립 포인트 399원 적립\n3. 행사카드 결제 시 최대 50,000원 추가 할인",
+    "product_summary": "네이버에서 판매하는 (이앤티) 맛난 구운란 대란 제품입니다.\n60구 11,550원(개당 192원), 30구 7,280원(개당 242원)으로 구성되어 있습니다.\n원산지는 국산이며, HACCP 식품안전관리인증을 받은 제품입니다.\n함께 국내산 우리콩 프로틴 6개입(6,930원)과 수제 그래놀라 300g(9,590원)도 판매 중입니다.",
+    "source_site": "ppomppu",
+    "category": "식품/건강",
+    "category_bucket": "식품",
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [],
+    "tags": [
+      "구운란",
+      "맛달걀",
+      "구운계란",
+      "계란",
+      "달걀",
+      "대란",
+      "이앤티",
+      "국산계란",
+      "60구"
+    ]
+  },
+  {
     "deal_id": "905148bd0427",
     "title": "[반다이몰] 젤다의 전설 웨폰 컬렉션(54,000원)",
     "deal_total": 54000,
@@ -11959,7 +11996,7 @@
     "category": "식품/건강",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "라인바싸",
@@ -11996,7 +12033,7 @@
     "category": "가전제품",
     "category_bucket": "전자",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [
       "https://shopping.naver.com/event/6af5502de28d6102b4921e5c"
     ],
@@ -12036,7 +12073,7 @@
     "category": "PC제품",
     "category_bucket": "전자",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "VXE",
@@ -12073,7 +12110,7 @@
     "category": "먹거리",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "사조",
