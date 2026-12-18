@@ -1,5 +1,43 @@
 [
   {
+    "deal_id": "9ae2dec90b3f",
+    "title": "닛신식품 라왕 라오 간장 라면 113g x 12개",
+    "deal_total": 31620,
+    "shipping_known": false,
+    "shipping_fee": null,
+    "lprice": 38900,
+    "gap": 7280,
+    "mall_name": null,
+    "buy_url": "https://link.coupang.com/a/jAbsDXphme",
+    "source_url": "https://arca.live/b/hotdeal/192616103",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_8824278/88242781795.jpg?type=f300",
+    "created_iso": "2026-12-18T11:59:51.143771+00:00",
+    "naver_url": null,
+    "naver_product_id": "88242781795",
+    "buy_url_orig": "https://www.coupang.com/vp/products/8283900240?itemId=23884410060&vendorItemId=90907243789",
+    "price_label": "31,620원",
+    "discount_guide": "1. 20% 할인이 적용되어 39,530원 → 31,620원 (7,910원 할인, 100g당 2,332원)\n2. 쿠페이머니 결제 시 316원 쿠팡캐시 적립\n※ 로켓직구 상품으로 무료배송·무료반품 가능합니다",
+    "product_summary": "닛신식품의 일본 컵라면 '라왕(ラ王) 라오' 간장 맛입니다.\n농후 배아부 간장(背脂醤油) 국물에 논프라이면을 사용한 제품입니다.\n113g 용량의 컵라면 12개로 구성되어 있습니다.",
+    "source_site": "arca",
+    "category": "식품",
+    "category_bucket": "식품",
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [],
+    "tags": [
+      "닛신식품",
+      "NISSIN",
+      "라왕",
+      "라오",
+      "RAOH",
+      "일본컵라면",
+      "간장라면",
+      "컵라면",
+      "배아부간장",
+      "논프라이면"
+    ]
+  },
+  {
     "deal_id": "dc42014b1afd",
     "title": "[패션플러스] 빈트릴 벌키 헤비 패딩 외 다양 (35,150원/무배)",
     "deal_total": 35150,
@@ -11798,7 +11836,7 @@
     "category": "기타",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [
       "https://toss.shopping/_m/TU0D1QX3"
     ],
@@ -11835,7 +11873,7 @@
     "category": "의류",
     "category_bucket": "패션",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "챔피온",
@@ -11871,7 +11909,7 @@
     "category": "먹거리",
     "category_bucket": "식품",
     "is_end": true,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "칼집돼지왕구이",
