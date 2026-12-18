@@ -1,5 +1,41 @@
 [
   {
+    "deal_id": "16dc7a88222d",
+    "title": "[롯데온] 필라델피아 플레인 치즈케이크 28oz (19,530원/무료)",
+    "deal_total": 19530,
+    "shipping_known": true,
+    "shipping_fee": 0,
+    "lprice": 23860,
+    "gap": 4330,
+    "mall_name": "네이버",
+    "buy_url": "https://www.lotteon.com/p/product/LO2049790089",
+    "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&&no=757515",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_5968401/59684010425.20260621083413.jpg?type=f300",
+    "created_iso": "2026-12-18T12:23:33.601435+00:00",
+    "naver_url": "https://search.shopping.naver.com/catalog/59684010425",
+    "naver_product_id": "59684010425",
+    "buy_url_orig": "",
+    "price_label": "",
+    "discount_guide": "1. 상품 25% 할인가 적용으로 21,000원\n2. '쿠폰받기'로 쿠폰 적용 시 혜택가 19,530원",
+    "product_summary": "필라델피아 플레인 치즈케이크입니다.\n용량은 28oz(794g)의 대용량 제품입니다.\n냉동 보관 제품으로 크리스마스 홈파티용으로 활용하기 좋습니다.",
+    "source_site": "ppomppu",
+    "category": "식품/건강",
+    "category_bucket": "식품",
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [],
+    "tags": [
+      "필라델피아",
+      "Philadelphia",
+      "치즈케이크",
+      "cheesecake",
+      "플레인치즈케이크",
+      "냉동케이크",
+      "홈파티",
+      "디저트"
+    ]
+  },
+  {
     "deal_id": "9ae2dec90b3f",
     "title": "닛신식품 라왕 라오 간장 라면 113g x 12개",
     "deal_total": 31620,
@@ -11761,7 +11797,7 @@
     "category": "식품/건강",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "유자청",
@@ -11797,7 +11833,7 @@
     "category": "생활용품",
     "category_bucket": "생활",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [
       "https://shopping.naver.com/event/6ae9230ba231930f2ae0ca84"
     ],
