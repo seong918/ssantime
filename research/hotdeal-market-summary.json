@@ -17,14 +17,14 @@
     "comparison_baseline": "수집 시점에 같은 상품 후보로 자동 매칭한 네이버 쇼핑 비교가"
   },
   "metrics": {
-    "active_verified_deals": 303,
+    "active_verified_deals": 302,
     "strict_comparable_deals": 141,
     "median_savings_krw": 6820,
     "median_discount_percent": 22.9,
     "shipping_known_deals": 141,
-    "shipping_unknown_deals": 162,
-    "coupang_deals": 42,
-    "coupang_share_percent": 13.9,
+    "shipping_unknown_deals": 161,
+    "coupang_deals": 41,
+    "coupang_share_percent": 13.6,
     "identified_marketplace_labels": 60,
     "marketplace_unknown_deals": 0
   },
@@ -32,17 +32,17 @@
     {
       "name": "전자",
       "count": 73,
-      "share_percent": 24.1
+      "share_percent": 24.2
     },
     {
       "name": "식품",
-      "count": 125,
-      "share_percent": 41.3
+      "count": 124,
+      "share_percent": 41.1
     },
     {
       "name": "생활",
       "count": 54,
-      "share_percent": 17.8
+      "share_percent": 17.9
     },
     {
       "name": "패션",
@@ -63,8 +63,8 @@
     },
     {
       "name": "쿠팡",
-      "count": 42,
-      "share_percent": 13.9
+      "count": 41,
+      "share_percent": 13.6
     },
     {
       "name": "롯데ON",
@@ -74,7 +74,7 @@
     {
       "name": "G마켓",
       "count": 21,
-      "share_percent": 6.9
+      "share_percent": 7.0
     },
     {
       "name": "11번가",
@@ -126,17 +126,17 @@
     {
       "name": "뽐뿌",
       "count": 149,
-      "share_percent": 49.2
+      "share_percent": 49.3
     },
     {
       "name": "에펨코리아",
       "count": 99,
-      "share_percent": 32.7
+      "share_percent": 32.8
     },
     {
       "name": "아카라이브",
-      "count": 51,
-      "share_percent": 16.8
+      "count": 50,
+      "share_percent": 16.6
     },
     {
       "name": "루리웹",
