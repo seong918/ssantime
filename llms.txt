@@ -25,6 +25,8 @@
 
 ## 주요 페이지
 - [오늘의 핫딜](https://ssantime.com/): 네이버보다 싼 딜 목록(매시간 갱신)
+- [할인코드와 쿠폰](https://ssantime.com/coupons/): 판매처 행사 조건과 확인 시각. 상품 적용 여부는 결제 시 확인
+- [모바일 쿠폰 사용법](https://ssantime.com/app-coupons.html) · [중복 할인 확인](https://ssantime.com/aliexpress-coupons.html) · [적용 오류 해결](https://ssantime.com/coupon-troubleshooting.html)
 - [이용 가이드](https://ssantime.com/guide.html): 최저가 검증 방식과 이용법
 - [서비스 소개](https://ssantime.com/landing.html): 싼타임 소개 + 자주 묻는 질문
 - [편집·가격 검증 원칙](https://ssantime.com/editorial-policy.html): 운영 주체·근거·정정 정책

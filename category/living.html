@@ -38,6 +38,8 @@
   <link rel="stylesheet" href="../style.css">
   <link rel="manifest" href="/manifest.webmanifest">
   <script>window.SS_PUSH={"apiKey":"AIzaSyBYGCf2XiFP-uy5x3b-Z_eh_RpR6u-yDjQ","projectId":"ssantime-naver","messagingSenderId":"1009738371231","appId":"1:1009738371231:web:0a434891055eee1a7d12aa","vapidKey":"BK1Kn6kGcNG9FlQLpyYEp78lbM28Gzy8CZ_3YBtNPiOurYUn3K1O6DavNCBdHfVqi7jOlRwjFZ4POrV_SnKxMQA","sw":"/firebase-messaging-sw.js","topic":"deals"};</script>
+<link rel="stylesheet" href="/coupons/coupon.css?v=1">
+<script defer src="/coupons/coupon.js?v=1"></script>
 </head>
 <body class="page-category">
   <div id="app-nudge" hidden>
@@ -63,6 +65,7 @@
     <a class="cat-nav-link cat-nav-link--active" href="../category/living.html" aria-current="page">생활</a>
     <a class="cat-nav-link" href="../category/fashion.html">패션</a>
     <a class="cat-nav-link" href="../category/etc.html">기타</a>
+    <a class="cat-nav-link" data-coupon-link="category" href="/coupons/">할인코드</a>
     <a class="cat-nav-link cat-nav-link--guide" href="../guide.html">이용 가이드</a>
   </nav>
   <div class="controls" role="search">
@@ -83,7 +86,7 @@
     </div>
   </div>
   <ul class="deal-grid" id="deal-grid">
-    <li class="card" data-pct="26" data-price="188000" data-gap="68800" data-ts="2026-12-19T06:45:40.924416+00:00" data-mall="네이버 스마트스토어" data-category="생활" data-title="[겜우리](ps5)드퀘 몬스터즈4 한정판 구성품만 188,000원무배 [겜우리](ps5)드퀘몬스터즈4한정판구성품만188,000원무배 ㄱㅇㄹㄷㅋㅁㅅㅌㅈㅎㅈㅍㄱㅅㅍㅁㅇㅁㅂ" data-search="[겜우리](ps5)드퀘 몬스터즈4 한정판 구성품만 188,000원무배 네이버 스마트스토어 드래곤퀘스트 드퀘 몬스터즈4 dragon quest monsters 한정판 게임굿즈 피규어 슬라임 반다이남코 [겜우리](ps5)드퀘몬스터즈4한정판구성품만188,000원무배네이버스마트스토어드래곤퀘스트드퀘몬스터즈4dragonquestmonsters한정판게임굿즈피규어슬라임반다이남코 ㄱㅇㄹㄷㅋㅁㅅㅌㅈㅎㅈㅍㄱㅅㅍㅁㅇㅁㅂㄴㅇㅂㅅㅁㅌㅅㅌㅇㄷㄹㄱㅋㅅㅌㄷㅋㅁㅅㅌㅈㅎㅈㅍㄱㅇㄱㅈㅍㄱㅇㅅㄹㅇㅂㄷㅇㄴㅋ 플스" data-id="d6e5aaf0be31">
+    <li class="card" data-pct="26" data-price="188000" data-gap="68800" data-ts="2026-12-19T06:45:40.924416+00:00" data-mall="네이버 스마트스토어" data-category="생활" data-promo-card="naver" data-title="[겜우리](ps5)드퀘 몬스터즈4 한정판 구성품만 188,000원무배 [겜우리](ps5)드퀘몬스터즈4한정판구성품만188,000원무배 ㄱㅇㄹㄷㅋㅁㅅㅌㅈㅎㅈㅍㄱㅅㅍㅁㅇㅁㅂ" data-search="[겜우리](ps5)드퀘 몬스터즈4 한정판 구성품만 188,000원무배 네이버 스마트스토어 드래곤퀘스트 드퀘 몬스터즈4 dragon quest monsters 한정판 게임굿즈 피규어 슬라임 반다이남코 [겜우리](ps5)드퀘몬스터즈4한정판구성품만188,000원무배네이버스마트스토어드래곤퀘스트드퀘몬스터즈4dragonquestmonsters한정판게임굿즈피규어슬라임반다이남코 ㄱㅇㄹㄷㅋㅁㅅㅌㅈㅎㅈㅍㄱㅅㅍㅁㅇㅁㅂㄴㅇㅂㅅㅁㅌㅅㅌㅇㄷㄹㄱㅋㅅㅌㄷㅋㅁㅅㅌㅈㅎㅈㅍㄱㅇㄱㅈㅍㄱㅇㅅㄹㅇㅂㄷㅇㄴㅋ 플스" data-id="d6e5aaf0be31">
       <button class="fav-btn" type="button" hidden data-fav="d6e5aaf0be31" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/d6e5aaf0be31.html">
         <div class="thumb-wrap">
@@ -104,7 +107,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="29" data-price="158750" data-gap="66250" data-ts="2026-12-17T10:32:55.649910+00:00" data-mall="네이버 스마트스토어" data-category="생활" data-title="[네이버] 설화수 홀리데이 자음생2종 세트 (자음생수150ml+자음생유액125ml) (158,750원/무료배송) [네이버]설화수홀리데이자음생2종세트(자음생수150ml+자음생유액125ml)(158,750원/무료배송) ㄴㅇㅂㅅㅎㅅㅎㄹㄷㅇㅈㅇㅅㅈㅅㅌㅈㅇㅅㅅㅈㅇㅅㅇㅇㅇㅁㄹㅂㅅ" data-search="[네이버] 설화수 홀리데이 자음생2종 세트 (자음생수150ml+자음생유액125ml) (158,750원/무료배송) 네이버 스마트스토어 설화수 sulwhasoo 자음생 자음생수 자음생유액 홀리데이세트 스킨케어 화장품선물세트 윤조에센스 [네이버]설화수홀리데이자음생2종세트(자음생수150ml+자음생유액125ml)(158,750원/무료배송)네이버스마트스토어설화수sulwhasoo자음생자음생수자음생유액홀리데이세트스킨케어화장품선물세트윤조에센스 ㄴㅇㅂㅅㅎㅅㅎㄹㄷㅇㅈㅇㅅㅈㅅㅌㅈㅇㅅㅅㅈㅇㅅㅇㅇㅇㅁㄹㅂㅅㄴㅇㅂㅅㅁㅌㅅㅌㅇㅅㅎㅅㅈㅇㅅㅈㅇㅅㅅㅈㅇㅅㅇㅇㅎㄹㄷㅇㅅㅌㅅㅋㅋㅇㅎㅈㅍㅅㅁㅅㅌㅇㅈㅇㅅㅅ" data-id="3f07390944b8">
+    <li class="card" data-pct="29" data-price="158750" data-gap="66250" data-ts="2026-12-17T10:32:55.649910+00:00" data-mall="네이버 스마트스토어" data-category="생활" data-promo-card="naver" data-title="[네이버] 설화수 홀리데이 자음생2종 세트 (자음생수150ml+자음생유액125ml) (158,750원/무료배송) [네이버]설화수홀리데이자음생2종세트(자음생수150ml+자음생유액125ml)(158,750원/무료배송) ㄴㅇㅂㅅㅎㅅㅎㄹㄷㅇㅈㅇㅅㅈㅅㅌㅈㅇㅅㅅㅈㅇㅅㅇㅇㅇㅁㄹㅂㅅ" data-search="[네이버] 설화수 홀리데이 자음생2종 세트 (자음생수150ml+자음생유액125ml) (158,750원/무료배송) 네이버 스마트스토어 설화수 sulwhasoo 자음생 자음생수 자음생유액 홀리데이세트 스킨케어 화장품선물세트 윤조에센스 [네이버]설화수홀리데이자음생2종세트(자음생수150ml+자음생유액125ml)(158,750원/무료배송)네이버스마트스토어설화수sulwhasoo자음생자음생수자음생유액홀리데이세트스킨케어화장품선물세트윤조에센스 ㄴㅇㅂㅅㅎㅅㅎㄹㄷㅇㅈㅇㅅㅈㅅㅌㅈㅇㅅㅅㅈㅇㅅㅇㅇㅇㅁㄹㅂㅅㄴㅇㅂㅅㅁㅌㅅㅌㅇㅅㅎㅅㅈㅇㅅㅈㅇㅅㅅㅈㅇㅅㅇㅇㅎㄹㄷㅇㅅㅌㅅㅋㅋㅇㅎㅈㅍㅅㅁㅅㅌㅇㅈㅇㅅㅅ" data-id="3f07390944b8">
       <button class="fav-btn" type="button" hidden data-fav="3f07390944b8" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/3f07390944b8.html">
         <div class="thumb-wrap">
@@ -125,7 +128,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="4" data-price="638450" data-gap="33450" data-ts="2026-12-17T03:50:02.872477+00:00" data-mall="네이버 스마트스토어" data-category="생활" data-title="레고 스타워즈 75367 베나터 레고스타워즈75367베나터 ㄹㄱㅅㅌㅇㅈㅂㄴㅌ" data-search="레고 스타워즈 75367 베나터 네이버 스마트스토어 레고 lego 스타워즈 star wars 75367 베나터 venator ucs 공화국 공격 순양함 블록 레고스타워즈75367베나터네이버스마트스토어레고lego스타워즈starwars75367베나터venatorucs공화국공격순양함블록 ㄹㄱㅅㅌㅇㅈㅂㄴㅌㄴㅇㅂㅅㅁㅌㅅㅌㅇㄹㄱㅅㅌㅇㅈㅂㄴㅌㄱㅎㄱㄱㄱㅅㅇㅎㅂㄹ" data-id="7f278b129746">
+    <li class="card" data-pct="4" data-price="638450" data-gap="33450" data-ts="2026-12-17T03:50:02.872477+00:00" data-mall="네이버 스마트스토어" data-category="생활" data-promo-card="naver" data-title="레고 스타워즈 75367 베나터 레고스타워즈75367베나터 ㄹㄱㅅㅌㅇㅈㅂㄴㅌ" data-search="레고 스타워즈 75367 베나터 네이버 스마트스토어 레고 lego 스타워즈 star wars 75367 베나터 venator ucs 공화국 공격 순양함 블록 레고스타워즈75367베나터네이버스마트스토어레고lego스타워즈starwars75367베나터venatorucs공화국공격순양함블록 ㄹㄱㅅㅌㅇㅈㅂㄴㅌㄴㅇㅂㅅㅁㅌㅅㅌㅇㄹㄱㅅㅌㅇㅈㅂㄴㅌㄱㅎㄱㄱㄱㅅㅇㅎㅂㄹ" data-id="7f278b129746">
       <button class="fav-btn" type="button" hidden data-fav="7f278b129746" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/7f278b129746.html">
         <div class="thumb-wrap">
@@ -146,7 +149,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="22" data-price="99900" data-gap="29500" data-ts="2026-12-18T09:17:19.825130+00:00" data-mall="네이버 스마트스토어" data-category="생활" data-title="[네이버] 26년형 원터치 트리 180cm (99,900원/무배) [네이버]26년형원터치트리180cm(99,900원/무배) ㄴㅇㅂㄴㅎㅇㅌㅊㅌㄹㅇㅁㅂ" data-search="[네이버] 26년형 원터치 트리 180cm (99,900원/무배) 네이버 스마트스토어 크리스마스트리 원터치트리 트리 코지바이브 180cm트리 연말인테리어 christmas tree 오로라전구 [네이버]26년형원터치트리180cm(99,900원/무배)네이버스마트스토어크리스마스트리원터치트리트리코지바이브180cm트리연말인테리어christmastree오로라전구 ㄴㅇㅂㄴㅎㅇㅌㅊㅌㄹㅇㅁㅂㄴㅇㅂㅅㅁㅌㅅㅌㅇㅋㄹㅅㅁㅅㅌㄹㅇㅌㅊㅌㄹㅌㄹㅋㅈㅂㅇㅂㅌㄹㅇㅁㅇㅌㄹㅇㅇㄹㄹㅈㄱ" data-id="2eefc220b92e">
+    <li class="card" data-pct="22" data-price="99900" data-gap="29500" data-ts="2026-12-18T09:17:19.825130+00:00" data-mall="네이버 스마트스토어" data-category="생활" data-promo-card="naver" data-title="[네이버] 26년형 원터치 트리 180cm (99,900원/무배) [네이버]26년형원터치트리180cm(99,900원/무배) ㄴㅇㅂㄴㅎㅇㅌㅊㅌㄹㅇㅁㅂ" data-search="[네이버] 26년형 원터치 트리 180cm (99,900원/무배) 네이버 스마트스토어 크리스마스트리 원터치트리 트리 코지바이브 180cm트리 연말인테리어 christmas tree 오로라전구 [네이버]26년형원터치트리180cm(99,900원/무배)네이버스마트스토어크리스마스트리원터치트리트리코지바이브180cm트리연말인테리어christmastree오로라전구 ㄴㅇㅂㄴㅎㅇㅌㅊㅌㄹㅇㅁㅂㄴㅇㅂㅅㅁㅌㅅㅌㅇㅋㄹㅅㅁㅅㅌㄹㅇㅌㅊㅌㄹㅌㄹㅋㅈㅂㅇㅂㅌㄹㅇㅁㅇㅌㄹㅇㅇㄹㄹㅈㄱ" data-id="2eefc220b92e">
       <button class="fav-btn" type="button" hidden data-fav="2eefc220b92e" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/2eefc220b92e.html">
         <div class="thumb-wrap">
@@ -167,7 +170,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="20" data-price="83510" data-gap="21390" data-ts="2026-12-14T01:24:51.066091+00:00" data-mall="CJ온스타일" data-category="생활" data-title="[cj온스타일] 레고 듀플로 10470 3in1 모던 패밀리 하우스 (83,510원/무료) [cj온스타일]레고듀플로104703in1모던패밀리하우스(83,510원/무료) ㅇㅅㅌㅇㄹㄱㄷㅍㄹㅁㄷㅍㅁㄹㅎㅇㅅㅇㅁㄹ" data-search="[cj온스타일] 레고 듀플로 10470 3in1 모던 패밀리 하우스 (83,510원/무료) cj온스타일 레고 lego 듀플로 duplo 10470 3in1 모던 패밀리 하우스 블록완구 유아완구 [cj온스타일]레고듀플로104703in1모던패밀리하우스(83,510원/무료)cj온스타일레고lego듀플로duplo104703in1모던패밀리하우스블록완구유아완구 ㅇㅅㅌㅇㄹㄱㄷㅍㄹㅁㄷㅍㅁㄹㅎㅇㅅㅇㅁㄹㅇㅅㅌㅇㄹㄱㄷㅍㄹㅁㄷㅍㅁㄹㅎㅇㅅㅂㄹㅇㄱㅇㅇㅇㄱ" data-id="f1efc67e41ae">
+    <li class="card" data-pct="20" data-price="83510" data-gap="21390" data-ts="2026-12-14T01:24:51.066091+00:00" data-mall="CJ온스타일" data-category="생활" data-promo-card="" data-title="[cj온스타일] 레고 듀플로 10470 3in1 모던 패밀리 하우스 (83,510원/무료) [cj온스타일]레고듀플로104703in1모던패밀리하우스(83,510원/무료) ㅇㅅㅌㅇㄹㄱㄷㅍㄹㅁㄷㅍㅁㄹㅎㅇㅅㅇㅁㄹ" data-search="[cj온스타일] 레고 듀플로 10470 3in1 모던 패밀리 하우스 (83,510원/무료) cj온스타일 레고 lego 듀플로 duplo 10470 3in1 모던 패밀리 하우스 블록완구 유아완구 [cj온스타일]레고듀플로104703in1모던패밀리하우스(83,510원/무료)cj온스타일레고lego듀플로duplo104703in1모던패밀리하우스블록완구유아완구 ㅇㅅㅌㅇㄹㄱㄷㅍㄹㅁㄷㅍㅁㄹㅎㅇㅅㅇㅁㄹㅇㅅㅌㅇㄹㄱㄷㅍㄹㅁㄷㅍㅁㄹㅎㅇㅅㅂㄹㅇㄱㅇㅇㅇㄱ" data-id="f1efc67e41ae">
       <button class="fav-btn" type="button" hidden data-fav="f1efc67e41ae" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/f1efc67e41ae.html">
         <div class="thumb-wrap">
@@ -188,7 +191,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="34" data-price="28829" data-gap="15301" data-ts="2026-12-18T15:36:22.542276+00:00" data-mall="오늘의집" data-category="생활" data-title="[오늘의집] 쿡에버 스텐304 냄비 외 뚝배기/프라이팬 모음 (28,829원~/무료) [오늘의집]쿡에버스텐304냄비외뚝배기/프라이팬모음(28,829원~/무료) ㅇㄴㅇㅈㅋㅇㅂㅅㅌㄴㅂㅇㄸㅂㄱㅍㄹㅇㅍㅁㅇㅇㅁㄹ" data-search="[오늘의집] 쿡에버 스텐304 냄비 외 뚝배기/프라이팬 모음 (28,829원~/무료) 오늘의집 쿡에버 스테인리스냄비 스텐304 뚝배기 통5중냄비 통3중냄비 솥밥냄비 프라이팬 믹싱볼 주방용품 [오늘의집]쿡에버스텐304냄비외뚝배기/프라이팬모음(28,829원~/무료)오늘의집쿡에버스테인리스냄비스텐304뚝배기통5중냄비통3중냄비솥밥냄비프라이팬믹싱볼주방용품 ㅇㄴㅇㅈㅋㅇㅂㅅㅌㄴㅂㅇㄸㅂㄱㅍㄹㅇㅍㅁㅇㅇㅁㄹㅇㄴㅇㅈㅋㅇㅂㅅㅌㅇㄹㅅㄴㅂㅅㅌㄸㅂㄱㅌㅈㄴㅂㅌㅈㄴㅂㅅㅂㄴㅂㅍㄹㅇㅍㅁㅅㅂㅈㅂㅇㅍ" data-id="d3555fdafe03">
+    <li class="card" data-pct="34" data-price="28829" data-gap="15301" data-ts="2026-12-18T15:36:22.542276+00:00" data-mall="오늘의집" data-category="생활" data-promo-card="" data-title="[오늘의집] 쿡에버 스텐304 냄비 외 뚝배기/프라이팬 모음 (28,829원~/무료) [오늘의집]쿡에버스텐304냄비외뚝배기/프라이팬모음(28,829원~/무료) ㅇㄴㅇㅈㅋㅇㅂㅅㅌㄴㅂㅇㄸㅂㄱㅍㄹㅇㅍㅁㅇㅇㅁㄹ" data-search="[오늘의집] 쿡에버 스텐304 냄비 외 뚝배기/프라이팬 모음 (28,829원~/무료) 오늘의집 쿡에버 스테인리스냄비 스텐304 뚝배기 통5중냄비 통3중냄비 솥밥냄비 프라이팬 믹싱볼 주방용품 [오늘의집]쿡에버스텐304냄비외뚝배기/프라이팬모음(28,829원~/무료)오늘의집쿡에버스테인리스냄비스텐304뚝배기통5중냄비통3중냄비솥밥냄비프라이팬믹싱볼주방용품 ㅇㄴㅇㅈㅋㅇㅂㅅㅌㄴㅂㅇㄸㅂㄱㅍㄹㅇㅍㅁㅇㅇㅁㄹㅇㄴㅇㅈㅋㅇㅂㅅㅌㅇㄹㅅㄴㅂㅅㅌㄸㅂㄱㅌㅈㄴㅂㅌㅈㄴㅂㅅㅂㄴㅂㅍㄹㅇㅍㅁㅅㅂㅈㅂㅇㅍ" data-id="d3555fdafe03">
       <button class="fav-btn" type="button" hidden data-fav="d3555fdafe03" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/d3555fdafe03.html">
         <div class="thumb-wrap">
@@ -209,7 +212,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="31" data-price="31900" data-gap="14420" data-ts="2026-12-19T12:29:51.433403+00:00" data-mall="네이버 스마트스토어" data-category="생활" data-title="[네이버] 그래비티샴푸 퀵드라이샴푸+노워시 트리트먼트 세트 (31,900원/무료) [네이버]그래비티샴푸퀵드라이샴푸+노워시트리트먼트세트(31,900원/무료) ㄴㅇㅂㄱㄹㅂㅌㅅㅍㅋㄷㄹㅇㅅㅍㄴㅇㅅㅌㄹㅌㅁㅌㅅㅌㅇㅁㄹ" data-search="[네이버] 그래비티샴푸 퀵드라이샴푸+노워시 트리트먼트 세트 (31,900원/무료) 네이버 스마트스토어 그래비티 grabity 퀵드라이샴푸 퀵드라이 노워시트리트먼트 샴푸 트리트먼트 헤어케어 quick dry shampoo [네이버]그래비티샴푸퀵드라이샴푸+노워시트리트먼트세트(31,900원/무료)네이버스마트스토어그래비티grabity퀵드라이샴푸퀵드라이노워시트리트먼트샴푸트리트먼트헤어케어quickdryshampoo ㄴㅇㅂㄱㄹㅂㅌㅅㅍㅋㄷㄹㅇㅅㅍㄴㅇㅅㅌㄹㅌㅁㅌㅅㅌㅇㅁㄹㄴㅇㅂㅅㅁㅌㅅㅌㅇㄱㄹㅂㅌㅋㄷㄹㅇㅅㅍㅋㄷㄹㅇㄴㅇㅅㅌㄹㅌㅁㅌㅅㅍㅌㄹㅌㅁㅌㅎㅇㅋㅇ" data-id="47d15a21225d">
+    <li class="card" data-pct="31" data-price="31900" data-gap="14420" data-ts="2026-12-19T12:29:51.433403+00:00" data-mall="네이버 스마트스토어" data-category="생활" data-promo-card="naver" data-title="[네이버] 그래비티샴푸 퀵드라이샴푸+노워시 트리트먼트 세트 (31,900원/무료) [네이버]그래비티샴푸퀵드라이샴푸+노워시트리트먼트세트(31,900원/무료) ㄴㅇㅂㄱㄹㅂㅌㅅㅍㅋㄷㄹㅇㅅㅍㄴㅇㅅㅌㄹㅌㅁㅌㅅㅌㅇㅁㄹ" data-search="[네이버] 그래비티샴푸 퀵드라이샴푸+노워시 트리트먼트 세트 (31,900원/무료) 네이버 스마트스토어 그래비티 grabity 퀵드라이샴푸 퀵드라이 노워시트리트먼트 샴푸 트리트먼트 헤어케어 quick dry shampoo [네이버]그래비티샴푸퀵드라이샴푸+노워시트리트먼트세트(31,900원/무료)네이버스마트스토어그래비티grabity퀵드라이샴푸퀵드라이노워시트리트먼트샴푸트리트먼트헤어케어quickdryshampoo ㄴㅇㅂㄱㄹㅂㅌㅅㅍㅋㄷㄹㅇㅅㅍㄴㅇㅅㅌㄹㅌㅁㅌㅅㅌㅇㅁㄹㄴㅇㅂㅅㅁㅌㅅㅌㅇㄱㄹㅂㅌㅋㄷㄹㅇㅅㅍㅋㄷㄹㅇㄴㅇㅅㅌㄹㅌㅁㅌㅅㅍㅌㄹㅌㅁㅌㅎㅇㅋㅇ" data-id="47d15a21225d">
       <button class="fav-btn" type="button" hidden data-fav="47d15a21225d" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/47d15a21225d.html">
         <div class="thumb-wrap">
@@ -230,7 +233,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="10" data-price="99990" data-gap="11480" data-ts="2026-12-15T09:56:42.573834+00:00" data-mall="cozyvibe" data-category="생활" data-title="[공홈] 원터치 그린트리 180cm 풀세트 (99,990원/무배) [공홈]원터치그린트리180cm풀세트(99,990원/무배) ㄱㅎㅇㅌㅊㄱㄹㅌㄹㅍㅅㅌㅇㅁㅂ" data-search="[공홈] 원터치 그린트리 180cm 풀세트 (99,990원/무배) cozyvibe 크리스마스트리 트리 원터치트리 180cm 대형트리 그린트리 트리풀세트 크리스마스장식 cozyvibe [공홈]원터치그린트리180cm풀세트(99,990원/무배)cozyvibe크리스마스트리트리원터치트리180cm대형트리그린트리트리풀세트크리스마스장식cozyvibe ㄱㅎㅇㅌㅊㄱㄹㅌㄹㅍㅅㅌㅇㅁㅂㅋㄹㅅㅁㅅㅌㄹㅌㄹㅇㅌㅊㅌㄹㄷㅎㅌㄹㄱㄹㅌㄹㅌㄹㅍㅅㅌㅋㄹㅅㅁㅅㅈㅅ" data-id="cf897be1ada0">
+    <li class="card" data-pct="10" data-price="99990" data-gap="11480" data-ts="2026-12-15T09:56:42.573834+00:00" data-mall="cozyvibe" data-category="생활" data-promo-card="" data-title="[공홈] 원터치 그린트리 180cm 풀세트 (99,990원/무배) [공홈]원터치그린트리180cm풀세트(99,990원/무배) ㄱㅎㅇㅌㅊㄱㄹㅌㄹㅍㅅㅌㅇㅁㅂ" data-search="[공홈] 원터치 그린트리 180cm 풀세트 (99,990원/무배) cozyvibe 크리스마스트리 트리 원터치트리 180cm 대형트리 그린트리 트리풀세트 크리스마스장식 cozyvibe [공홈]원터치그린트리180cm풀세트(99,990원/무배)cozyvibe크리스마스트리트리원터치트리180cm대형트리그린트리트리풀세트크리스마스장식cozyvibe ㄱㅎㅇㅌㅊㄱㄹㅌㄹㅍㅅㅌㅇㅁㅂㅋㄹㅅㅁㅅㅌㄹㅌㄹㅇㅌㅊㅌㄹㄷㅎㅌㄹㄱㄹㅌㄹㅌㄹㅍㅅㅌㅋㄹㅅㅁㅅㅈㅅ" data-id="cf897be1ada0">
       <button class="fav-btn" type="button" hidden data-fav="cf897be1ada0" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/cf897be1ada0.html">
         <div class="thumb-wrap">
@@ -251,7 +254,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="36" data-price="19550" data-gap="11250" data-ts="2026-12-16T02:41:43.345451+00:00" data-mall="무신사" data-category="생활" data-title="[무신사] 우르오스 스킨밀크 중건성 200ml (19,550원/무료) [무신사]우르오스스킨밀크중건성200ml(19,550원/무료) ㅁㅅㅅㅇㄹㅇㅅㅅㅋㅁㅋㅈㄱㅅㅇㅁㄹ" data-search="[무신사] 우르오스 스킨밀크 중건성 200ml (19,550원/무료) 무신사 우르오스 ul·os 스킨밀크 올인원 중건성 남성스킨케어 스킨케어 로션 밀크타입 무신사뷰티 [무신사]우르오스스킨밀크중건성200ml(19,550원/무료)무신사우르오스ul·os스킨밀크올인원중건성남성스킨케어스킨케어로션밀크타입무신사뷰티 ㅁㅅㅅㅇㄹㅇㅅㅅㅋㅁㅋㅈㄱㅅㅇㅁㄹㅁㅅㅅㅇㄹㅇㅅㅅㅋㅁㅋㅇㅇㅇㅈㄱㅅㄴㅅㅅㅋㅋㅇㅅㅋㅋㅇㄹㅅㅁㅋㅌㅇㅁㅅㅅㅂㅌ" data-id="f5b0e511f646">
+    <li class="card" data-pct="36" data-price="19550" data-gap="11250" data-ts="2026-12-16T02:41:43.345451+00:00" data-mall="무신사" data-category="생활" data-promo-card="" data-title="[무신사] 우르오스 스킨밀크 중건성 200ml (19,550원/무료) [무신사]우르오스스킨밀크중건성200ml(19,550원/무료) ㅁㅅㅅㅇㄹㅇㅅㅅㅋㅁㅋㅈㄱㅅㅇㅁㄹ" data-search="[무신사] 우르오스 스킨밀크 중건성 200ml (19,550원/무료) 무신사 우르오스 ul·os 스킨밀크 올인원 중건성 남성스킨케어 스킨케어 로션 밀크타입 무신사뷰티 [무신사]우르오스스킨밀크중건성200ml(19,550원/무료)무신사우르오스ul·os스킨밀크올인원중건성남성스킨케어스킨케어로션밀크타입무신사뷰티 ㅁㅅㅅㅇㄹㅇㅅㅅㅋㅁㅋㅈㄱㅅㅇㅁㄹㅁㅅㅅㅇㄹㅇㅅㅅㅋㅁㅋㅇㅇㅇㅈㄱㅅㄴㅅㅅㅋㅋㅇㅅㅋㅋㅇㄹㅅㅁㅋㅌㅇㅁㅅㅅㅂㅌ" data-id="f5b0e511f646">
       <button class="fav-btn" type="button" hidden data-fav="f5b0e511f646" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/f5b0e511f646.html">
         <div class="thumb-wrap">
@@ -272,7 +275,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="18" data-price="43900" data-gap="10010" data-ts="2026-12-16T15:35:16.058584+00:00" data-mall="네이버 스마트스토어" data-category="생활" data-title="[네이버] 보프 실내용 고체탈취제 5개 (43,900원/무료) [네이버]보프실내용고체탈취제5개(43,900원/무료) ㄴㅇㅂㅂㅍㅅㄴㅇㄱㅊㅌㅊㅈㄱㅇㅁㄹ" data-search="[네이버] 보프 실내용 고체탈취제 5개 (43,900원/무료) 네이버 스마트스토어 보프 voff 고체탈취제 탈취제 방향제 실내탈취제 차량용탈취제 화장실탈취제 파우더리머스크 클라우드코튼 [네이버]보프실내용고체탈취제5개(43,900원/무료)네이버스마트스토어보프voff고체탈취제탈취제방향제실내탈취제차량용탈취제화장실탈취제파우더리머스크클라우드코튼 ㄴㅇㅂㅂㅍㅅㄴㅇㄱㅊㅌㅊㅈㄱㅇㅁㄹㄴㅇㅂㅅㅁㅌㅅㅌㅇㅂㅍㄱㅊㅌㅊㅈㅌㅊㅈㅂㅎㅈㅅㄴㅌㅊㅈㅊㄹㅇㅌㅊㅈㅎㅈㅅㅌㅊㅈㅍㅇㄷㄹㅁㅅㅋㅋㄹㅇㄷㅋㅌ" data-id="3cdb86709f2c">
+    <li class="card" data-pct="18" data-price="43900" data-gap="10010" data-ts="2026-12-16T15:35:16.058584+00:00" data-mall="네이버 스마트스토어" data-category="생활" data-promo-card="naver" data-title="[네이버] 보프 실내용 고체탈취제 5개 (43,900원/무료) [네이버]보프실내용고체탈취제5개(43,900원/무료) ㄴㅇㅂㅂㅍㅅㄴㅇㄱㅊㅌㅊㅈㄱㅇㅁㄹ" data-search="[네이버] 보프 실내용 고체탈취제 5개 (43,900원/무료) 네이버 스마트스토어 보프 voff 고체탈취제 탈취제 방향제 실내탈취제 차량용탈취제 화장실탈취제 파우더리머스크 클라우드코튼 [네이버]보프실내용고체탈취제5개(43,900원/무료)네이버스마트스토어보프voff고체탈취제탈취제방향제실내탈취제차량용탈취제화장실탈취제파우더리머스크클라우드코튼 ㄴㅇㅂㅂㅍㅅㄴㅇㄱㅊㅌㅊㅈㄱㅇㅁㄹㄴㅇㅂㅅㅁㅌㅅㅌㅇㅂㅍㄱㅊㅌㅊㅈㅌㅊㅈㅂㅎㅈㅅㄴㅌㅊㅈㅊㄹㅇㅌㅊㅈㅎㅈㅅㅌㅊㅈㅍㅇㄷㄹㅁㅅㅋㅋㄹㅇㄷㅋㅌ" data-id="3cdb86709f2c">
       <button class="fav-btn" type="button" hidden data-fav="3cdb86709f2c" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/3cdb86709f2c.html">
         <div class="thumb-wrap">
@@ -293,7 +296,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="37" data-price="14505" data-gap="8685" data-ts="2026-12-15T15:31:37.718922+00:00" data-mall="오늘의집" data-category="생활" data-title="액츠 퍼펙트 실내건조 액체 세탁세제 (일반/드럼 택) 3l x 3개 (총9리터) 액츠퍼펙트실내건조액체세탁세제(일반/드럼택)3lx3개(총9리터) ㅇㅊㅍㅍㅌㅅㄴㄱㅈㅇㅊㅅㅌㅅㅈㅇㅂㄷㄹㅌㄱㅊㄹㅌ" data-search="액츠 퍼펙트 실내건조 액체 세탁세제 (일반/드럼 택) 3l x 3개 (총9리터) 오늘의집 액츠 act&#x27;z 퍼펙트 실내건조 액체세탁세제 세탁세제 피죤 드럼세제 일반세제 액츠퍼펙트실내건조액체세탁세제(일반/드럼택)3lx3개(총9리터)오늘의집액츠act&#x27;z퍼펙트실내건조액체세탁세제세탁세제피죤드럼세제일반세제 ㅇㅊㅍㅍㅌㅅㄴㄱㅈㅇㅊㅅㅌㅅㅈㅇㅂㄷㄹㅌㄱㅊㄹㅌㅇㄴㅇㅈㅇㅊㅍㅍㅌㅅㄴㄱㅈㅇㅊㅅㅌㅅㅈㅅㅌㅅㅈㅍㅈㄷㄹㅅㅈㅇㅂㅅㅈ" data-id="b15011bf6a93">
+    <li class="card" data-pct="37" data-price="14505" data-gap="8685" data-ts="2026-12-15T15:31:37.718922+00:00" data-mall="오늘의집" data-category="생활" data-promo-card="" data-title="액츠 퍼펙트 실내건조 액체 세탁세제 (일반/드럼 택) 3l x 3개 (총9리터) 액츠퍼펙트실내건조액체세탁세제(일반/드럼택)3lx3개(총9리터) ㅇㅊㅍㅍㅌㅅㄴㄱㅈㅇㅊㅅㅌㅅㅈㅇㅂㄷㄹㅌㄱㅊㄹㅌ" data-search="액츠 퍼펙트 실내건조 액체 세탁세제 (일반/드럼 택) 3l x 3개 (총9리터) 오늘의집 액츠 act&#x27;z 퍼펙트 실내건조 액체세탁세제 세탁세제 피죤 드럼세제 일반세제 액츠퍼펙트실내건조액체세탁세제(일반/드럼택)3lx3개(총9리터)오늘의집액츠act&#x27;z퍼펙트실내건조액체세탁세제세탁세제피죤드럼세제일반세제 ㅇㅊㅍㅍㅌㅅㄴㄱㅈㅇㅊㅅㅌㅅㅈㅇㅂㄷㄹㅌㄱㅊㄹㅌㅇㄴㅇㅈㅇㅊㅍㅍㅌㅅㄴㄱㅈㅇㅊㅅㅌㅅㅈㅅㅌㅅㅈㅍㅈㄷㄹㅅㅈㅇㅂㅅㅈ" data-id="b15011bf6a93">
       <button class="fav-btn" type="button" hidden data-fav="b15011bf6a93" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/b15011bf6a93.html">
         <div class="thumb-wrap">
@@ -314,7 +317,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="17" data-price="39650" data-gap="8610" data-ts="2026-12-13T13:54:09.725804+00:00" data-mall="cocochou…" data-category="생활" data-title="[자사몰] 코코슈 강아지샴푸,트리트먼트,스파 세트 (39,650원/무료) [자사몰]코코슈강아지샴푸,트리트먼트,스파세트(39,650원/무료) ㅈㅅㅁㅋㅋㅅㄱㅇㅈㅅㅍㅌㄹㅌㅁㅌㅅㅍㅅㅌㅇㅁㄹ" data-search="[자사몰] 코코슈 강아지샴푸,트리트먼트,스파 세트 (39,650원/무료) cocochou… 코코슈 cocochoux 강아지샴푸 애견샴푸 강아지트리트먼트 고트밀크 반려견미용 디탱글샴푸 강아지스파 [자사몰]코코슈강아지샴푸,트리트먼트,스파세트(39,650원/무료)cocochou…코코슈cocochoux강아지샴푸애견샴푸강아지트리트먼트고트밀크반려견미용디탱글샴푸강아지스파 ㅈㅅㅁㅋㅋㅅㄱㅇㅈㅅㅍㅌㄹㅌㅁㅌㅅㅍㅅㅌㅇㅁㄹㅋㅋㅅㄱㅇㅈㅅㅍㅇㄱㅅㅍㄱㅇㅈㅌㄹㅌㅁㅌㄱㅌㅁㅋㅂㄹㄱㅁㅇㄷㅌㄱㅅㅍㄱㅇㅈㅅㅍ" data-id="3bfc7be6e7ab">
+    <li class="card" data-pct="17" data-price="39650" data-gap="8610" data-ts="2026-12-13T13:54:09.725804+00:00" data-mall="cocochou…" data-category="생활" data-promo-card="" data-title="[자사몰] 코코슈 강아지샴푸,트리트먼트,스파 세트 (39,650원/무료) [자사몰]코코슈강아지샴푸,트리트먼트,스파세트(39,650원/무료) ㅈㅅㅁㅋㅋㅅㄱㅇㅈㅅㅍㅌㄹㅌㅁㅌㅅㅍㅅㅌㅇㅁㄹ" data-search="[자사몰] 코코슈 강아지샴푸,트리트먼트,스파 세트 (39,650원/무료) cocochou… 코코슈 cocochoux 강아지샴푸 애견샴푸 강아지트리트먼트 고트밀크 반려견미용 디탱글샴푸 강아지스파 [자사몰]코코슈강아지샴푸,트리트먼트,스파세트(39,650원/무료)cocochou…코코슈cocochoux강아지샴푸애견샴푸강아지트리트먼트고트밀크반려견미용디탱글샴푸강아지스파 ㅈㅅㅁㅋㅋㅅㄱㅇㅈㅅㅍㅌㄹㅌㅁㅌㅅㅍㅅㅌㅇㅁㄹㅋㅋㅅㄱㅇㅈㅅㅍㅇㄱㅅㅍㄱㅇㅈㅌㄹㅌㅁㅌㄱㅌㅁㅋㅂㄹㄱㅁㅇㄷㅌㄱㅅㅍㄱㅇㅈㅅㅍ" data-id="3bfc7be6e7ab">
       <button class="fav-btn" type="button" hidden data-fav="3bfc7be6e7ab" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/3bfc7be6e7ab.html">
         <div class="thumb-wrap">
@@ -335,7 +338,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="36" data-price="13940" data-gap="7860" data-ts="2026-12-17T15:21:35.308041+00:00" data-mall="오늘의집" data-category="생활" data-title="[오늘의집] 비트 딥클린 파워 액체세제 3l x 2개 + 겸용 300g 증정 (13,940원/무배) [오늘의집]비트딥클린파워액체세제3lx2개+겸용300g증정(13,940원/무배) ㅇㄴㅇㅈㅂㅌㄷㅋㄹㅍㅇㅇㅊㅅㅈㄱㄱㅇㅈㅈㅇㅁㅂ" data-search="[오늘의집] 비트 딥클린 파워 액체세제 3l x 2개 + 겸용 300g 증정 (13,940원/무배) 오늘의집 비트 딥클린 액체세제 세탁세제 라이온 lion 비트세제 딥클린파워 [오늘의집]비트딥클린파워액체세제3lx2개+겸용300g증정(13,940원/무배)오늘의집비트딥클린액체세제세탁세제라이온lion비트세제딥클린파워 ㅇㄴㅇㅈㅂㅌㄷㅋㄹㅍㅇㅇㅊㅅㅈㄱㄱㅇㅈㅈㅇㅁㅂㅇㄴㅇㅈㅂㅌㄷㅋㄹㅇㅊㅅㅈㅅㅌㅅㅈㄹㅇㅇㅂㅌㅅㅈㄷㅋㄹㅍㅇ" data-id="47bc062d2510">
+    <li class="card" data-pct="36" data-price="13940" data-gap="7860" data-ts="2026-12-17T15:21:35.308041+00:00" data-mall="오늘의집" data-category="생활" data-promo-card="" data-title="[오늘의집] 비트 딥클린 파워 액체세제 3l x 2개 + 겸용 300g 증정 (13,940원/무배) [오늘의집]비트딥클린파워액체세제3lx2개+겸용300g증정(13,940원/무배) ㅇㄴㅇㅈㅂㅌㄷㅋㄹㅍㅇㅇㅊㅅㅈㄱㄱㅇㅈㅈㅇㅁㅂ" data-search="[오늘의집] 비트 딥클린 파워 액체세제 3l x 2개 + 겸용 300g 증정 (13,940원/무배) 오늘의집 비트 딥클린 액체세제 세탁세제 라이온 lion 비트세제 딥클린파워 [오늘의집]비트딥클린파워액체세제3lx2개+겸용300g증정(13,940원/무배)오늘의집비트딥클린액체세제세탁세제라이온lion비트세제딥클린파워 ㅇㄴㅇㅈㅂㅌㄷㅋㄹㅍㅇㅇㅊㅅㅈㄱㄱㅇㅈㅈㅇㅁㅂㅇㄴㅇㅈㅂㅌㄷㅋㄹㅇㅊㅅㅈㅅㅌㅅㅈㄹㅇㅇㅂㅌㅅㅈㄷㅋㄹㅍㅇ" data-id="47bc062d2510">
       <button class="fav-btn" type="button" hidden data-fav="47bc062d2510" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/47bc062d2510.html">
         <div class="thumb-wrap">
@@ -356,7 +359,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="7" data-price="95900" data-gap="7840" data-ts="2026-12-17T12:21:58.788875+00:00" data-mall="zigzag" data-category="생활" data-title="[지그재그] 메종마르지엘라 레이지 선데이 모닝 오드뚜왈렛 100ml (카드95,900원/무료) [지그재그]메종마르지엘라레이지선데이모닝오드뚜왈렛100ml(카드95,900원/무료) ㅈㄱㅈㄱㅁㅈㅁㄹㅈㅇㄹㄹㅇㅈㅅㄷㅇㅁㄴㅇㄷㄸㅇㄹㅋㄷㅇㅁㄹ" data-search="[지그재그] 메종마르지엘라 레이지 선데이 모닝 오드뚜왈렛 100ml (카드95,900원/무료) zigzag 메종마르지엘라 maison margiela 레플리카 replica 레이지선데이모닝 lazy sunday morning 오드뚜왈렛 향수 100ml 퍼퓸 [지그재그]메종마르지엘라레이지선데이모닝오드뚜왈렛100ml(카드95,900원/무료)zigzag메종마르지엘라maisonmargiela레플리카replica레이지선데이모닝lazysundaymorning오드뚜왈렛향수100ml퍼퓸 ㅈㄱㅈㄱㅁㅈㅁㄹㅈㅇㄹㄹㅇㅈㅅㄷㅇㅁㄴㅇㄷㄸㅇㄹㅋㄷㅇㅁㄹㅁㅈㅁㄹㅈㅇㄹㄹㅍㄹㅋㄹㅇㅈㅅㄷㅇㅁㄴㅇㄷㄸㅇㄹㅎㅅㅍㅍ" data-id="fdf51e202965">
+    <li class="card" data-pct="7" data-price="95900" data-gap="7840" data-ts="2026-12-17T12:21:58.788875+00:00" data-mall="zigzag" data-category="생활" data-promo-card="" data-title="[지그재그] 메종마르지엘라 레이지 선데이 모닝 오드뚜왈렛 100ml (카드95,900원/무료) [지그재그]메종마르지엘라레이지선데이모닝오드뚜왈렛100ml(카드95,900원/무료) ㅈㄱㅈㄱㅁㅈㅁㄹㅈㅇㄹㄹㅇㅈㅅㄷㅇㅁㄴㅇㄷㄸㅇㄹㅋㄷㅇㅁㄹ" data-search="[지그재그] 메종마르지엘라 레이지 선데이 모닝 오드뚜왈렛 100ml (카드95,900원/무료) zigzag 메종마르지엘라 maison margiela 레플리카 replica 레이지선데이모닝 lazy sunday morning 오드뚜왈렛 향수 100ml 퍼퓸 [지그재그]메종마르지엘라레이지선데이모닝오드뚜왈렛100ml(카드95,900원/무료)zigzag메종마르지엘라maisonmargiela레플리카replica레이지선데이모닝lazysundaymorning오드뚜왈렛향수100ml퍼퓸 ㅈㄱㅈㄱㅁㅈㅁㄹㅈㅇㄹㄹㅇㅈㅅㄷㅇㅁㄴㅇㄷㄸㅇㄹㅋㄷㅇㅁㄹㅁㅈㅁㄹㅈㅇㄹㄹㅍㄹㅋㄹㅇㅈㅅㄷㅇㅁㄴㅇㄷㄸㅇㄹㅎㅅㅍㅍ" data-id="fdf51e202965">
       <button class="fav-btn" type="button" hidden data-fav="fdf51e202965" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/fdf51e202965.html">
         <div class="thumb-wrap">
@@ -377,7 +380,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="35" data-price="12844" data-gap="7106" data-ts="2026-12-13T15:57:36.260066+00:00" data-mall="오늘의집" data-category="생활" data-title="[오늘의집] 듀얼 클린 와이드 칫솔(12개입) + 고불소 잇몸 치약 3개 (12,844원/무배) [오늘의집]듀얼클린와이드칫솔(12개입)+고불소잇몸치약3개(12,844원/무배) ㅇㄴㅇㅈㄷㅇㅋㄹㅇㅇㄷㅊㅅㄱㅇㄱㅂㅅㅇㅁㅊㅇㄱㅇㅁㅂ" data-search="[오늘의집] 듀얼 클린 와이드 칫솔(12개입) + 고불소 잇몸 치약 3개 (12,844원/무배) 오늘의집 뷰카 vuca 칫솔 치약 미세모칫솔 와이드헤드 잇몸케어 고불소치약 양치용품 칫솔치약세트 [오늘의집]듀얼클린와이드칫솔(12개입)+고불소잇몸치약3개(12,844원/무배)오늘의집뷰카vuca칫솔치약미세모칫솔와이드헤드잇몸케어고불소치약양치용품칫솔치약세트 ㅇㄴㅇㅈㄷㅇㅋㄹㅇㅇㄷㅊㅅㄱㅇㄱㅂㅅㅇㅁㅊㅇㄱㅇㅁㅂㅇㄴㅇㅈㅂㅋㅊㅅㅊㅇㅁㅅㅁㅊㅅㅇㅇㄷㅎㄷㅇㅁㅋㅇㄱㅂㅅㅊㅇㅇㅊㅇㅍㅊㅅㅊㅇㅅㅌ" data-id="7f0b60123f16">
+    <li class="card" data-pct="35" data-price="12844" data-gap="7106" data-ts="2026-12-13T15:57:36.260066+00:00" data-mall="오늘의집" data-category="생활" data-promo-card="" data-title="[오늘의집] 듀얼 클린 와이드 칫솔(12개입) + 고불소 잇몸 치약 3개 (12,844원/무배) [오늘의집]듀얼클린와이드칫솔(12개입)+고불소잇몸치약3개(12,844원/무배) ㅇㄴㅇㅈㄷㅇㅋㄹㅇㅇㄷㅊㅅㄱㅇㄱㅂㅅㅇㅁㅊㅇㄱㅇㅁㅂ" data-search="[오늘의집] 듀얼 클린 와이드 칫솔(12개입) + 고불소 잇몸 치약 3개 (12,844원/무배) 오늘의집 뷰카 vuca 칫솔 치약 미세모칫솔 와이드헤드 잇몸케어 고불소치약 양치용품 칫솔치약세트 [오늘의집]듀얼클린와이드칫솔(12개입)+고불소잇몸치약3개(12,844원/무배)오늘의집뷰카vuca칫솔치약미세모칫솔와이드헤드잇몸케어고불소치약양치용품칫솔치약세트 ㅇㄴㅇㅈㄷㅇㅋㄹㅇㅇㄷㅊㅅㄱㅇㄱㅂㅅㅇㅁㅊㅇㄱㅇㅁㅂㅇㄴㅇㅈㅂㅋㅊㅅㅊㅇㅁㅅㅁㅊㅅㅇㅇㄷㅎㄷㅇㅁㅋㅇㄱㅂㅅㅊㅇㅇㅊㅇㅍㅊㅅㅊㅇㅅㅌ" data-id="7f0b60123f16">
       <button class="fav-btn" type="button" hidden data-fav="7f0b60123f16" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/7f0b60123f16.html">
         <div class="thumb-wrap">
@@ -398,7 +401,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="20" data-price="26900" data-gap="7060" data-ts="2026-12-13T01:57:06.481271+00:00" data-mall="G마켓" data-category="생활" data-title="[g마켓] 코디 천연펄프 3겹 시카 로션 화장지 30m 30롤. 2팩(26,900원/무료) [g마켓]코디천연펄프3겹시카로션화장지30m30롤.2팩(26,900원/무료) ㅁㅋㅋㄷㅊㅇㅍㅍㄱㅅㅋㄹㅅㅎㅈㅈㄹㅍㅇㅁㄹ" data-search="[g마켓] 코디 천연펄프 3겹 시카 로션 화장지 30m 30롤. 2팩(26,900원/무료) g마켓 코디 codi 쌍용c&amp;b 화장지 두루마리휴지 시카로션화장지 3겹화장지 천연펄프 무형광 30롤 [g마켓]코디천연펄프3겹시카로션화장지30m30롤.2팩(26,900원/무료)g마켓코디codi쌍용c&amp;b화장지두루마리휴지시카로션화장지3겹화장지천연펄프무형광30롤 ㅁㅋㅋㄷㅊㅇㅍㅍㄱㅅㅋㄹㅅㅎㅈㅈㄹㅍㅇㅁㄹㅁㅋㅋㄷㅆㅇㅎㅈㅈㄷㄹㅁㄹㅎㅈㅅㅋㄹㅅㅎㅈㅈㄱㅎㅈㅈㅊㅇㅍㅍㅁㅎㄱㄹ" data-id="a58072ef43ca">
+    <li class="card" data-pct="20" data-price="26900" data-gap="7060" data-ts="2026-12-13T01:57:06.481271+00:00" data-mall="G마켓" data-category="생활" data-promo-card="gmarket" data-title="[g마켓] 코디 천연펄프 3겹 시카 로션 화장지 30m 30롤. 2팩(26,900원/무료) [g마켓]코디천연펄프3겹시카로션화장지30m30롤.2팩(26,900원/무료) ㅁㅋㅋㄷㅊㅇㅍㅍㄱㅅㅋㄹㅅㅎㅈㅈㄹㅍㅇㅁㄹ" data-search="[g마켓] 코디 천연펄프 3겹 시카 로션 화장지 30m 30롤. 2팩(26,900원/무료) g마켓 코디 codi 쌍용c&amp;b 화장지 두루마리휴지 시카로션화장지 3겹화장지 천연펄프 무형광 30롤 [g마켓]코디천연펄프3겹시카로션화장지30m30롤.2팩(26,900원/무료)g마켓코디codi쌍용c&amp;b화장지두루마리휴지시카로션화장지3겹화장지천연펄프무형광30롤 ㅁㅋㅋㄷㅊㅇㅍㅍㄱㅅㅋㄹㅅㅎㅈㅈㄹㅍㅇㅁㄹㅁㅋㅋㄷㅆㅇㅎㅈㅈㄷㄹㅁㄹㅎㅈㅅㅋㄹㅅㅎㅈㅈㄱㅎㅈㅈㅊㅇㅍㅍㅁㅎㄱㄹ" data-id="a58072ef43ca">
       <button class="fav-btn" type="button" hidden data-fav="a58072ef43ca" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/a58072ef43ca.html">
         <div class="thumb-wrap">
@@ -419,7 +422,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="26" data-price="19900" data-gap="7000" data-ts="2026-12-17T07:00:03.525513+00:00" data-mall="쿠팡" data-category="생활" data-title="쉬크 하이드로5 오리지널 면도기 핸들 + 날 13p + 커버 쉬크하이드로5오리지널면도기핸들+날13p+커버 ㅅㅋㅎㅇㄷㄹㅇㄹㅈㄴㅁㄷㄱㅎㄷㄴㅋㅂ" data-search="쉬크 하이드로5 오리지널 면도기 핸들 + 날 13p + 커버 쿠팡 쉬크 schick 하이드로5 hydro5 면도기 면도날 날면도기 리필날 5중날 쉬크하이드로5오리지널면도기핸들+날13p+커버쿠팡쉬크schick하이드로5hydro5면도기면도날날면도기리필날5중날 ㅅㅋㅎㅇㄷㄹㅇㄹㅈㄴㅁㄷㄱㅎㄷㄴㅋㅂㅋㅍㅅㅋㅎㅇㄷㄹㅁㄷㄱㅁㄷㄴㄴㅁㄷㄱㄹㅍㄴㅈㄴ" data-id="fa7199c161fc">
+    <li class="card" data-pct="26" data-price="19900" data-gap="7000" data-ts="2026-12-17T07:00:03.525513+00:00" data-mall="쿠팡" data-category="생활" data-promo-card="" data-title="쉬크 하이드로5 오리지널 면도기 핸들 + 날 13p + 커버 쉬크하이드로5오리지널면도기핸들+날13p+커버 ㅅㅋㅎㅇㄷㄹㅇㄹㅈㄴㅁㄷㄱㅎㄷㄴㅋㅂ" data-search="쉬크 하이드로5 오리지널 면도기 핸들 + 날 13p + 커버 쿠팡 쉬크 schick 하이드로5 hydro5 면도기 면도날 날면도기 리필날 5중날 쉬크하이드로5오리지널면도기핸들+날13p+커버쿠팡쉬크schick하이드로5hydro5면도기면도날날면도기리필날5중날 ㅅㅋㅎㅇㄷㄹㅇㄹㅈㄴㅁㄷㄱㅎㄷㄴㅋㅂㅋㅍㅅㅋㅎㅇㄷㄹㅁㄷㄱㅁㄷㄴㄴㅁㄷㄱㄹㅍㄴㅈㄴ" data-id="fa7199c161fc">
       <button class="fav-btn" type="button" hidden data-fav="fa7199c161fc" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/fa7199c161fc.html">
         <div class="thumb-wrap">
@@ -440,7 +443,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="33" data-price="13900" data-gap="7000" data-ts="2026-12-16T04:06:37.325384+00:00" data-mall="네이버 스마트스토어" data-category="생활" data-title="실내 고체 탈취제 코튼브리즈 300g 2개 실내고체탈취제코튼브리즈300g2개 ㅅㄴㄱㅊㅌㅊㅈㅋㅌㅂㄹㅈㄱ" data-search="실내 고체 탈취제 코튼브리즈 300g 2개 네이버 스마트스토어 탈취제 고체탈취제 실내탈취제 코튼브리즈 airmute 에어뮤트 냄새제거 화장실탈취제 방향제 실내고체탈취제코튼브리즈300g2개네이버스마트스토어탈취제고체탈취제실내탈취제코튼브리즈airmute에어뮤트냄새제거화장실탈취제방향제 ㅅㄴㄱㅊㅌㅊㅈㅋㅌㅂㄹㅈㄱㄴㅇㅂㅅㅁㅌㅅㅌㅇㅌㅊㅈㄱㅊㅌㅊㅈㅅㄴㅌㅊㅈㅋㅌㅂㄹㅈㅇㅇㅁㅌㄴㅅㅈㄱㅎㅈㅅㅌㅊㅈㅂㅎㅈ" data-id="d8b1db9fa06e">
+    <li class="card" data-pct="33" data-price="13900" data-gap="7000" data-ts="2026-12-16T04:06:37.325384+00:00" data-mall="네이버 스마트스토어" data-category="생활" data-promo-card="naver" data-title="실내 고체 탈취제 코튼브리즈 300g 2개 실내고체탈취제코튼브리즈300g2개 ㅅㄴㄱㅊㅌㅊㅈㅋㅌㅂㄹㅈㄱ" data-search="실내 고체 탈취제 코튼브리즈 300g 2개 네이버 스마트스토어 탈취제 고체탈취제 실내탈취제 코튼브리즈 airmute 에어뮤트 냄새제거 화장실탈취제 방향제 실내고체탈취제코튼브리즈300g2개네이버스마트스토어탈취제고체탈취제실내탈취제코튼브리즈airmute에어뮤트냄새제거화장실탈취제방향제 ㅅㄴㄱㅊㅌㅊㅈㅋㅌㅂㄹㅈㄱㄴㅇㅂㅅㅁㅌㅅㅌㅇㅌㅊㅈㄱㅊㅌㅊㅈㅅㄴㅌㅊㅈㅋㅌㅂㄹㅈㅇㅇㅁㅌㄴㅅㅈㄱㅎㅈㅅㅌㅊㅈㅂㅎㅈ" data-id="d8b1db9fa06e">
       <button class="fav-btn" type="button" hidden data-fav="d8b1db9fa06e" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/d8b1db9fa06e.html">
         <div class="thumb-wrap">
@@ -461,7 +464,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="25" data-price="19800" data-gap="6850" data-ts="2026-12-14T12:00:22.564641+00:00" data-mall="get-thes…" data-category="생활" data-title="비플레인 시카테롤 올인원 2개 비플레인시카테롤올인원2개 ㅂㅍㄹㅇㅅㅋㅌㄹㅇㅇㅇㄱ" data-search="비플레인 시카테롤 올인원 2개 get-thes… 비플레인 beplain 시카테롤 올인원 스킨케어 클렌징폼 화장품 워크맨 비플레인시카테롤올인원2개get-thes…비플레인beplain시카테롤올인원스킨케어클렌징폼화장품워크맨 ㅂㅍㄹㅇㅅㅋㅌㄹㅇㅇㅇㄱㅂㅍㄹㅇㅅㅋㅌㄹㅇㅇㅇㅅㅋㅋㅇㅋㄹㅈㅍㅎㅈㅍㅇㅋㅁ" data-id="2046523df036">
+    <li class="card" data-pct="25" data-price="19800" data-gap="6850" data-ts="2026-12-14T12:00:22.564641+00:00" data-mall="get-thes…" data-category="생활" data-promo-card="" data-title="비플레인 시카테롤 올인원 2개 비플레인시카테롤올인원2개 ㅂㅍㄹㅇㅅㅋㅌㄹㅇㅇㅇㄱ" data-search="비플레인 시카테롤 올인원 2개 get-thes… 비플레인 beplain 시카테롤 올인원 스킨케어 클렌징폼 화장품 워크맨 비플레인시카테롤올인원2개get-thes…비플레인beplain시카테롤올인원스킨케어클렌징폼화장품워크맨 ㅂㅍㄹㅇㅅㅋㅌㄹㅇㅇㅇㄱㅂㅍㄹㅇㅅㅋㅌㄹㅇㅇㅇㅅㅋㅋㅇㅋㄹㅈㅍㅎㅈㅍㅇㅋㅁ" data-id="2046523df036">
       <button class="fav-btn" type="button" hidden data-fav="2046523df036" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/2046523df036.html">
         <div class="thumb-wrap">
@@ -482,7 +485,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="26" data-price="18960" data-gap="6840" data-ts="2026-12-16T15:35:21.754512+00:00" data-mall="오늘의집" data-category="생활" data-title="[오늘의집] 3m 베이비핑크 라텍스 고무장갑 10개+사은품 특가전 (18,960원/무료) [오늘의집]3m베이비핑크라텍스고무장갑10개+사은품특가전(18,960원/무료) ㅇㄴㅇㅈㅂㅇㅂㅍㅋㄹㅌㅅㄱㅁㅈㄱㄱㅅㅇㅍㅌㄱㅈㅇㅁㄹ" data-search="[오늘의집] 3m 베이비핑크 라텍스 고무장갑 10개+사은품 특가전 (18,960원/무료) 오늘의집 3m 스카치브라이트 고무장갑 라텍스장갑 베이비핑크 주방장갑 라텍스 고무장갑세트 [오늘의집]3m베이비핑크라텍스고무장갑10개+사은품특가전(18,960원/무료)오늘의집3m스카치브라이트고무장갑라텍스장갑베이비핑크주방장갑라텍스고무장갑세트 ㅇㄴㅇㅈㅂㅇㅂㅍㅋㄹㅌㅅㄱㅁㅈㄱㄱㅅㅇㅍㅌㄱㅈㅇㅁㄹㅇㄴㅇㅈㅅㅋㅊㅂㄹㅇㅌㄱㅁㅈㄱㄹㅌㅅㅈㄱㅂㅇㅂㅍㅋㅈㅂㅈㄱㄹㅌㅅㄱㅁㅈㄱㅅㅌ" data-id="96246b18b6eb">
+    <li class="card" data-pct="26" data-price="18960" data-gap="6840" data-ts="2026-12-16T15:35:21.754512+00:00" data-mall="오늘의집" data-category="생활" data-promo-card="" data-title="[오늘의집] 3m 베이비핑크 라텍스 고무장갑 10개+사은품 특가전 (18,960원/무료) [오늘의집]3m베이비핑크라텍스고무장갑10개+사은품특가전(18,960원/무료) ㅇㄴㅇㅈㅂㅇㅂㅍㅋㄹㅌㅅㄱㅁㅈㄱㄱㅅㅇㅍㅌㄱㅈㅇㅁㄹ" data-search="[오늘의집] 3m 베이비핑크 라텍스 고무장갑 10개+사은품 특가전 (18,960원/무료) 오늘의집 3m 스카치브라이트 고무장갑 라텍스장갑 베이비핑크 주방장갑 라텍스 고무장갑세트 [오늘의집]3m베이비핑크라텍스고무장갑10개+사은품특가전(18,960원/무료)오늘의집3m스카치브라이트고무장갑라텍스장갑베이비핑크주방장갑라텍스고무장갑세트 ㅇㄴㅇㅈㅂㅇㅂㅍㅋㄹㅌㅅㄱㅁㅈㄱㄱㅅㅇㅍㅌㄱㅈㅇㅁㄹㅇㄴㅇㅈㅅㅋㅊㅂㄹㅇㅌㄱㅁㅈㄱㄹㅌㅅㅈㄱㅂㅇㅂㅍㅋㅈㅂㅈㄱㄹㅌㅅㄱㅁㅈㄱㅅㅌ" data-id="96246b18b6eb">
       <button class="fav-btn" type="button" hidden data-fav="96246b18b6eb" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/96246b18b6eb.html">
         <div class="thumb-wrap">
@@ -503,7 +506,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="9" data-price="62273" data-gap="6727" data-ts="2026-12-16T13:24:13.781003+00:00" data-mall="SK스토아" data-category="생활" data-title="[sk스토아] 코리아나 리턴 크림 세트 100ml 크림 4개+캐비어 앰플 50ml 4개+리턴크림60ml 1개(농협카드 62,273원/무료) [sk스토아]코리아나리턴크림세트100ml크림4개+캐비어앰플50ml4개+리턴크림60ml1개(농협카드62,273원/무료) ㅅㅌㅇㅋㄹㅇㄴㄹㅌㅋㄹㅅㅌㅋㄹㄱㅋㅂㅇㅇㅍㄱㄹㅌㅋㄹㄱㄴㅎㅋㄷㅇㅁㄹ" data-search="[sk스토아] 코리아나 리턴 크림 세트 100ml 크림 4개+캐비어 앰플 50ml 4개+리턴크림60ml 1개(농협카드 62,273원/무료) sk스토아 코리아나 coreana 리턴크림 리턴 크림 캐비어 앰플 더 블랙 프리미어 기능성 화장품 스킨케어 크림 [sk스토아]코리아나리턴크림세트100ml크림4개+캐비어앰플50ml4개+리턴크림60ml1개(농협카드62,273원/무료)sk스토아코리아나coreana리턴크림리턴크림캐비어앰플더블랙프리미어기능성화장품스킨케어크림 ㅅㅌㅇㅋㄹㅇㄴㄹㅌㅋㄹㅅㅌㅋㄹㄱㅋㅂㅇㅇㅍㄱㄹㅌㅋㄹㄱㄴㅎㅋㄷㅇㅁㄹㅅㅌㅇㅋㄹㅇㄴㄹㅌㅋㄹㄹㅌㅋㄹㅋㅂㅇㅇㅍㄷㅂㄹㅍㄹㅁㅇㄱㄴㅅㅎㅈㅍㅅㅋㅋㅇㅋㄹ" data-id="9daebf97c67c">
+    <li class="card" data-pct="9" data-price="62273" data-gap="6727" data-ts="2026-12-16T13:24:13.781003+00:00" data-mall="SK스토아" data-category="생활" data-promo-card="" data-title="[sk스토아] 코리아나 리턴 크림 세트 100ml 크림 4개+캐비어 앰플 50ml 4개+리턴크림60ml 1개(농협카드 62,273원/무료) [sk스토아]코리아나리턴크림세트100ml크림4개+캐비어앰플50ml4개+리턴크림60ml1개(농협카드62,273원/무료) ㅅㅌㅇㅋㄹㅇㄴㄹㅌㅋㄹㅅㅌㅋㄹㄱㅋㅂㅇㅇㅍㄱㄹㅌㅋㄹㄱㄴㅎㅋㄷㅇㅁㄹ" data-search="[sk스토아] 코리아나 리턴 크림 세트 100ml 크림 4개+캐비어 앰플 50ml 4개+리턴크림60ml 1개(농협카드 62,273원/무료) sk스토아 코리아나 coreana 리턴크림 리턴 크림 캐비어 앰플 더 블랙 프리미어 기능성 화장품 스킨케어 크림 [sk스토아]코리아나리턴크림세트100ml크림4개+캐비어앰플50ml4개+리턴크림60ml1개(농협카드62,273원/무료)sk스토아코리아나coreana리턴크림리턴크림캐비어앰플더블랙프리미어기능성화장품스킨케어크림 ㅅㅌㅇㅋㄹㅇㄴㄹㅌㅋㄹㅅㅌㅋㄹㄱㅋㅂㅇㅇㅍㄱㄹㅌㅋㄹㄱㄴㅎㅋㄷㅇㅁㄹㅅㅌㅇㅋㄹㅇㄴㄹㅌㅋㄹㄹㅌㅋㄹㅋㅂㅇㅇㅍㄷㅂㄹㅍㄹㅁㅇㄱㄴㅅㅎㅈㅍㅅㅋㅋㅇㅋㄹ" data-id="9daebf97c67c">
       <button class="fav-btn" type="button" hidden data-fav="9daebf97c67c" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/9daebf97c67c.html">
         <div class="thumb-wrap">
@@ -524,7 +527,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="29" data-price="14900" data-gap="6320" data-ts="2026-12-17T12:22:06.213138+00:00" data-mall="cocodoro…" data-category="생활" data-title="[공홈] 홍현희x코코도르 크리스마스 고체탈취제190g 3개 선물세트 (14,900원/15,000원무배) [공홈]홍현희x코코도르크리스마스고체탈취제190g3개선물세트(14,900원/15,000원무배) ㄱㅎㅎㅎㅎㅋㅋㄷㄹㅋㄹㅅㅁㅅㄱㅊㅌㅊㅈㄱㅅㅁㅅㅌㅇㅇㅁㅂ" data-search="[공홈] 홍현희x코코도르 크리스마스 고체탈취제190g 3개 선물세트 (14,900원/15,000원무배) cocodoro… 코코도르 cocodor 고체탈취제 탈취제 방향제 크리스마스에디션 선물세트 홍현희 탈취 [공홈]홍현희x코코도르크리스마스고체탈취제190g3개선물세트(14,900원/15,000원무배)cocodoro…코코도르cocodor고체탈취제탈취제방향제크리스마스에디션선물세트홍현희탈취 ㄱㅎㅎㅎㅎㅋㅋㄷㄹㅋㄹㅅㅁㅅㄱㅊㅌㅊㅈㄱㅅㅁㅅㅌㅇㅇㅁㅂㅋㅋㄷㄹㄱㅊㅌㅊㅈㅌㅊㅈㅂㅎㅈㅋㄹㅅㅁㅅㅇㄷㅅㅅㅁㅅㅌㅎㅎㅎㅌㅊ" data-id="c008dfdd5fd9">
+    <li class="card" data-pct="29" data-price="14900" data-gap="6320" data-ts="2026-12-17T12:22:06.213138+00:00" data-mall="cocodoro…" data-category="생활" data-promo-card="" data-title="[공홈] 홍현희x코코도르 크리스마스 고체탈취제190g 3개 선물세트 (14,900원/15,000원무배) [공홈]홍현희x코코도르크리스마스고체탈취제190g3개선물세트(14,900원/15,000원무배) ㄱㅎㅎㅎㅎㅋㅋㄷㄹㅋㄹㅅㅁㅅㄱㅊㅌㅊㅈㄱㅅㅁㅅㅌㅇㅇㅁㅂ" data-search="[공홈] 홍현희x코코도르 크리스마스 고체탈취제190g 3개 선물세트 (14,900원/15,000원무배) cocodoro… 코코도르 cocodor 고체탈취제 탈취제 방향제 크리스마스에디션 선물세트 홍현희 탈취 [공홈]홍현희x코코도르크리스마스고체탈취제190g3개선물세트(14,900원/15,000원무배)cocodoro…코코도르cocodor고체탈취제탈취제방향제크리스마스에디션선물세트홍현희탈취 ㄱㅎㅎㅎㅎㅋㅋㄷㄹㅋㄹㅅㅁㅅㄱㅊㅌㅊㅈㄱㅅㅁㅅㅌㅇㅇㅁㅂㅋㅋㄷㄹㄱㅊㅌㅊㅈㅌㅊㅈㅂㅎㅈㅋㄹㅅㅁㅅㅇㄷㅅㅅㅁㅅㅌㅎㅎㅎㅌㅊ" data-id="c008dfdd5fd9">
       <button class="fav-btn" type="button" hidden data-fav="c008dfdd5fd9" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/c008dfdd5fd9.html">
         <div class="thumb-wrap">
@@ -545,7 +548,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="29" data-price="14500" data-gap="6200" data-ts="2026-12-14T09:35:59.219904+00:00" data-mall="sungboon" data-category="생활" data-title="[자사몰] 성분에디터 그린토마토 nmn 모공 앰플 2개 (14,500원/2만이상무배) [자사몰]성분에디터그린토마토nmn모공앰플2개(14,500원/2만이상무배) ㅈㅅㅁㅅㅂㅇㄷㅌㄱㄹㅌㅁㅌㅁㄱㅇㅍㄱㅇㅁㅇㅅㅁㅂ" data-search="[자사몰] 성분에디터 그린토마토 nmn 모공 앰플 2개 (14,500원/2만이상무배) sungboon 성분에디터 sungboon editor 그린토마토 nmn 모공앰플 앰플 스킨케어 산리오 쿠로미 마이멜로디 [자사몰]성분에디터그린토마토nmn모공앰플2개(14,500원/2만이상무배)sungboon성분에디터sungbooneditor그린토마토nmn모공앰플앰플스킨케어산리오쿠로미마이멜로디 ㅈㅅㅁㅅㅂㅇㄷㅌㄱㄹㅌㅁㅌㅁㄱㅇㅍㄱㅇㅁㅇㅅㅁㅂㅅㅂㅇㄷㅌㄱㄹㅌㅁㅌㅁㄱㅇㅍㅇㅍㅅㅋㅋㅇㅅㄹㅇㅋㄹㅁㅁㅇㅁㄹㄷ" data-id="c18b7bfc6d82">
+    <li class="card" data-pct="29" data-price="14500" data-gap="6200" data-ts="2026-12-14T09:35:59.219904+00:00" data-mall="sungboon" data-category="생활" data-promo-card="" data-title="[자사몰] 성분에디터 그린토마토 nmn 모공 앰플 2개 (14,500원/2만이상무배) [자사몰]성분에디터그린토마토nmn모공앰플2개(14,500원/2만이상무배) ㅈㅅㅁㅅㅂㅇㄷㅌㄱㄹㅌㅁㅌㅁㄱㅇㅍㄱㅇㅁㅇㅅㅁㅂ" data-search="[자사몰] 성분에디터 그린토마토 nmn 모공 앰플 2개 (14,500원/2만이상무배) sungboon 성분에디터 sungboon editor 그린토마토 nmn 모공앰플 앰플 스킨케어 산리오 쿠로미 마이멜로디 [자사몰]성분에디터그린토마토nmn모공앰플2개(14,500원/2만이상무배)sungboon성분에디터sungbooneditor그린토마토nmn모공앰플앰플스킨케어산리오쿠로미마이멜로디 ㅈㅅㅁㅅㅂㅇㄷㅌㄱㄹㅌㅁㅌㅁㄱㅇㅍㄱㅇㅁㅇㅅㅁㅂㅅㅂㅇㄷㅌㄱㄹㅌㅁㅌㅁㄱㅇㅍㅇㅍㅅㅋㅋㅇㅅㄹㅇㅋㄹㅁㅁㅇㅁㄹㄷ" data-id="c18b7bfc6d82">
       <button class="fav-btn" type="button" hidden data-fav="c18b7bfc6d82" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/c18b7bfc6d82.html">
         <div class="thumb-wrap">
@@ -566,7 +569,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="29" data-price="14030" data-gap="5990" data-ts="2026-12-16T10:29:52.745544+00:00" data-mall="롯데ON" data-category="생활" data-title="지오다노 장우산 지오다노장우산 ㅈㅇㄷㄴㅈㅇㅅ" data-search="지오다노 장우산 롯데on 지오다노 giordano 장우산 우산 원목손잡이우산 263501 곡자우산 지오다노장우산롯데on지오다노giordano장우산우산원목손잡이우산263501곡자우산 ㅈㅇㄷㄴㅈㅇㅅㄹㄷㅈㅇㄷㄴㅈㅇㅅㅇㅅㅇㅁㅅㅈㅇㅇㅅㄱㅈㅇㅅ" data-id="d3f6544a7f8e">
+    <li class="card" data-pct="29" data-price="14030" data-gap="5990" data-ts="2026-12-16T10:29:52.745544+00:00" data-mall="롯데ON" data-category="생활" data-promo-card="" data-title="지오다노 장우산 지오다노장우산 ㅈㅇㄷㄴㅈㅇㅅ" data-search="지오다노 장우산 롯데on 지오다노 giordano 장우산 우산 원목손잡이우산 263501 곡자우산 지오다노장우산롯데on지오다노giordano장우산우산원목손잡이우산263501곡자우산 ㅈㅇㄷㄴㅈㅇㅅㄹㄷㅈㅇㄷㄴㅈㅇㅅㅇㅅㅇㅁㅅㅈㅇㅇㅅㄱㅈㅇㅅ" data-id="d3f6544a7f8e">
       <button class="fav-btn" type="button" hidden data-fav="d3f6544a7f8e" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/d3f6544a7f8e.html">
         <div class="thumb-wrap">
@@ -587,7 +590,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="34" data-price="10900" data-gap="5810" data-ts="2026-12-15T11:52:28.791353+00:00" data-mall="쿠팡" data-category="생활" data-title="[쿠팡] 퓨어그램 모공이별 클렌징폼 120ml 3개 (10,900원/무료) [쿠팡]퓨어그램모공이별클렌징폼120ml3개(10,900원/무료) ㅋㅍㅍㅇㄱㄹㅁㄱㅇㅂㅋㄹㅈㅍㄱㅇㅁㄹ" data-search="[쿠팡] 퓨어그램 모공이별 클렌징폼 120ml 3개 (10,900원/무료) 쿠팡 퓨어그램 puregram 클렌징폼 모공이별 시카 그린티 세안 피지관리 클렌징 [쿠팡]퓨어그램모공이별클렌징폼120ml3개(10,900원/무료)쿠팡퓨어그램puregram클렌징폼모공이별시카그린티세안피지관리클렌징 ㅋㅍㅍㅇㄱㄹㅁㄱㅇㅂㅋㄹㅈㅍㄱㅇㅁㄹㅋㅍㅍㅇㄱㄹㅋㄹㅈㅍㅁㄱㅇㅂㅅㅋㄱㄹㅌㅅㅇㅍㅈㄱㄹㅋㄹㅈ" data-id="8c121969c750">
+    <li class="card" data-pct="34" data-price="10900" data-gap="5810" data-ts="2026-12-15T11:52:28.791353+00:00" data-mall="쿠팡" data-category="생활" data-promo-card="" data-title="[쿠팡] 퓨어그램 모공이별 클렌징폼 120ml 3개 (10,900원/무료) [쿠팡]퓨어그램모공이별클렌징폼120ml3개(10,900원/무료) ㅋㅍㅍㅇㄱㄹㅁㄱㅇㅂㅋㄹㅈㅍㄱㅇㅁㄹ" data-search="[쿠팡] 퓨어그램 모공이별 클렌징폼 120ml 3개 (10,900원/무료) 쿠팡 퓨어그램 puregram 클렌징폼 모공이별 시카 그린티 세안 피지관리 클렌징 [쿠팡]퓨어그램모공이별클렌징폼120ml3개(10,900원/무료)쿠팡퓨어그램puregram클렌징폼모공이별시카그린티세안피지관리클렌징 ㅋㅍㅍㅇㄱㄹㅁㄱㅇㅂㅋㄹㅈㅍㄱㅇㅁㄹㅋㅍㅍㅇㄱㄹㅋㄹㅈㅍㅁㄱㅇㅂㅅㅋㄱㄹㅌㅅㅇㅍㅈㄱㄹㅋㄹㅈ" data-id="8c121969c750">
       <button class="fav-btn" type="button" hidden data-fav="8c121969c750" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/8c121969c750.html">
         <div class="thumb-wrap">
@@ -608,7 +611,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="36" data-price="9730" data-gap="5575" data-ts="2026-12-17T10:34:36.942983+00:00" data-mall="무신사" data-category="생활" data-title="케라시스 닥터루티어 샴푸 쿨멘솔 800ml 2개 케라시스닥터루티어샴푸쿨멘솔800ml2개 ㅋㄹㅅㅅㄷㅌㄹㅌㅇㅅㅍㅋㅁㅅㄱ" data-search="케라시스 닥터루티어 샴푸 쿨멘솔 800ml 2개 무신사 케라시스 kerasys 닥터루티어 dr.rooteer 탈모샴푸 비듬샴푸 쿨멘솔샴푸 쿨샷 탈모증상완화샴푸 헤어케어 케라시스닥터루티어샴푸쿨멘솔800ml2개무신사케라시스kerasys닥터루티어dr.rooteer탈모샴푸비듬샴푸쿨멘솔샴푸쿨샷탈모증상완화샴푸헤어케어 ㅋㄹㅅㅅㄷㅌㄹㅌㅇㅅㅍㅋㅁㅅㄱㅁㅅㅅㅋㄹㅅㅅㄷㅌㄹㅌㅇㅌㅁㅅㅍㅂㄷㅅㅍㅋㅁㅅㅅㅍㅋㅅㅌㅁㅈㅅㅇㅎㅅㅍㅎㅇㅋㅇ" data-id="9767898e1841">
+    <li class="card" data-pct="36" data-price="9730" data-gap="5575" data-ts="2026-12-17T10:34:36.942983+00:00" data-mall="무신사" data-category="생활" data-promo-card="" data-title="케라시스 닥터루티어 샴푸 쿨멘솔 800ml 2개 케라시스닥터루티어샴푸쿨멘솔800ml2개 ㅋㄹㅅㅅㄷㅌㄹㅌㅇㅅㅍㅋㅁㅅㄱ" data-search="케라시스 닥터루티어 샴푸 쿨멘솔 800ml 2개 무신사 케라시스 kerasys 닥터루티어 dr.rooteer 탈모샴푸 비듬샴푸 쿨멘솔샴푸 쿨샷 탈모증상완화샴푸 헤어케어 케라시스닥터루티어샴푸쿨멘솔800ml2개무신사케라시스kerasys닥터루티어dr.rooteer탈모샴푸비듬샴푸쿨멘솔샴푸쿨샷탈모증상완화샴푸헤어케어 ㅋㄹㅅㅅㄷㅌㄹㅌㅇㅅㅍㅋㅁㅅㄱㅁㅅㅅㅋㄹㅅㅅㄷㅌㄹㅌㅇㅌㅁㅅㅍㅂㄷㅅㅍㅋㅁㅅㅅㅍㅋㅅㅌㅁㅈㅅㅇㅎㅅㅍㅎㅇㅋㅇ" data-id="9767898e1841">
       <button class="fav-btn" type="button" hidden data-fav="9767898e1841" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/9767898e1841.html">
         <div class="thumb-wrap">
@@ -629,7 +632,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="8" data-price="54900" data-gap="5000" data-ts="2026-12-17T15:21:44.199325+00:00" data-mall="오늘의집" data-category="생활" data-title="[오늘의집] 살림을 더하다 x 씨데코 라온 3단 빨래바구니 외 (54,900원~/5,000원) [오늘의집]살림을더하다x씨데코라온3단빨래바구니외(54,900원~/5,000원) ㅇㄴㅇㅈㅅㄹㅇㄷㅎㄷㅆㄷㅋㄹㅇㄷㅃㄹㅂㄱㄴㅇㅇㅇ" data-search="[오늘의집] 살림을 더하다 x 씨데코 라온 3단 빨래바구니 외 (54,900원~/5,000원) 오늘의집 씨데코 라온 빨래바구니 빨래바구니3단 햄퍼 세탁바구니 수납바구니 바구니카트 바퀴빨래바구니 [오늘의집]살림을더하다x씨데코라온3단빨래바구니외(54,900원~/5,000원)오늘의집씨데코라온빨래바구니빨래바구니3단햄퍼세탁바구니수납바구니바구니카트바퀴빨래바구니 ㅇㄴㅇㅈㅅㄹㅇㄷㅎㄷㅆㄷㅋㄹㅇㄷㅃㄹㅂㄱㄴㅇㅇㅇㅇㄴㅇㅈㅆㄷㅋㄹㅇㅃㄹㅂㄱㄴㅃㄹㅂㄱㄴㄷㅎㅍㅅㅌㅂㄱㄴㅅㄴㅂㄱㄴㅂㄱㄴㅋㅌㅂㅋㅃㄹㅂㄱㄴ" data-id="5bd5d1ce800e">
+    <li class="card" data-pct="8" data-price="54900" data-gap="5000" data-ts="2026-12-17T15:21:44.199325+00:00" data-mall="오늘의집" data-category="생활" data-promo-card="" data-title="[오늘의집] 살림을 더하다 x 씨데코 라온 3단 빨래바구니 외 (54,900원~/5,000원) [오늘의집]살림을더하다x씨데코라온3단빨래바구니외(54,900원~/5,000원) ㅇㄴㅇㅈㅅㄹㅇㄷㅎㄷㅆㄷㅋㄹㅇㄷㅃㄹㅂㄱㄴㅇㅇㅇ" data-search="[오늘의집] 살림을 더하다 x 씨데코 라온 3단 빨래바구니 외 (54,900원~/5,000원) 오늘의집 씨데코 라온 빨래바구니 빨래바구니3단 햄퍼 세탁바구니 수납바구니 바구니카트 바퀴빨래바구니 [오늘의집]살림을더하다x씨데코라온3단빨래바구니외(54,900원~/5,000원)오늘의집씨데코라온빨래바구니빨래바구니3단햄퍼세탁바구니수납바구니바구니카트바퀴빨래바구니 ㅇㄴㅇㅈㅅㄹㅇㄷㅎㄷㅆㄷㅋㄹㅇㄷㅃㄹㅂㄱㄴㅇㅇㅇㅇㄴㅇㅈㅆㄷㅋㄹㅇㅃㄹㅂㄱㄴㅃㄹㅂㄱㄴㄷㅎㅍㅅㅌㅂㄱㄴㅅㄴㅂㄱㄴㅂㄱㄴㅋㅌㅂㅋㅃㄹㅂㄱㄴ" data-id="5bd5d1ce800e">
       <button class="fav-btn" type="button" hidden data-fav="5bd5d1ce800e" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/5bd5d1ce800e.html">
         <div class="thumb-wrap">
@@ -650,7 +653,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="27" data-price="12860" data-gap="4840" data-ts="2026-12-18T05:49:55.572475+00:00" data-mall="무신사" data-category="생활" data-title="스킨푸드 패드 30매 리필 총100매 스킨푸드패드30매리필총100매 ㅅㅋㅍㄷㅍㄷㅁㄹㅍㅊㅁ" data-search="스킨푸드 패드 30매 리필 총100매 무신사 스킨푸드 skinfood 패드 토너패드 스킨케어 리필 화장품 스킨토너 스킨푸드패드30매리필총100매무신사스킨푸드skinfood패드토너패드스킨케어리필화장품스킨토너 ㅅㅋㅍㄷㅍㄷㅁㄹㅍㅊㅁㅁㅅㅅㅅㅋㅍㄷㅍㄷㅌㄴㅍㄷㅅㅋㅋㅇㄹㅍㅎㅈㅍㅅㅋㅌㄴ" data-id="a54a047b0b64">
+    <li class="card" data-pct="27" data-price="12860" data-gap="4840" data-ts="2026-12-18T05:49:55.572475+00:00" data-mall="무신사" data-category="생활" data-promo-card="" data-title="스킨푸드 패드 30매 리필 총100매 스킨푸드패드30매리필총100매 ㅅㅋㅍㄷㅍㄷㅁㄹㅍㅊㅁ" data-search="스킨푸드 패드 30매 리필 총100매 무신사 스킨푸드 skinfood 패드 토너패드 스킨케어 리필 화장품 스킨토너 스킨푸드패드30매리필총100매무신사스킨푸드skinfood패드토너패드스킨케어리필화장품스킨토너 ㅅㅋㅍㄷㅍㄷㅁㄹㅍㅊㅁㅁㅅㅅㅅㅋㅍㄷㅍㄷㅌㄴㅍㄷㅅㅋㅋㅇㄹㅍㅎㅈㅍㅅㅋㅌㄴ" data-id="a54a047b0b64">
       <button class="fav-btn" type="button" hidden data-fav="a54a047b0b64" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/a54a047b0b64.html">
         <div class="thumb-wrap">
@@ -671,7 +674,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="32" data-price="10020" data-gap="4770" data-ts="2026-12-14T01:26:20.508840+00:00" data-mall="쿠팡" data-category="생활" data-title="듀이트리 하이 아미노 올 클렌징 밀크, 200ml, 2개 듀이트리하이아미노올클렌징밀크,200ml,2개 ㄷㅇㅌㄹㅎㅇㅇㅁㄴㅇㅋㄹㅈㅁㅋㄱ" data-search="듀이트리 하이 아미노 올 클렌징 밀크, 200ml, 2개 쿠팡 듀이트리 dewytree 클렌징밀크 아미노클렌징 클렌징 1차세안 약산성클렌징 밀크클렌저 듀이트리하이아미노올클렌징밀크,200ml,2개쿠팡듀이트리dewytree클렌징밀크아미노클렌징클렌징1차세안약산성클렌징밀크클렌저 ㄷㅇㅌㄹㅎㅇㅇㅁㄴㅇㅋㄹㅈㅁㅋㄱㅋㅍㄷㅇㅌㄹㅋㄹㅈㅁㅋㅇㅁㄴㅋㄹㅈㅋㄹㅈㅊㅅㅇㅇㅅㅅㅋㄹㅈㅁㅋㅋㄹㅈ" data-id="2030ea6ced0d">
+    <li class="card" data-pct="32" data-price="10020" data-gap="4770" data-ts="2026-12-14T01:26:20.508840+00:00" data-mall="쿠팡" data-category="생활" data-promo-card="" data-title="듀이트리 하이 아미노 올 클렌징 밀크, 200ml, 2개 듀이트리하이아미노올클렌징밀크,200ml,2개 ㄷㅇㅌㄹㅎㅇㅇㅁㄴㅇㅋㄹㅈㅁㅋㄱ" data-search="듀이트리 하이 아미노 올 클렌징 밀크, 200ml, 2개 쿠팡 듀이트리 dewytree 클렌징밀크 아미노클렌징 클렌징 1차세안 약산성클렌징 밀크클렌저 듀이트리하이아미노올클렌징밀크,200ml,2개쿠팡듀이트리dewytree클렌징밀크아미노클렌징클렌징1차세안약산성클렌징밀크클렌저 ㄷㅇㅌㄹㅎㅇㅇㅁㄴㅇㅋㄹㅈㅁㅋㄱㅋㅍㄷㅇㅌㄹㅋㄹㅈㅁㅋㅇㅁㄴㅋㄹㅈㅋㄹㅈㅊㅅㅇㅇㅅㅅㅋㄹㅈㅁㅋㅋㄹㅈ" data-id="2030ea6ced0d">
       <button class="fav-btn" type="button" hidden data-fav="2030ea6ced0d" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/2030ea6ced0d.html">
         <div class="thumb-wrap">
@@ -692,7 +695,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="34" data-price="8400" data-gap="4500" data-ts="2026-12-17T07:00:10.873483+00:00" data-mall="11번가" data-category="생활" data-title="프레쉬 고농축 실내건조 스위트핑크로즈 섬유유연제 2.5l 2+2 프레쉬고농축실내건조스위트핑크로즈섬유유연제2.5l2+2 ㅍㄹㅅㄱㄴㅊㅅㄴㄱㅈㅅㅇㅌㅍㅋㄹㅈㅅㅇㅇㅇㅈ" data-search="프레쉬 고농축 실내건조 스위트핑크로즈 섬유유연제 2.5l 2+2 11번가 프로코 ploco 섬유유연제 스위트핑크로즈 고농축섬유유연제 실내건조 대용량섬유유연제 드럼세탁기 통돌이 프레쉬고농축실내건조스위트핑크로즈섬유유연제2.5l2+211번가프로코ploco섬유유연제스위트핑크로즈고농축섬유유연제실내건조대용량섬유유연제드럼세탁기통돌이 ㅍㄹㅅㄱㄴㅊㅅㄴㄱㅈㅅㅇㅌㅍㅋㄹㅈㅅㅇㅇㅇㅈㅂㄱㅍㄹㅋㅅㅇㅇㅇㅈㅅㅇㅌㅍㅋㄹㅈㄱㄴㅊㅅㅇㅇㅇㅈㅅㄴㄱㅈㄷㅇㄹㅅㅇㅇㅇㅈㄷㄹㅅㅌㄱㅌㄷㅇ" data-id="30cc5cdb553e">
+    <li class="card" data-pct="34" data-price="8400" data-gap="4500" data-ts="2026-12-17T07:00:10.873483+00:00" data-mall="11번가" data-category="생활" data-promo-card="" data-title="프레쉬 고농축 실내건조 스위트핑크로즈 섬유유연제 2.5l 2+2 프레쉬고농축실내건조스위트핑크로즈섬유유연제2.5l2+2 ㅍㄹㅅㄱㄴㅊㅅㄴㄱㅈㅅㅇㅌㅍㅋㄹㅈㅅㅇㅇㅇㅈ" data-search="프레쉬 고농축 실내건조 스위트핑크로즈 섬유유연제 2.5l 2+2 11번가 프로코 ploco 섬유유연제 스위트핑크로즈 고농축섬유유연제 실내건조 대용량섬유유연제 드럼세탁기 통돌이 프레쉬고농축실내건조스위트핑크로즈섬유유연제2.5l2+211번가프로코ploco섬유유연제스위트핑크로즈고농축섬유유연제실내건조대용량섬유유연제드럼세탁기통돌이 ㅍㄹㅅㄱㄴㅊㅅㄴㄱㅈㅅㅇㅌㅍㅋㄹㅈㅅㅇㅇㅇㅈㅂㄱㅍㄹㅋㅅㅇㅇㅇㅈㅅㅇㅌㅍㅋㄹㅈㄱㄴㅊㅅㅇㅇㅇㅈㅅㄴㄱㅈㄷㅇㄹㅅㅇㅇㅇㅈㄷㄹㅅㅌㄱㅌㄷㅇ" data-id="30cc5cdb553e">
       <button class="fav-btn" type="button" hidden data-fav="30cc5cdb553e" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/30cc5cdb553e.html">
         <div class="thumb-wrap">
@@ -713,7 +716,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="28" data-price="10680" data-gap="4360" data-ts="2026-12-13T14:41:48.843588+00:00" data-mall="G마켓" data-category="생활" data-title="아트박스 후끈후끈 핫팩 140g x 30개 아트박스후끈후끈핫팩140gx30개 ㅇㅌㅂㅅㅎㄲㅎㄲㅎㅍㄱ" data-search="아트박스 후끈후끈 핫팩 140g x 30개 g마켓 아트박스 핫팩 일회용핫팩 손난로 후끈후끈 140g 30개입 국내제조 대용량 아트박스후끈후끈핫팩140gx30개g마켓아트박스핫팩일회용핫팩손난로후끈후끈140g30개입국내제조대용량 ㅇㅌㅂㅅㅎㄲㅎㄲㅎㅍㄱㅁㅋㅇㅌㅂㅅㅎㅍㅇㅎㅇㅎㅍㅅㄴㄹㅎㄲㅎㄲㄱㅇㄱㄴㅈㅈㄷㅇㄹ" data-id="ed5b8ab6b907">
+    <li class="card" data-pct="28" data-price="10680" data-gap="4360" data-ts="2026-12-13T14:41:48.843588+00:00" data-mall="G마켓" data-category="생활" data-promo-card="gmarket" data-title="아트박스 후끈후끈 핫팩 140g x 30개 아트박스후끈후끈핫팩140gx30개 ㅇㅌㅂㅅㅎㄲㅎㄲㅎㅍㄱ" data-search="아트박스 후끈후끈 핫팩 140g x 30개 g마켓 아트박스 핫팩 일회용핫팩 손난로 후끈후끈 140g 30개입 국내제조 대용량 아트박스후끈후끈핫팩140gx30개g마켓아트박스핫팩일회용핫팩손난로후끈후끈140g30개입국내제조대용량 ㅇㅌㅂㅅㅎㄲㅎㄲㅎㅍㄱㅁㅋㅇㅌㅂㅅㅎㅍㅇㅎㅇㅎㅍㅅㄴㄹㅎㄲㅎㄲㄱㅇㄱㄴㅈㅈㄷㅇㄹ" data-id="ed5b8ab6b907">
       <button class="fav-btn" type="button" hidden data-fav="ed5b8ab6b907" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/ed5b8ab6b907.html">
         <div class="thumb-wrap">
@@ -734,7 +737,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="30" data-price="9900" data-gap="4340" data-ts="2026-12-17T23:25:42.354721+00:00" data-mall="쿠팡" data-category="생활" data-title="지아자 산양유 바디로션 400ml + 바디워시 500ml 지아자산양유바디로션400ml+바디워시500ml ㅈㅇㅈㅅㅇㅇㅂㄷㄹㅅㅂㄷㅇㅅ" data-search="지아자 산양유 바디로션 400ml + 바디워시 500ml 쿠팡 지아자 ziaja 산양유 바디로션 바디워시 goat&#x27;s milk 보습 저자극 약산성 지아자산양유바디로션400ml+바디워시500ml쿠팡지아자ziaja산양유바디로션바디워시goat&#x27;smilk보습저자극약산성 ㅈㅇㅈㅅㅇㅇㅂㄷㄹㅅㅂㄷㅇㅅㅋㅍㅈㅇㅈㅅㅇㅇㅂㄷㄹㅅㅂㄷㅇㅅㅂㅅㅈㅈㄱㅇㅅㅅ" data-id="63151700aaf3">
+    <li class="card" data-pct="30" data-price="9900" data-gap="4340" data-ts="2026-12-17T23:25:42.354721+00:00" data-mall="쿠팡" data-category="생활" data-promo-card="" data-title="지아자 산양유 바디로션 400ml + 바디워시 500ml 지아자산양유바디로션400ml+바디워시500ml ㅈㅇㅈㅅㅇㅇㅂㄷㄹㅅㅂㄷㅇㅅ" data-search="지아자 산양유 바디로션 400ml + 바디워시 500ml 쿠팡 지아자 ziaja 산양유 바디로션 바디워시 goat&#x27;s milk 보습 저자극 약산성 지아자산양유바디로션400ml+바디워시500ml쿠팡지아자ziaja산양유바디로션바디워시goat&#x27;smilk보습저자극약산성 ㅈㅇㅈㅅㅇㅇㅂㄷㄹㅅㅂㄷㅇㅅㅋㅍㅈㅇㅈㅅㅇㅇㅂㄷㄹㅅㅂㄷㅇㅅㅂㅅㅈㅈㄱㅇㅅㅅ" data-id="63151700aaf3">
       <button class="fav-btn" type="button" hidden data-fav="63151700aaf3" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/63151700aaf3.html">
         <div class="thumb-wrap">
@@ -755,7 +758,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="11" data-price="31722" data-gap="4238" data-ts="2026-12-15T04:42:40.665211+00:00" data-mall="kurlink.…" data-category="생활" data-title="아토베리어365크림 80x2 세트 아토베리어365크림80x2세트 ㅇㅌㅂㄹㅇㅋㄹㅅㅌ" data-search="아토베리어365크림 80x2 세트 kurlink.… 에스트라 aestura 아토베리어365 아토베리어 크림 보습크림 리제덤세럼 피부장벽 민감성피부 아토베리어365크림80x2세트kurlink.…에스트라aestura아토베리어365아토베리어크림보습크림리제덤세럼피부장벽민감성피부 ㅇㅌㅂㄹㅇㅋㄹㅅㅌㅇㅅㅌㄹㅇㅌㅂㄹㅇㅇㅌㅂㄹㅇㅋㄹㅂㅅㅋㄹㄹㅈㄷㅅㄹㅍㅂㅈㅂㅁㄱㅅㅍㅂ" data-id="768a27483db7">
+    <li class="card" data-pct="11" data-price="31722" data-gap="4238" data-ts="2026-12-15T04:42:40.665211+00:00" data-mall="kurlink.…" data-category="생활" data-promo-card="" data-title="아토베리어365크림 80x2 세트 아토베리어365크림80x2세트 ㅇㅌㅂㄹㅇㅋㄹㅅㅌ" data-search="아토베리어365크림 80x2 세트 kurlink.… 에스트라 aestura 아토베리어365 아토베리어 크림 보습크림 리제덤세럼 피부장벽 민감성피부 아토베리어365크림80x2세트kurlink.…에스트라aestura아토베리어365아토베리어크림보습크림리제덤세럼피부장벽민감성피부 ㅇㅌㅂㄹㅇㅋㄹㅅㅌㅇㅅㅌㄹㅇㅌㅂㄹㅇㅇㅌㅂㄹㅇㅋㄹㅂㅅㅋㄹㄹㅈㄷㅅㄹㅍㅂㅈㅂㅁㄱㅅㅍㅂ" data-id="768a27483db7">
       <button class="fav-btn" type="button" hidden data-fav="768a27483db7" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/768a27483db7.html">
         <div class="thumb-wrap">
@@ -776,7 +779,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="18" data-price="18050" data-gap="4230" data-ts="2026-12-14T11:59:09.295854+00:00" data-mall="lfmall" data-category="생활" data-title="[lf몰] 오리고 플리스 블랭킷 담요 (18,050원~/무료) [lf몰]오리고플리스블랭킷담요(18,050원~/무료) ㅁㅇㄹㄱㅍㄹㅅㅂㄹㅋㄷㅇㅇㅁㄹ" data-search="[lf몰] 오리고 플리스 블랭킷 담요 (18,050원~/무료) lfmall 오리고 origo 플리스 블랭킷 플리스 담요 블랭킷 fleece blanket 극세사 담요 [lf몰]오리고플리스블랭킷담요(18,050원~/무료)lfmall오리고origo플리스블랭킷플리스담요블랭킷fleeceblanket극세사담요 ㅁㅇㄹㄱㅍㄹㅅㅂㄹㅋㄷㅇㅇㅁㄹㅇㄹㄱㅍㄹㅅㅂㄹㅋㅍㄹㅅㄷㅇㅂㄹㅋㄱㅅㅅㄷㅇ" data-id="d4de5243ad58">
+    <li class="card" data-pct="18" data-price="18050" data-gap="4230" data-ts="2026-12-14T11:59:09.295854+00:00" data-mall="lfmall" data-category="생활" data-promo-card="" data-title="[lf몰] 오리고 플리스 블랭킷 담요 (18,050원~/무료) [lf몰]오리고플리스블랭킷담요(18,050원~/무료) ㅁㅇㄹㄱㅍㄹㅅㅂㄹㅋㄷㅇㅇㅁㄹ" data-search="[lf몰] 오리고 플리스 블랭킷 담요 (18,050원~/무료) lfmall 오리고 origo 플리스 블랭킷 플리스 담요 블랭킷 fleece blanket 극세사 담요 [lf몰]오리고플리스블랭킷담요(18,050원~/무료)lfmall오리고origo플리스블랭킷플리스담요블랭킷fleeceblanket극세사담요 ㅁㅇㄹㄱㅍㄹㅅㅂㄹㅋㄷㅇㅇㅁㄹㅇㄹㄱㅍㄹㅅㅂㄹㅋㅍㄹㅅㄷㅇㅂㄹㅋㄱㅅㅅㄷㅇ" data-id="d4de5243ad58">
       <button class="fav-btn" type="button" hidden data-fav="d4de5243ad58" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/d4de5243ad58.html">
         <div class="thumb-wrap">
@@ -797,7 +800,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="15" data-price="22227" data-gap="4223" data-ts="2026-12-17T02:31:29.509449+00:00" data-mall="카카오 스토어" data-category="생활" data-title="[카카오톡딜] 크리넥스 울트라클린 화이트 프레시 25mx24롤x2팩 외 (메가커피 증정) (22,227원, 무배) [카카오톡딜]크리넥스울트라클린화이트프레시25mx24롤x2팩외(메가커피증정)(22,227원,무배) ㅋㅋㅇㅌㄷㅋㄹㄴㅅㅇㅌㄹㅋㄹㅎㅇㅌㅍㄹㅅㄹㅍㅇㅁㄱㅋㅍㅈㅈㅇㅁㅂ" data-search="[카카오톡딜] 크리넥스 울트라클린 화이트 프레시 25mx24롤x2팩 외 (메가커피 증정) (22,227원, 무배) 카카오 스토어 크리넥스 kleenex 화장지 두루마리휴지 울트라클린 화이트프레시 3겹 유한킴벌리 롤화장지 [카카오톡딜]크리넥스울트라클린화이트프레시25mx24롤x2팩외(메가커피증정)(22,227원,무배)카카오스토어크리넥스kleenex화장지두루마리휴지울트라클린화이트프레시3겹유한킴벌리롤화장지 ㅋㅋㅇㅌㄷㅋㄹㄴㅅㅇㅌㄹㅋㄹㅎㅇㅌㅍㄹㅅㄹㅍㅇㅁㄱㅋㅍㅈㅈㅇㅁㅂㅋㅋㅇㅅㅌㅇㅋㄹㄴㅅㅎㅈㅈㄷㄹㅁㄹㅎㅈㅇㅌㄹㅋㄹㅎㅇㅌㅍㄹㅅㄱㅇㅎㅋㅂㄹㄹㅎㅈㅈ" data-id="9e3915a3ef03">
+    <li class="card" data-pct="15" data-price="22227" data-gap="4223" data-ts="2026-12-17T02:31:29.509449+00:00" data-mall="카카오 스토어" data-category="생활" data-promo-card="" data-title="[카카오톡딜] 크리넥스 울트라클린 화이트 프레시 25mx24롤x2팩 외 (메가커피 증정) (22,227원, 무배) [카카오톡딜]크리넥스울트라클린화이트프레시25mx24롤x2팩외(메가커피증정)(22,227원,무배) ㅋㅋㅇㅌㄷㅋㄹㄴㅅㅇㅌㄹㅋㄹㅎㅇㅌㅍㄹㅅㄹㅍㅇㅁㄱㅋㅍㅈㅈㅇㅁㅂ" data-search="[카카오톡딜] 크리넥스 울트라클린 화이트 프레시 25mx24롤x2팩 외 (메가커피 증정) (22,227원, 무배) 카카오 스토어 크리넥스 kleenex 화장지 두루마리휴지 울트라클린 화이트프레시 3겹 유한킴벌리 롤화장지 [카카오톡딜]크리넥스울트라클린화이트프레시25mx24롤x2팩외(메가커피증정)(22,227원,무배)카카오스토어크리넥스kleenex화장지두루마리휴지울트라클린화이트프레시3겹유한킴벌리롤화장지 ㅋㅋㅇㅌㄷㅋㄹㄴㅅㅇㅌㄹㅋㄹㅎㅇㅌㅍㄹㅅㄹㅍㅇㅁㄱㅋㅍㅈㅈㅇㅁㅂㅋㅋㅇㅅㅌㅇㅋㄹㄴㅅㅎㅈㅈㄷㄹㅁㄹㅎㅈㅇㅌㄹㅋㄹㅎㅇㅌㅍㄹㅅㄱㅇㅎㅋㅂㄹㄹㅎㅈㅈ" data-id="9e3915a3ef03">
       <button class="fav-btn" type="button" hidden data-fav="9e3915a3ef03" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/9e3915a3ef03.html">
         <div class="thumb-wrap">
@@ -818,7 +821,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="18" data-price="18310" data-gap="4190" data-ts="2026-12-16T06:52:53.313218+00:00" data-mall="SK스토아" data-category="생활" data-title="[sk스토아] 헹켈 칼갈이 블랙 (hk32591-001) (18,310원/무료) [sk스토아]헹켈칼갈이블랙(hk32591-001)(18,310원/무료) ㅅㅌㅇㅎㅋㅋㄱㅇㅂㄹㅇㅁㄹ" data-search="[sk스토아] 헹켈 칼갈이 블랙 (hk32591-001) (18,310원/무료) sk스토아 헹켈 henckels 즈윌링 zwilling 칼갈이 hk32591-001 주방용품 조리도구 독일 정품 [sk스토아]헹켈칼갈이블랙(hk32591-001)(18,310원/무료)sk스토아헹켈henckels즈윌링zwilling칼갈이hk32591-001주방용품조리도구독일정품 ㅅㅌㅇㅎㅋㅋㄱㅇㅂㄹㅇㅁㄹㅅㅌㅇㅎㅋㅈㅇㄹㅋㄱㅇㅈㅂㅇㅍㅈㄹㄷㄱㄷㅇㅈㅍ" data-id="4128842cbb1a">
+    <li class="card" data-pct="18" data-price="18310" data-gap="4190" data-ts="2026-12-16T06:52:53.313218+00:00" data-mall="SK스토아" data-category="생활" data-promo-card="" data-title="[sk스토아] 헹켈 칼갈이 블랙 (hk32591-001) (18,310원/무료) [sk스토아]헹켈칼갈이블랙(hk32591-001)(18,310원/무료) ㅅㅌㅇㅎㅋㅋㄱㅇㅂㄹㅇㅁㄹ" data-search="[sk스토아] 헹켈 칼갈이 블랙 (hk32591-001) (18,310원/무료) sk스토아 헹켈 henckels 즈윌링 zwilling 칼갈이 hk32591-001 주방용품 조리도구 독일 정품 [sk스토아]헹켈칼갈이블랙(hk32591-001)(18,310원/무료)sk스토아헹켈henckels즈윌링zwilling칼갈이hk32591-001주방용품조리도구독일정품 ㅅㅌㅇㅎㅋㅋㄱㅇㅂㄹㅇㅁㄹㅅㅌㅇㅎㅋㅈㅇㄹㅋㄱㅇㅈㅂㅇㅍㅈㄹㄷㄱㄷㅇㅈㅍ" data-id="4128842cbb1a">
       <button class="fav-btn" type="button" hidden data-fav="4128842cbb1a" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/4128842cbb1a.html">
         <div class="thumb-wrap">
@@ -839,7 +842,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="26" data-price="11360" data-gap="4140" data-ts="2026-12-18T22:17:53.272533+00:00" data-mall="쿠팡" data-category="생활" data-title="센소브라이트 오리지널 시린이 브라이트닝 치약, 100g, 5개 센소브라이트오리지널시린이브라이트닝치약,100g,5개 ㅅㅅㅂㄹㅇㅌㅇㄹㅈㄴㅅㄹㅇㅂㄹㅇㅌㄴㅊㅇㄱ" data-search="센소브라이트 오리지널 시린이 브라이트닝 치약, 100g, 5개 쿠팡 센소브라이트 sensobright 치약 시린이치약 브라이트닝치약 미백치약 질산칼륨 구강용품 센소브라이트오리지널시린이브라이트닝치약,100g,5개쿠팡센소브라이트sensobright치약시린이치약브라이트닝치약미백치약질산칼륨구강용품 ㅅㅅㅂㄹㅇㅌㅇㄹㅈㄴㅅㄹㅇㅂㄹㅇㅌㄴㅊㅇㄱㅋㅍㅅㅅㅂㄹㅇㅌㅊㅇㅅㄹㅇㅊㅇㅂㄹㅇㅌㄴㅊㅇㅁㅂㅊㅇㅈㅅㅋㄹㄱㄱㅇㅍ" data-id="7be7051061c5">
+    <li class="card" data-pct="26" data-price="11360" data-gap="4140" data-ts="2026-12-18T22:17:53.272533+00:00" data-mall="쿠팡" data-category="생활" data-promo-card="" data-title="센소브라이트 오리지널 시린이 브라이트닝 치약, 100g, 5개 센소브라이트오리지널시린이브라이트닝치약,100g,5개 ㅅㅅㅂㄹㅇㅌㅇㄹㅈㄴㅅㄹㅇㅂㄹㅇㅌㄴㅊㅇㄱ" data-search="센소브라이트 오리지널 시린이 브라이트닝 치약, 100g, 5개 쿠팡 센소브라이트 sensobright 치약 시린이치약 브라이트닝치약 미백치약 질산칼륨 구강용품 센소브라이트오리지널시린이브라이트닝치약,100g,5개쿠팡센소브라이트sensobright치약시린이치약브라이트닝치약미백치약질산칼륨구강용품 ㅅㅅㅂㄹㅇㅌㅇㄹㅈㄴㅅㄹㅇㅂㄹㅇㅌㄴㅊㅇㄱㅋㅍㅅㅅㅂㄹㅇㅌㅊㅇㅅㄹㅇㅊㅇㅂㄹㅇㅌㄴㅊㅇㅁㅂㅊㅇㅈㅅㅋㄹㄱㄱㅇㅍ" data-id="7be7051061c5">
       <button class="fav-btn" type="button" hidden data-fav="7be7051061c5" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/7be7051061c5.html">
         <div class="thumb-wrap">
@@ -860,7 +863,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="34" data-price="7900" data-gap="4100" data-ts="2026-12-17T09:09:08.527080+00:00" data-mall="카카오 스토어" data-category="생활" data-title="[카카오] cox 2027 새해 달력 생활방수 장패드 대형패드 78x30cm (7,900원/무배) [카카오]cox2027새해달력생활방수장패드대형패드78x30cm(7,900원/무배) ㅋㅋㅇㅅㅎㄷㄹㅅㅎㅂㅅㅈㅍㄷㄷㅎㅍㄷㅇㅁㅂ" data-search="[카카오] cox 2027 새해 달력 생활방수 장패드 대형패드 78x30cm (7,900원/무배) 카카오 스토어 cox 콕스 장패드 데스크패드 마우스패드 달력 2027달력 대형패드 생활방수 [카카오]cox2027새해달력생활방수장패드대형패드78x30cm(7,900원/무배)카카오스토어cox콕스장패드데스크패드마우스패드달력2027달력대형패드생활방수 ㅋㅋㅇㅅㅎㄷㄹㅅㅎㅂㅅㅈㅍㄷㄷㅎㅍㄷㅇㅁㅂㅋㅋㅇㅅㅌㅇㅋㅅㅈㅍㄷㄷㅅㅋㅍㄷㅁㅇㅅㅍㄷㄷㄹㄷㄹㄷㅎㅍㄷㅅㅎㅂㅅ mouse" data-id="f073a66c41d5">
+    <li class="card" data-pct="34" data-price="7900" data-gap="4100" data-ts="2026-12-17T09:09:08.527080+00:00" data-mall="카카오 스토어" data-category="생활" data-promo-card="" data-title="[카카오] cox 2027 새해 달력 생활방수 장패드 대형패드 78x30cm (7,900원/무배) [카카오]cox2027새해달력생활방수장패드대형패드78x30cm(7,900원/무배) ㅋㅋㅇㅅㅎㄷㄹㅅㅎㅂㅅㅈㅍㄷㄷㅎㅍㄷㅇㅁㅂ" data-search="[카카오] cox 2027 새해 달력 생활방수 장패드 대형패드 78x30cm (7,900원/무배) 카카오 스토어 cox 콕스 장패드 데스크패드 마우스패드 달력 2027달력 대형패드 생활방수 [카카오]cox2027새해달력생활방수장패드대형패드78x30cm(7,900원/무배)카카오스토어cox콕스장패드데스크패드마우스패드달력2027달력대형패드생활방수 ㅋㅋㅇㅅㅎㄷㄹㅅㅎㅂㅅㅈㅍㄷㄷㅎㅍㄷㅇㅁㅂㅋㅋㅇㅅㅌㅇㅋㅅㅈㅍㄷㄷㅅㅋㅍㄷㅁㅇㅅㅍㄷㄷㄹㄷㄹㄷㅎㅍㄷㅅㅎㅂㅅ mouse" data-id="f073a66c41d5">
       <button class="fav-btn" type="button" hidden data-fav="f073a66c41d5" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/f073a66c41d5.html">
         <div class="thumb-wrap">
@@ -881,7 +884,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="18" data-price="17800" data-gap="4100" data-ts="2026-12-14T10:02:05.138996+00:00" data-mall="11번가" data-category="생활" data-title="[11번가] 진드기방지 매트리스 방수커버 1+1 (17,800원/무배) [11번가]진드기방지매트리스방수커버1+1(17,800원/무배) ㅂㄱㅈㄷㄱㅂㅈㅁㅌㄹㅅㅂㅅㅋㅂㅇㅁㅂ" data-search="[11번가] 진드기방지 매트리스 방수커버 1+1 (17,800원/무배) 11번가 매트리스커버 방수커버 진드기방지 매트리스방수커버 사계절커버 침구 방수매트리스커버 파미지오 famizio [11번가]진드기방지매트리스방수커버1+1(17,800원/무배)11번가매트리스커버방수커버진드기방지매트리스방수커버사계절커버침구방수매트리스커버파미지오famizio ㅂㄱㅈㄷㄱㅂㅈㅁㅌㄹㅅㅂㅅㅋㅂㅇㅁㅂㅂㄱㅁㅌㄹㅅㅋㅂㅂㅅㅋㅂㅈㄷㄱㅂㅈㅁㅌㄹㅅㅂㅅㅋㅂㅅㄱㅈㅋㅂㅊㄱㅂㅅㅁㅌㄹㅅㅋㅂㅍㅁㅈㅇ" data-id="c1f31b632bd8">
+    <li class="card" data-pct="18" data-price="17800" data-gap="4100" data-ts="2026-12-14T10:02:05.138996+00:00" data-mall="11번가" data-category="생활" data-promo-card="" data-title="[11번가] 진드기방지 매트리스 방수커버 1+1 (17,800원/무배) [11번가]진드기방지매트리스방수커버1+1(17,800원/무배) ㅂㄱㅈㄷㄱㅂㅈㅁㅌㄹㅅㅂㅅㅋㅂㅇㅁㅂ" data-search="[11번가] 진드기방지 매트리스 방수커버 1+1 (17,800원/무배) 11번가 매트리스커버 방수커버 진드기방지 매트리스방수커버 사계절커버 침구 방수매트리스커버 파미지오 famizio [11번가]진드기방지매트리스방수커버1+1(17,800원/무배)11번가매트리스커버방수커버진드기방지매트리스방수커버사계절커버침구방수매트리스커버파미지오famizio ㅂㄱㅈㄷㄱㅂㅈㅁㅌㄹㅅㅂㅅㅋㅂㅇㅁㅂㅂㄱㅁㅌㄹㅅㅋㅂㅂㅅㅋㅂㅈㄷㄱㅂㅈㅁㅌㄹㅅㅂㅅㅋㅂㅅㄱㅈㅋㅂㅊㄱㅂㅅㅁㅌㄹㅅㅋㅂㅍㅁㅈㅇ" data-id="c1f31b632bd8">
       <button class="fav-btn" type="button" hidden data-fav="c1f31b632bd8" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/c1f31b632bd8.html">
         <div class="thumb-wrap">
@@ -902,7 +905,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="36" data-price="6900" data-gap="4000" data-ts="2026-12-13T10:21:03.279257+00:00" data-mall="카카오 스토어" data-category="생활" data-title="[톡딜] 허글리 kf94 새부리형마스크 100매(6,900원/무료) [톡딜]허글리kf94새부리형마스크100매(6,900원/무료) ㅌㄷㅎㄱㄹㅅㅂㄹㅎㅁㅅㅋㅁㅇㅁㄹ" data-search="[톡딜] 허글리 kf94 새부리형마스크 100매(6,900원/무료) 카카오 스토어 허글리 huggly kf94 새부리형마스크 데일리핏 라이트핏 슬림핏 마스크 덴탈마스크 [톡딜]허글리kf94새부리형마스크100매(6,900원/무료)카카오스토어허글리hugglykf94새부리형마스크데일리핏라이트핏슬림핏마스크덴탈마스크 ㅌㄷㅎㄱㄹㅅㅂㄹㅎㅁㅅㅋㅁㅇㅁㄹㅋㅋㅇㅅㅌㅇㅎㄱㄹㅅㅂㄹㅎㅁㅅㅋㄷㅇㄹㅍㄹㅇㅌㅍㅅㄹㅍㅁㅅㅋㄷㅌㅁㅅㅋ" data-id="3b7c8aa2578b">
+    <li class="card" data-pct="36" data-price="6900" data-gap="4000" data-ts="2026-12-13T10:21:03.279257+00:00" data-mall="카카오 스토어" data-category="생활" data-promo-card="" data-title="[톡딜] 허글리 kf94 새부리형마스크 100매(6,900원/무료) [톡딜]허글리kf94새부리형마스크100매(6,900원/무료) ㅌㄷㅎㄱㄹㅅㅂㄹㅎㅁㅅㅋㅁㅇㅁㄹ" data-search="[톡딜] 허글리 kf94 새부리형마스크 100매(6,900원/무료) 카카오 스토어 허글리 huggly kf94 새부리형마스크 데일리핏 라이트핏 슬림핏 마스크 덴탈마스크 [톡딜]허글리kf94새부리형마스크100매(6,900원/무료)카카오스토어허글리hugglykf94새부리형마스크데일리핏라이트핏슬림핏마스크덴탈마스크 ㅌㄷㅎㄱㄹㅅㅂㄹㅎㅁㅅㅋㅁㅇㅁㄹㅋㅋㅇㅅㅌㅇㅎㄱㄹㅅㅂㄹㅎㅁㅅㅋㄷㅇㄹㅍㄹㅇㅌㅍㅅㄹㅍㅁㅅㅋㄷㅌㅁㅅㅋ" data-id="3b7c8aa2578b">
       <button class="fav-btn" type="button" hidden data-fav="3b7c8aa2578b" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/3b7c8aa2578b.html">
         <div class="thumb-wrap">
@@ -923,7 +926,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="19" data-price="16520" data-gap="3910" data-ts="2026-12-16T22:31:24.663908+00:00" data-mall="쿠팡" data-category="생활" data-title="온더바디 발을 씻자 코튼풋 쿨링 샴푸 리필 500ml 4개 온더바디발을씻자코튼풋쿨링샴푸리필500ml4개 ㅇㄷㅂㄷㅂㅇㅆㅈㅋㅌㅍㅋㄹㅅㅍㄹㅍㄱ" data-search="온더바디 발을 씻자 코튼풋 쿨링 샴푸 리필 500ml 4개 쿠팡 온더바디 on:the body 발을 씻자 코튼풋 쿨링 풋샴푸 풋샴푸 발 세정 리필팩 티트리 온더바디발을씻자코튼풋쿨링샴푸리필500ml4개쿠팡온더바디on:thebody발을씻자코튼풋쿨링풋샴푸풋샴푸발세정리필팩티트리 ㅇㄷㅂㄷㅂㅇㅆㅈㅋㅌㅍㅋㄹㅅㅍㄹㅍㄱㅋㅍㅇㄷㅂㄷㅂㅇㅆㅈㅋㅌㅍㅋㄹㅍㅅㅍㅍㅅㅍㅂㅅㅈㄹㅍㅍㅌㅌㄹ" data-id="1c8863dd21e9">
+    <li class="card" data-pct="19" data-price="16520" data-gap="3910" data-ts="2026-12-16T22:31:24.663908+00:00" data-mall="쿠팡" data-category="생활" data-promo-card="" data-title="온더바디 발을 씻자 코튼풋 쿨링 샴푸 리필 500ml 4개 온더바디발을씻자코튼풋쿨링샴푸리필500ml4개 ㅇㄷㅂㄷㅂㅇㅆㅈㅋㅌㅍㅋㄹㅅㅍㄹㅍㄱ" data-search="온더바디 발을 씻자 코튼풋 쿨링 샴푸 리필 500ml 4개 쿠팡 온더바디 on:the body 발을 씻자 코튼풋 쿨링 풋샴푸 풋샴푸 발 세정 리필팩 티트리 온더바디발을씻자코튼풋쿨링샴푸리필500ml4개쿠팡온더바디on:thebody발을씻자코튼풋쿨링풋샴푸풋샴푸발세정리필팩티트리 ㅇㄷㅂㄷㅂㅇㅆㅈㅋㅌㅍㅋㄹㅅㅍㄹㅍㄱㅋㅍㅇㄷㅂㄷㅂㅇㅆㅈㅋㅌㅍㅋㄹㅍㅅㅍㅍㅅㅍㅂㅅㅈㄹㅍㅍㅌㅌㄹ" data-id="1c8863dd21e9">
       <button class="fav-btn" type="button" hidden data-fav="1c8863dd21e9" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/1c8863dd21e9.html">
         <div class="thumb-wrap">
@@ -944,7 +947,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="30" data-price="8900" data-gap="3910" data-ts="2026-12-14T12:54:48.969510+00:00" data-mall="네이버 스마트스토어" data-category="생활" data-title="[네이버] 로얄라이프 프리미엄 화장지 숲결 3겹 30m 30롤 (8,900원/무료) [네이버]로얄라이프프리미엄화장지숲결3겹30m30롤(8,900원/무료) ㄴㅇㅂㄹㅇㄹㅇㅍㅍㄹㅁㅇㅎㅈㅈㅅㄱㄱㄹㅇㅁㄹ" data-search="[네이버] 로얄라이프 프리미엄 화장지 숲결 3겹 30m 30롤 (8,900원/무료) 네이버 스마트스토어 로얄라이프 royal life 숲결 화장지 롤화장지 3겹 천연펄프 두루마리휴지 30롤 [네이버]로얄라이프프리미엄화장지숲결3겹30m30롤(8,900원/무료)네이버스마트스토어로얄라이프royallife숲결화장지롤화장지3겹천연펄프두루마리휴지30롤 ㄴㅇㅂㄹㅇㄹㅇㅍㅍㄹㅁㅇㅎㅈㅈㅅㄱㄱㄹㅇㅁㄹㄴㅇㅂㅅㅁㅌㅅㅌㅇㄹㅇㄹㅇㅍㅅㄱㅎㅈㅈㄹㅎㅈㅈㄱㅊㅇㅍㅍㄷㄹㅁㄹㅎㅈㄹ" data-id="19df35063d27">
+    <li class="card" data-pct="30" data-price="8900" data-gap="3910" data-ts="2026-12-14T12:54:48.969510+00:00" data-mall="네이버 스마트스토어" data-category="생활" data-promo-card="naver" data-title="[네이버] 로얄라이프 프리미엄 화장지 숲결 3겹 30m 30롤 (8,900원/무료) [네이버]로얄라이프프리미엄화장지숲결3겹30m30롤(8,900원/무료) ㄴㅇㅂㄹㅇㄹㅇㅍㅍㄹㅁㅇㅎㅈㅈㅅㄱㄱㄹㅇㅁㄹ" data-search="[네이버] 로얄라이프 프리미엄 화장지 숲결 3겹 30m 30롤 (8,900원/무료) 네이버 스마트스토어 로얄라이프 royal life 숲결 화장지 롤화장지 3겹 천연펄프 두루마리휴지 30롤 [네이버]로얄라이프프리미엄화장지숲결3겹30m30롤(8,900원/무료)네이버스마트스토어로얄라이프royallife숲결화장지롤화장지3겹천연펄프두루마리휴지30롤 ㄴㅇㅂㄹㅇㄹㅇㅍㅍㄹㅁㅇㅎㅈㅈㅅㄱㄱㄹㅇㅁㄹㄴㅇㅂㅅㅁㅌㅅㅌㅇㄹㅇㄹㅇㅍㅅㄱㅎㅈㅈㄹㅎㅈㅈㄱㅊㅇㅍㅍㄷㄹㅁㄹㅎㅈㄹ" data-id="19df35063d27">
       <button class="fav-btn" type="button" hidden data-fav="19df35063d27" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/19df35063d27.html">
         <div class="thumb-wrap">
@@ -965,7 +968,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="20" data-price="14900" data-gap="3900" data-ts="2026-12-15T11:52:32.942778+00:00" data-mall="카카오 스토어" data-category="생활" data-title="[톡딜] 피오브 데일리 디퓨저 방향제 500ml 1+1 (14,900원/무료) [톡딜]피오브데일리디퓨저방향제500ml1+1(14,900원/무료) ㅌㄷㅍㅇㅂㄷㅇㄹㄷㅍㅈㅂㅎㅈㅇㅁㄹ" data-search="[톡딜] 피오브 데일리 디퓨저 방향제 500ml 1+1 (14,900원/무료) 카카오 스토어 피오브 piov 디퓨저 방향제 룸디퓨저 리드디퓨저 리드스틱 room fragrance 홈프래그런스 [톡딜]피오브데일리디퓨저방향제500ml1+1(14,900원/무료)카카오스토어피오브piov디퓨저방향제룸디퓨저리드디퓨저리드스틱roomfragrance홈프래그런스 ㅌㄷㅍㅇㅂㄷㅇㄹㄷㅍㅈㅂㅎㅈㅇㅁㄹㅋㅋㅇㅅㅌㅇㅍㅇㅂㄷㅍㅈㅂㅎㅈㄹㄷㅍㅈㄹㄷㄷㅍㅈㄹㄷㅅㅌㅎㅍㄹㄱㄹㅅ" data-id="82dab3e12d67">
+    <li class="card" data-pct="20" data-price="14900" data-gap="3900" data-ts="2026-12-15T11:52:32.942778+00:00" data-mall="카카오 스토어" data-category="생활" data-promo-card="" data-title="[톡딜] 피오브 데일리 디퓨저 방향제 500ml 1+1 (14,900원/무료) [톡딜]피오브데일리디퓨저방향제500ml1+1(14,900원/무료) ㅌㄷㅍㅇㅂㄷㅇㄹㄷㅍㅈㅂㅎㅈㅇㅁㄹ" data-search="[톡딜] 피오브 데일리 디퓨저 방향제 500ml 1+1 (14,900원/무료) 카카오 스토어 피오브 piov 디퓨저 방향제 룸디퓨저 리드디퓨저 리드스틱 room fragrance 홈프래그런스 [톡딜]피오브데일리디퓨저방향제500ml1+1(14,900원/무료)카카오스토어피오브piov디퓨저방향제룸디퓨저리드디퓨저리드스틱roomfragrance홈프래그런스 ㅌㄷㅍㅇㅂㄷㅇㄹㄷㅍㅈㅂㅎㅈㅇㅁㄹㅋㅋㅇㅅㅌㅇㅍㅇㅂㄷㅍㅈㅂㅎㅈㄹㄷㅍㅈㄹㄷㄷㅍㅈㄹㄷㅅㅌㅎㅍㄹㄱㄹㅅ" data-id="82dab3e12d67">
       <button class="fav-btn" type="button" hidden data-fav="82dab3e12d67" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/82dab3e12d67.html">
         <div class="thumb-wrap">
@@ -986,7 +989,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="24" data-price="11610" data-gap="3840" data-ts="2026-12-19T23:43:34.630769+00:00" data-mall="오늘의집" data-category="생활" data-title="유한락스 욕실청소용 600ml 4개+곰팡이제거제 600ml 1개 유한락스욕실청소용600ml4개+곰팡이제거제600ml1개 ㅇㅎㄹㅅㅇㅅㅊㅅㅇㄱㄱㅍㅇㅈㄱㅈㄱ" data-search="유한락스 욕실청소용 600ml 4개+곰팡이제거제 600ml 1개 오늘의집 유한락스 욕실청소 곰팡이제거제 욕실세정제 스프레이세정제 유한양행 청소용품 유한락스욕실청소용600ml4개+곰팡이제거제600ml1개오늘의집유한락스욕실청소곰팡이제거제욕실세정제스프레이세정제유한양행청소용품 ㅇㅎㄹㅅㅇㅅㅊㅅㅇㄱㄱㅍㅇㅈㄱㅈㄱㅇㄴㅇㅈㅇㅎㄹㅅㅇㅅㅊㅅㄱㅍㅇㅈㄱㅈㅇㅅㅅㅈㅈㅅㅍㄹㅇㅅㅈㅈㅇㅎㅇㅎㅊㅅㅇㅍ" data-id="95a83af10061">
+    <li class="card" data-pct="24" data-price="11610" data-gap="3840" data-ts="2026-12-19T23:43:34.630769+00:00" data-mall="오늘의집" data-category="생활" data-promo-card="" data-title="유한락스 욕실청소용 600ml 4개+곰팡이제거제 600ml 1개 유한락스욕실청소용600ml4개+곰팡이제거제600ml1개 ㅇㅎㄹㅅㅇㅅㅊㅅㅇㄱㄱㅍㅇㅈㄱㅈㄱ" data-search="유한락스 욕실청소용 600ml 4개+곰팡이제거제 600ml 1개 오늘의집 유한락스 욕실청소 곰팡이제거제 욕실세정제 스프레이세정제 유한양행 청소용품 유한락스욕실청소용600ml4개+곰팡이제거제600ml1개오늘의집유한락스욕실청소곰팡이제거제욕실세정제스프레이세정제유한양행청소용품 ㅇㅎㄹㅅㅇㅅㅊㅅㅇㄱㄱㅍㅇㅈㄱㅈㄱㅇㄴㅇㅈㅇㅎㄹㅅㅇㅅㅊㅅㄱㅍㅇㅈㄱㅈㅇㅅㅅㅈㅈㅅㅍㄹㅇㅅㅈㅈㅇㅎㅇㅎㅊㅅㅇㅍ" data-id="95a83af10061">
       <button class="fav-btn" type="button" hidden data-fav="95a83af10061" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/95a83af10061.html">
         <div class="thumb-wrap">
@@ -1007,7 +1010,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="21" data-price="13440" data-gap="3650" data-ts="2026-12-14T00:34:41.432702+00:00" data-mall="쿠팡" data-category="생활" data-title="엘리자베스아덴 에잇 아워 크림 오리지널 엘리자베스아덴에잇아워크림오리지널 ㅇㄹㅈㅂㅅㅇㄷㅇㅇㅇㅇㅋㄹㅇㄹㅈㄴ" data-search="엘리자베스아덴 에잇 아워 크림 오리지널 쿠팡 엘리자베스아덴 elizabeth arden 에잇아워크림 eight hour cream 멀티밤 보습크림 립밤 핸드크림 스킨프로텍턴트 엘리자베스아덴에잇아워크림오리지널쿠팡엘리자베스아덴elizabetharden에잇아워크림eighthourcream멀티밤보습크림립밤핸드크림스킨프로텍턴트 ㅇㄹㅈㅂㅅㅇㄷㅇㅇㅇㅇㅋㄹㅇㄹㅈㄴㅋㅍㅇㄹㅈㅂㅅㅇㄷㅇㅇㅇㅇㅋㄹㅁㅌㅂㅂㅅㅋㄹㄹㅂㅎㄷㅋㄹㅅㅋㅍㄹㅌㅌㅌ" data-id="cb1f16e803bd">
+    <li class="card" data-pct="21" data-price="13440" data-gap="3650" data-ts="2026-12-14T00:34:41.432702+00:00" data-mall="쿠팡" data-category="생활" data-promo-card="" data-title="엘리자베스아덴 에잇 아워 크림 오리지널 엘리자베스아덴에잇아워크림오리지널 ㅇㄹㅈㅂㅅㅇㄷㅇㅇㅇㅇㅋㄹㅇㄹㅈㄴ" data-search="엘리자베스아덴 에잇 아워 크림 오리지널 쿠팡 엘리자베스아덴 elizabeth arden 에잇아워크림 eight hour cream 멀티밤 보습크림 립밤 핸드크림 스킨프로텍턴트 엘리자베스아덴에잇아워크림오리지널쿠팡엘리자베스아덴elizabetharden에잇아워크림eighthourcream멀티밤보습크림립밤핸드크림스킨프로텍턴트 ㅇㄹㅈㅂㅅㅇㄷㅇㅇㅇㅇㅋㄹㅇㄹㅈㄴㅋㅍㅇㄹㅈㅂㅅㅇㄷㅇㅇㅇㅇㅋㄹㅁㅌㅂㅂㅅㅋㄹㄹㅂㅎㄷㅋㄹㅅㅋㅍㄹㅌㅌㅌ" data-id="cb1f16e803bd">
       <button class="fav-btn" type="button" hidden data-fav="cb1f16e803bd" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/cb1f16e803bd.html">
         <div class="thumb-wrap">
@@ -1028,7 +1031,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="22" data-price="12580" data-gap="3620" data-ts="2026-12-16T10:29:47.727408+00:00" data-mall="G마켓" data-category="생활" data-title="송월 비즈니스 장우산 송월비즈니스장우산 ㅅㅇㅂㅈㄴㅅㅈㅇㅅ" data-search="송월 비즈니스 장우산 g마켓 송월 송월우산 장우산 비즈니스우산 반자동우산 암막우산 자외선차단 우산 송월비즈니스장우산g마켓송월송월우산장우산비즈니스우산반자동우산암막우산자외선차단우산 ㅅㅇㅂㅈㄴㅅㅈㅇㅅㅁㅋㅅㅇㅅㅇㅇㅅㅈㅇㅅㅂㅈㄴㅅㅇㅅㅂㅈㄷㅇㅅㅇㅁㅇㅅㅈㅇㅅㅊㄷㅇㅅ" data-id="c7cc875da574">
+    <li class="card" data-pct="22" data-price="12580" data-gap="3620" data-ts="2026-12-16T10:29:47.727408+00:00" data-mall="G마켓" data-category="생활" data-promo-card="gmarket" data-title="송월 비즈니스 장우산 송월비즈니스장우산 ㅅㅇㅂㅈㄴㅅㅈㅇㅅ" data-search="송월 비즈니스 장우산 g마켓 송월 송월우산 장우산 비즈니스우산 반자동우산 암막우산 자외선차단 우산 송월비즈니스장우산g마켓송월송월우산장우산비즈니스우산반자동우산암막우산자외선차단우산 ㅅㅇㅂㅈㄴㅅㅈㅇㅅㅁㅋㅅㅇㅅㅇㅇㅅㅈㅇㅅㅂㅈㄴㅅㅇㅅㅂㅈㄷㅇㅅㅇㅁㅇㅅㅈㅇㅅㅊㄷㅇㅅ" data-id="c7cc875da574">
       <button class="fav-btn" type="button" hidden data-fav="c7cc875da574" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/c7cc875da574.html">
         <div class="thumb-wrap">
@@ -1049,7 +1052,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="33" data-price="6900" data-gap="3500" data-ts="2026-12-18T00:23:56.614369+00:00" data-mall="토스쇼핑" data-category="생활" data-title="숨 시그니처 물티슈, 63gsm, 70매, 10팩 숨시그니처물티슈,63gsm,70매,10팩 ㅅㅅㄱㄴㅊㅁㅌㅅㅁㅍ" data-search="숨 시그니처 물티슈, 63gsm, 70매, 10팩 토스쇼핑 숨물티슈 soom 시그니처 물티슈 wet wipes 프리미엄물티슈 63gsm 엠보싱물티슈 70매 숨시그니처물티슈,63gsm,70매,10팩토스쇼핑숨물티슈soom시그니처물티슈wetwipes프리미엄물티슈63gsm엠보싱물티슈70매 ㅅㅅㄱㄴㅊㅁㅌㅅㅁㅍㅌㅅㅅㅍㅅㅁㅌㅅㅅㄱㄴㅊㅁㅌㅅㅍㄹㅁㅇㅁㅌㅅㅇㅂㅅㅁㅌㅅㅁ" data-id="b24cf22c63ca">
+    <li class="card" data-pct="33" data-price="6900" data-gap="3500" data-ts="2026-12-18T00:23:56.614369+00:00" data-mall="토스쇼핑" data-category="생활" data-promo-card="" data-title="숨 시그니처 물티슈, 63gsm, 70매, 10팩 숨시그니처물티슈,63gsm,70매,10팩 ㅅㅅㄱㄴㅊㅁㅌㅅㅁㅍ" data-search="숨 시그니처 물티슈, 63gsm, 70매, 10팩 토스쇼핑 숨물티슈 soom 시그니처 물티슈 wet wipes 프리미엄물티슈 63gsm 엠보싱물티슈 70매 숨시그니처물티슈,63gsm,70매,10팩토스쇼핑숨물티슈soom시그니처물티슈wetwipes프리미엄물티슈63gsm엠보싱물티슈70매 ㅅㅅㄱㄴㅊㅁㅌㅅㅁㅍㅌㅅㅅㅍㅅㅁㅌㅅㅅㄱㄴㅊㅁㅌㅅㅍㄹㅁㅇㅁㅌㅅㅇㅂㅅㅁㅌㅅㅁ" data-id="b24cf22c63ca">
       <button class="fav-btn" type="button" hidden data-fav="b24cf22c63ca" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/b24cf22c63ca.html">
         <div class="thumb-wrap">
@@ -1070,7 +1073,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="12" data-price="23630" data-gap="3370" data-ts="2026-12-15T11:54:26.578868+00:00" data-mall="무신사" data-category="생활" data-title="닥터지 레드 블레미쉬 포 맨 진정 올인원 150mlx2개 닥터지레드블레미쉬포맨진정올인원150mlx2개 ㄷㅌㅈㄹㄷㅂㄹㅁㅅㅍㅁㅈㅈㅇㅇㅇㄱ" data-search="닥터지 레드 블레미쉬 포 맨 진정 올인원 150mlx2개 무신사 닥터지 dr.g 레드블레미쉬 red blemish 포맨 올인원 남성 스킨케어 진정 시카 스킨케어 닥터지레드블레미쉬포맨진정올인원150mlx2개무신사닥터지dr.g레드블레미쉬redblemish포맨올인원남성스킨케어진정시카스킨케어 ㄷㅌㅈㄹㄷㅂㄹㅁㅅㅍㅁㅈㅈㅇㅇㅇㄱㅁㅅㅅㄷㅌㅈㄹㄷㅂㄹㅁㅅㅍㅁㅇㅇㅇㄴㅅㅅㅋㅋㅇㅈㅈㅅㅋㅅㅋㅋㅇ" data-id="62f8aaf505d3">
+    <li class="card" data-pct="12" data-price="23630" data-gap="3370" data-ts="2026-12-15T11:54:26.578868+00:00" data-mall="무신사" data-category="생활" data-promo-card="" data-title="닥터지 레드 블레미쉬 포 맨 진정 올인원 150mlx2개 닥터지레드블레미쉬포맨진정올인원150mlx2개 ㄷㅌㅈㄹㄷㅂㄹㅁㅅㅍㅁㅈㅈㅇㅇㅇㄱ" data-search="닥터지 레드 블레미쉬 포 맨 진정 올인원 150mlx2개 무신사 닥터지 dr.g 레드블레미쉬 red blemish 포맨 올인원 남성 스킨케어 진정 시카 스킨케어 닥터지레드블레미쉬포맨진정올인원150mlx2개무신사닥터지dr.g레드블레미쉬redblemish포맨올인원남성스킨케어진정시카스킨케어 ㄷㅌㅈㄹㄷㅂㄹㅁㅅㅍㅁㅈㅈㅇㅇㅇㄱㅁㅅㅅㄷㅌㅈㄹㄷㅂㄹㅁㅅㅍㅁㅇㅇㅇㄴㅅㅅㅋㅋㅇㅈㅈㅅㅋㅅㅋㅋㅇ" data-id="62f8aaf505d3">
       <button class="fav-btn" type="button" hidden data-fav="62f8aaf505d3" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/62f8aaf505d3.html">
         <div class="thumb-wrap">
@@ -1091,7 +1094,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="17" data-price="15390" data-gap="3260" data-ts="2026-12-15T08:29:01.090451+00:00" data-mall="pc.tdeal" data-category="생활" data-title="피죤 섬유유연제 2100ml 리필 x 6개 +캡슐세제 증정 피죤섬유유연제2100ml리필x6개+캡슐세제증정 ㅍㅈㅅㅇㅇㅇㅈㄹㅍㄱㅋㅅㅅㅈㅈㅈ" data-search="피죤 섬유유연제 2100ml 리필 x 6개 +캡슐세제 증정 pc.tdeal 피죤 섬유유연제 피죤 섬유유연제 리필 2100ml 강력탈취 캡슐세제 actz 퍼플라벤더 블루비앙카 피죤섬유유연제2100ml리필x6개+캡슐세제증정pc.tdeal피죤섬유유연제피죤섬유유연제리필2100ml강력탈취캡슐세제actz퍼플라벤더블루비앙카 ㅍㅈㅅㅇㅇㅇㅈㄹㅍㄱㅋㅅㅅㅈㅈㅈㅍㅈㅅㅇㅇㅇㅈㅍㅈㅅㅇㅇㅇㅈㄹㅍㄱㄹㅌㅊㅋㅅㅅㅈㅍㅍㄹㅂㄷㅂㄹㅂㅇㅋ" data-id="f50ad9f160b3">
+    <li class="card" data-pct="17" data-price="15390" data-gap="3260" data-ts="2026-12-15T08:29:01.090451+00:00" data-mall="pc.tdeal" data-category="생활" data-promo-card="" data-title="피죤 섬유유연제 2100ml 리필 x 6개 +캡슐세제 증정 피죤섬유유연제2100ml리필x6개+캡슐세제증정 ㅍㅈㅅㅇㅇㅇㅈㄹㅍㄱㅋㅅㅅㅈㅈㅈ" data-search="피죤 섬유유연제 2100ml 리필 x 6개 +캡슐세제 증정 pc.tdeal 피죤 섬유유연제 피죤 섬유유연제 리필 2100ml 강력탈취 캡슐세제 actz 퍼플라벤더 블루비앙카 피죤섬유유연제2100ml리필x6개+캡슐세제증정pc.tdeal피죤섬유유연제피죤섬유유연제리필2100ml강력탈취캡슐세제actz퍼플라벤더블루비앙카 ㅍㅈㅅㅇㅇㅇㅈㄹㅍㄱㅋㅅㅅㅈㅈㅈㅍㅈㅅㅇㅇㅇㅈㅍㅈㅅㅇㅇㅇㅈㄹㅍㄱㄹㅌㅊㅋㅅㅅㅈㅍㅍㄹㅂㄷㅂㄹㅂㅇㅋ" data-id="f50ad9f160b3">
       <button class="fav-btn" type="button" hidden data-fav="f50ad9f160b3" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/f50ad9f160b3.html">
         <div class="thumb-wrap">
@@ -1112,7 +1115,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="31" data-price="6990" data-gap="3250" data-ts="2026-12-15T07:00:36.773968+00:00" data-mall="네이버 스마트스토어" data-category="생활" data-title="띵코 tc-7 씨위드 허브 두피 클리닉 다시마 헤어 트리트먼트 500ml 띵코tc-7씨위드허브두피클리닉다시마헤어트리트먼트500ml ㄸㅋㅆㅇㄷㅎㅂㄷㅍㅋㄹㄴㄷㅅㅁㅎㅇㅌㄹㅌㅁㅌ" data-search="띵코 tc-7 씨위드 허브 두피 클리닉 다시마 헤어 트리트먼트 500ml 네이버 스마트스토어 띵코 thinkco tc-7 헤어트리트먼트 두피트리트먼트 다시마 씨위드 해조류 헤어케어 두피케어 띵코tc-7씨위드허브두피클리닉다시마헤어트리트먼트500ml네이버스마트스토어띵코thinkcotc-7헤어트리트먼트두피트리트먼트다시마씨위드해조류헤어케어두피케어 ㄸㅋㅆㅇㄷㅎㅂㄷㅍㅋㄹㄴㄷㅅㅁㅎㅇㅌㄹㅌㅁㅌㄴㅇㅂㅅㅁㅌㅅㅌㅇㄸㅋㅎㅇㅌㄹㅌㅁㅌㄷㅍㅌㄹㅌㅁㅌㄷㅅㅁㅆㅇㄷㅎㅈㄹㅎㅇㅋㅇㄷㅍㅋㅇ" data-id="a1449546045e">
+    <li class="card" data-pct="31" data-price="6990" data-gap="3250" data-ts="2026-12-15T07:00:36.773968+00:00" data-mall="네이버 스마트스토어" data-category="생활" data-promo-card="naver" data-title="띵코 tc-7 씨위드 허브 두피 클리닉 다시마 헤어 트리트먼트 500ml 띵코tc-7씨위드허브두피클리닉다시마헤어트리트먼트500ml ㄸㅋㅆㅇㄷㅎㅂㄷㅍㅋㄹㄴㄷㅅㅁㅎㅇㅌㄹㅌㅁㅌ" data-search="띵코 tc-7 씨위드 허브 두피 클리닉 다시마 헤어 트리트먼트 500ml 네이버 스마트스토어 띵코 thinkco tc-7 헤어트리트먼트 두피트리트먼트 다시마 씨위드 해조류 헤어케어 두피케어 띵코tc-7씨위드허브두피클리닉다시마헤어트리트먼트500ml네이버스마트스토어띵코thinkcotc-7헤어트리트먼트두피트리트먼트다시마씨위드해조류헤어케어두피케어 ㄸㅋㅆㅇㄷㅎㅂㄷㅍㅋㄹㄴㄷㅅㅁㅎㅇㅌㄹㅌㅁㅌㄴㅇㅂㅅㅁㅌㅅㅌㅇㄸㅋㅎㅇㅌㄹㅌㅁㅌㄷㅍㅌㄹㅌㅁㅌㄷㅅㅁㅆㅇㄷㅎㅈㄹㅎㅇㅋㅇㄷㅍㅋㅇ" data-id="a1449546045e">
       <button class="fav-btn" type="button" hidden data-fav="a1449546045e" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/a1449546045e.html">
         <div class="thumb-wrap">
@@ -1133,7 +1136,7 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="30" data-price="6900" data-gap="3000" data-ts="2026-12-13T09:14:29.247812+00:00" data-mall="쿠팡" data-category="생활" data-title="[쿠팡] 라쎄느 양면 헤드 바디 브러쉬 각질 제거 커브드 (6,900원/무료) [쿠팡]라쎄느양면헤드바디브러쉬각질제거커브드(6,900원/무료) ㅋㅍㄹㅆㄴㅇㅁㅎㄷㅂㄷㅂㄹㅅㄱㅈㅈㄱㅋㅂㄷㅇㅁㄹ" data-search="[쿠팡] 라쎄느 양면 헤드 바디 브러쉬 각질 제거 커브드 (6,900원/무료) 쿠팡 라쎄느 바디브러쉬 양면브러쉬 각질제거 바디클렌징 발각질 등밀이 흡착고리 목욕용품 [쿠팡]라쎄느양면헤드바디브러쉬각질제거커브드(6,900원/무료)쿠팡라쎄느바디브러쉬양면브러쉬각질제거바디클렌징발각질등밀이흡착고리목욕용품 ㅋㅍㄹㅆㄴㅇㅁㅎㄷㅂㄷㅂㄹㅅㄱㅈㅈㄱㅋㅂㄷㅇㅁㄹㅋㅍㄹㅆㄴㅂㄷㅂㄹㅅㅇㅁㅂㄹㅅㄱㅈㅈㄱㅂㄷㅋㄹㅈㅂㄱㅈㄷㅁㅇㅎㅊㄱㄹㅁㅇㅇㅍ" data-id="3facae7f83ad">
+    <li class="card" data-pct="30" data-price="6900" data-gap="3000" data-ts="2026-12-13T09:14:29.247812+00:00" data-mall="쿠팡" data-category="생활" data-promo-card="" data-title="[쿠팡] 라쎄느 양면 헤드 바디 브러쉬 각질 제거 커브드 (6,900원/무료) [쿠팡]라쎄느양면헤드바디브러쉬각질제거커브드(6,900원/무료) ㅋㅍㄹㅆㄴㅇㅁㅎㄷㅂㄷㅂㄹㅅㄱㅈㅈㄱㅋㅂㄷㅇㅁㄹ" data-search="[쿠팡] 라쎄느 양면 헤드 바디 브러쉬 각질 제거 커브드 (6,900원/무료) 쿠팡 라쎄느 바디브러쉬 양면브러쉬 각질제거 바디클렌징 발각질 등밀이 흡착고리 목욕용품 [쿠팡]라쎄느양면헤드바디브러쉬각질제거커브드(6,900원/무료)쿠팡라쎄느바디브러쉬양면브러쉬각질제거바디클렌징발각질등밀이흡착고리목욕용품 ㅋㅍㄹㅆㄴㅇㅁㅎㄷㅂㄷㅂㄹㅅㄱㅈㅈㄱㅋㅂㄷㅇㅁㄹㅋㅍㄹㅆㄴㅂㄷㅂㄹㅅㅇㅁㅂㄹㅅㄱㅈㅈㄱㅂㄷㅋㄹㅈㅂㄱㅈㄷㅁㅇㅎㅊㄱㄹㅁㅇㅇㅍ" data-id="3facae7f83ad">
       <button class="fav-btn" type="button" hidden data-fav="3facae7f83ad" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/3facae7f83ad.html">
         <div class="thumb-wrap">

@@ -1,0 +1,79 @@
+.how{max-width:1020px;padding:0 26px;margin:0 auto;color:#14231e;font-size:16px;line-height:1.7;letter-spacing:-.025em;font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+.how *{box-sizing:border-box}
+.how h1,.how h2,.how h3,.how p,.how figure,.how dl,.how dd{margin:0}
+.how a{color:#126d46;text-decoration:none;font-weight:700}
+.how a:hover{text-decoration:underline}
+.h-nav,.h-nav div,.h-nav .h-logo,.h-mini,.h-example>div div,.h-menu{display:flex;align-items:center;gap:22px}
+.h-nav{padding:20px 0;border-bottom:1px solid #dfe6e1;justify-content:space-between;font-size:14px}
+.h-nav .h-logo,.how .h-mini{font-size:20px;font-weight:800;color:#172723;gap:7px}
+.h-logo span,.h-mini span{background:#09985e;border-radius:9px;color:white;display:grid;place-items:center;width:29px;height:29px;font-weight:800}
+.crumbs{font-size:13px;margin:23px 0;color:#586757}
+.h-hero{display:grid;grid-template-columns:1.24fr 1fr;gap:46px;align-items:center;padding:14px 0 38px}
+.h-cap{font-size:14px;font-weight:700;color:#097345;margin-bottom:13px}
+.how h1{font-weight:850;font-size:36px;letter-spacing:-.048em;line-height:1.3}
+.how p{font-size:16px;line-height:1.72;margin:10px 0 0;color:#45554f}
+.how .h-install{display:inline-flex;align-items:center;padding:11px 18px;border-radius:10px;margin:22px 0 6px;background:#078654;color:white;font-size:15px;font-weight:750}
+.how small,.how figcaption{display:block;font-size:13px;color:#50625a}
+.how figure{padding:27px;background:#e8f5ee;border-radius:22px}
+.how .h-mini{font-size:16px}.h-mini span{width:24px;height:24px;border-radius:7px}
+.h-example{background:white;padding:19px 20px;margin:15px 0 12px;border-radius:16px;box-shadow:0 7px 19px #36574912}
+.h-example>b{font-size:18px}.h-example>div{background:#f5faf6;border-radius:12px;padding:12px 14px;margin-top:8px}.h-example>div div{justify-content:space-between;border-top:1px dashed #c4dccc;padding-top:10px;margin-top:9px;gap:5px}.h-example>div div b{font-size:13px;color:#08693f;background:#e0f3e8;padding:4px 12px;border-radius:9px}.h-example code{font:700 16px Menlo,monospace}
+.how figcaption{text-align:center}
+.h-menu{border-block:1px solid #dfe6e1;padding:16px 0;gap:25px;flex-wrap:wrap;font-size:14px}
+.how section[id]{max-width:730px;margin:auto;padding:33px 0;scroll-margin-top:14px}
+.how section[id]+section{border-top:1px solid #dfe6e1}
+.how h2{font-size:23px;letter-spacing:-.035em;line-height:1.4}
+.how ol{padding-left:24px}.how li{margin:8px 0}.how ol li::marker{color:#06804c;font-weight:bold}
+.how aside{padding:20px;margin-top:22px;border-radius:12px;background:#e7f4eb}.how aside p{font-size:15px;margin-top:4px}
+.how dt,.how h3{font-weight:760;margin-top:18px;font-size:17px}.how dd,.how h3+p{color:#45554f;margin-top:4px}
+.how footer{padding:22px 0 32px;color:#52665d;border-top:1px solid #dfe6e1}.how .h-source,.how footer{font-size:14px}
+@media(max-width:810px){.how{padding:0 18px}.h-hero{grid-template-columns:1fr;gap:22px;padding:0 0 24px}.how h1{font-size:29px}.h-nav,.h-nav div{gap:14px;font-size:13px}.h-nav .h-logo{font-size:17px}.how figure{max-width:450px;width:100%;margin:auto;padding:18px}.how h2{font-size:21px}.how p,.how li,.how dd{font-size:15px}.h-menu{gap:9px 15px;font-size:13px}.h-nav{padding:15px 0}.how h3{font-size:16px}}
+
+
+.how .also{max-width:730px;margin:0 auto 32px;background:white;border:1px solid #e1e9e4;padding:20px 24px;border-radius:16px}
+.also b{display:block;margin-bottom:10px}.how .also a{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:15px;border-top:1px solid #e4ece7;padding:9px 0}
+.also span{font-size:19px}.how table{width:100%;margin:20px 0 16px;border-collapse:collapse;font-size:15px;background:#fff;border:1px solid #dbe6de}
+.how caption{font-size:13px;text-align:left;color:#45554f;margin:0 0 8px}.how td,.how th{border-bottom:1px solid #e1e9e1;text-align:left;padding:11px 16px}.how th{background:#e9efea}
+.how td:last-child,.how th:last-child{text-align:right;white-space:nowrap}
+.how tbody tr:last-child{font-weight:750;color:#0b7544;background:#e5f7eb}
+.how .sample-nav,.how .receipt p{display:flex;align-items:center;justify-content:space-between;gap:5px}
+.how .sample-nav{font-size:12px;padding:5px 4px 14px;color:#4e5c55;font-weight:650}
+.sample-nav strong{background:#fff;border-radius:24px;padding:4px 10px;color:#087346}
+.how .receipt{padding:18px 20px;background:white;border-radius:16px;margin:14px 0;box-shadow:0 7px 19px #36574912}
+.how .receipt p{margin:0;padding:5px 0;font-size:15px}
+.how .receipt p:last-child{padding-top:13px;margin-top:8px;border-top:1px dashed #ceded4;color:#07774a;font-weight:700}
+.how .receipt p:last-child b{font-size:21px}.how .h-install{font-size:14px}
+@media(max-width:600px){.how .also{padding:14px 18px}.how td,.how th{padding:10px;font-size:14px}.how h1{font-size:26px;text-wrap:balance}.how .h-menu{column-gap:15px}.how figcaption{font-size:12px}}
+
+
+.coupon-hub-link,.ch-help,.cp-src,.cp-badge,.cp-bottom a{color:var(--brand-strong);font-size:14px;font-weight:700;text-decoration:none}
+.coupon-hub-link{margin-left:auto;padding:7px 14px;border-radius:24px;border:1px solid #a8d9be;background:var(--brand-soft);white-space:nowrap}
+.cp-badge{text-align:center;padding:8px 3px;font-size:12px;background:var(--brand-soft);display:block;border-top:1px solid var(--line)}
+.card:has(.cp-badge){display:flex;flex-direction:column}.card:has(.cp-badge) .card-link{height:auto;flex:1}
+.coupon-page{max-width:940px;margin:auto;padding:0 16px 32px}
+.coupon-page .site-header{padding:18px 0 14px}.coupon-page .header-row{justify-content:space-between}
+.cp-controls label{display:block}.cp-controls .search-input{padding-left:17px}.cp-row{display:flex;gap:7px;overflow:auto;padding-top:12px;scrollbar-width:none}
+.cp-row button,.cp-none button,.cp-expand{background:#fff;color:var(--ink-2);border:1px solid #dae3db;border-radius:23px;padding:8px 14px;font-size:14px;font-weight:650;white-space:nowrap}
+.cp-row [aria-pressed=true]{border-color:#077f4e;background:#077f4e;color:white}
+.cp-types{padding-top:6px;border-bottom:1px solid var(--line)}.cp-types button{flex:1;font-size:14px;background:transparent;border:none;border-bottom:2px solid transparent;border-radius:0;padding:10px 0}
+.cp-types [aria-pressed=true]{border-color:var(--brand-strong);color:var(--brand-strong);background:none}
+#cp-summary{padding:16px 2px 10px;font-size:14px;font-weight:700}
+#cp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,325px),1fr));gap:14px;align-items:start}
+.cp-ticket,.cp-bottom,.cp-none{background:#fff;border-radius:16px;padding:17px;border:1px solid var(--line);box-shadow:var(--shadow-1);letter-spacing:-.02em}
+.cp-line,.cp-foot,.cp-action{display:flex;align-items:center;gap:8px}
+.cp-line{font-size:14px}.cp-kind{border-radius:5px;background:var(--brand-soft);color:var(--brand-strong);font-size:11px;padding:3px 6px;font-weight:650}
+.cp-line small,.cp-foot small{color:var(--ink-3);margin-left:auto;font-size:12px}
+.cp-ticket h2{font-size:21px;margin:12px 0 2px}
+.cp-ticket p,.cp-bottom p,.cp-none p,[data-promo-store]>p{font-size:14px;color:var(--ink-2);margin:5px 0 13px;word-break:keep-all;line-height:1.55}
+.cp-action{border:1px dashed #98cfaf;background:#effaf3;color:#076940;border-radius:10px;font-size:14px;min-height:46px;width:100%;justify-content:center;padding:10px 13px}
+.cp-action code{font-size:16px;font-weight:bold;margin-right:auto}.cp-action:disabled{opacity:.65}
+.cp-foot{margin-top:11px;align-items:flex-start}.cp-foot summary{font-size:13px;color:var(--ink-2);cursor:pointer;font-weight:650}.cp-foot small{white-space:nowrap}
+.cp-foot:has(details[open]) small{display:none}.cp-manual{width:100%;min-height:42px;font-size:16px}
+.cp-bottom{margin-top:22px;box-shadow:none}.cp-bottom h2,[data-promo-store]>h2{font-size:17px}.cp-bottom a{display:block;padding:13px 0;border-top:1px solid var(--line)}
+[data-promo-store]{margin:16px 0;background:#fff;padding:14px;border-radius:14px;border:1px solid var(--line)}
+[data-promo-store] .cp-ticket{background:#f6fbf7;box-shadow:none;margin-bottom:11px;border-radius:10px;padding:11px}
+.cp-mini h2{font-size:17px;margin-top:5px}.cp-mini p,[data-promo-store]>p{font-size:13px}
+.cp-mini .cp-action{background:white}.cp-mini .cp-line b{display:none}.cp-expand{display:block;margin:8px auto}
+.cp-none{text-align:center;padding:30px 12px}
+#cp-toast{position:fixed;bottom:calc(28px + env(safe-area-inset-bottom));z-index:1000;left:50%;transform:translateX(-50%);background:#142921;color:white;padding:13px 18px;border-radius:12px;font-size:14px;max-width:90vw;width:max-content;word-break:keep-all}
+@media(max-width:370px){.cp-line{gap:4px}.cp-line small{font-size:11px}.coupon-hub-link{font-size:12px;padding:6px 10px}}
