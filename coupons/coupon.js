@@ -29,7 +29,7 @@
     if(!o||!own(storeNames,o.store)||!own(kinds,o.kind))return false;
     if(o.kind==='code'&&!/^[A-Za-z0-9_-]{3,40}$/.test(o.code||''))return false;
     const checked=Date.parse(o.checked),now=time();
-    return checked<=now&&now<Math.min(Date.parse(o.expires),Date.parse(o.until),checked+3600000);
+    return checked<=now&&now<Math.min(Date.parse(o.expires),Date.parse(o.until),checked+4*60*60*1000);
   }
   async function source(){
     const r=await fetch('/coupons/offers.json',{cache:'no-store',credentials:'omit',signal:typeof AbortSignal!=='undefined'&&AbortSignal.timeout?AbortSignal.timeout(6500):undefined});
