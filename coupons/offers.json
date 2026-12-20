@@ -1,18 +1,18 @@
 [
   {
     "store": "iherb",
-    "source": "https://kr.iherb.com/info/sales-and-offers",
+    "source": "https://information.iherb.com/hc/ko/articles/40675330600724-%EC%8B%A0%EA%B7%9C-%EA%B3%A0%EA%B0%9D-%ED%95%A0%EC%9D%B8-%EC%A0%95%EB%B3%B4",
     "id": "ih-kr-first",
     "kind": "code",
-    "platform": "all",
-    "amount": "첫 주문 20% 할인",
-    "rule": "신규 고객 한정 · 다른 할인과 중복 불가",
-    "detail": "한국 스토어 행사입니다. 할인 제외 품목이 있어요. 종료일이 명시되지 않아 마지막 확인 후 1시간까지만 표시합니다.",
-    "checked": "2026-12-20T09:58:00+09:00",
-    "until": "2026-12-20T10:58:00+09:00",
+    "platform": "app",
+    "amount": "앱 첫 주문 20% 할인",
+    "rule": "아이허브 앱 전용 · 한국 신규 고객 1회 · 중복 불가",
+    "detail": "배송비와 세금 적용 전 주문 금액이 기준입니다. 일부 품목은 제외됩니다. 공식 안내를 다시 확인하지 못하면 마지막 확인 1시간 후 숨깁니다.",
+    "checked": "2026-12-20T10:13:00+09:00",
+    "until": "2026-12-20T11:13:00+09:00",
     "name": "아이허브",
     "code": "KRNEW20",
-    "expires": "2026-12-20T10:58:00+09:00",
+    "expires": "2026-12-20T11:13:00+09:00",
     "fixed_end": false
   },
   {
