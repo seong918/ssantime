@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "dataset_name": "싼타임 현재 활성 온라인 핫딜 가격 비교 스냅샷",
   "canonical_url": "https://ssantime.com/research/",
-  "snapshot_updated_at": "2026-12-21T09:39:33.452751+00:00",
+  "snapshot_updated_at": "2026-12-21T10:20:14.041794+00:00",
   "active_record_span": {
-    "from": "2026-12-14T10:02:05.138996+00:00",
-    "to": "2026-12-21T09:39:33.452751+00:00",
+    "from": "2026-12-14T11:58:22.057075+00:00",
+    "to": "2026-12-21T10:20:14.041794+00:00",
     "from_date_kst": "2026-12-14",
     "to_date_kst": "2026-12-21",
     "retention_policy_days": 7
@@ -20,19 +20,19 @@
     "active_verified_deals": 309,
     "strict_comparable_deals": 136,
     "median_savings_krw": 6850,
-    "median_discount_percent": 23.9,
+    "median_discount_percent": 24.1,
     "shipping_known_deals": 136,
     "shipping_unknown_deals": 173,
-    "coupang_deals": 41,
-    "coupang_share_percent": 13.3,
-    "identified_marketplace_labels": 60,
+    "coupang_deals": 40,
+    "coupang_share_percent": 12.9,
+    "identified_marketplace_labels": 61,
     "marketplace_unknown_deals": 0
   },
   "categories": [
     {
       "name": "전자",
-      "count": 74,
-      "share_percent": 23.9
+      "count": 73,
+      "share_percent": 23.6
     },
     {
       "name": "식품",
@@ -46,8 +46,8 @@
     },
     {
       "name": "패션",
-      "count": 45,
-      "share_percent": 14.6
+      "count": 46,
+      "share_percent": 14.9
     },
     {
       "name": "기타",
@@ -58,13 +58,13 @@
   "marketplaces": [
     {
       "name": "네이버 스마트스토어",
-      "count": 68,
-      "share_percent": 22.0
+      "count": 69,
+      "share_percent": 22.3
     },
     {
       "name": "쿠팡",
-      "count": 41,
-      "share_percent": 13.3
+      "count": 40,
+      "share_percent": 12.9
     },
     {
       "name": "롯데ON",
@@ -83,8 +83,8 @@
     },
     {
       "name": "11번가",
-      "count": 16,
-      "share_percent": 5.2
+      "count": 15,
+      "share_percent": 4.9
     },
     {
       "name": "토스쇼핑",
@@ -118,8 +118,8 @@
     },
     {
       "name": "기타 판매처",
-      "count": 69,
-      "share_percent": 22.3
+      "count": 70,
+      "share_percent": 22.7
     }
   ],
   "source_communities": [
