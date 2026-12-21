@@ -1,5 +1,42 @@
 [
   {
+    "deal_id": "75038013f2ac",
+    "title": "[지그재그] 메종마르지엘라 재즈클럽 오 드 뚜왈렛 100ml (101,900원/무료)",
+    "deal_total": 101900,
+    "shipping_known": true,
+    "shipping_fee": 0,
+    "lprice": 105900,
+    "gap": 4000,
+    "mall_name": "네이버",
+    "buy_url": "https://zigzag.kr/catalog/products/165948574",
+    "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&&no=758011",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_5309707/53097071015.20250219143752.jpg?type=f300",
+    "created_iso": "2026-12-21T09:39:33.452751+00:00",
+    "naver_url": "https://search.shopping.naver.com/catalog/53097071015",
+    "naver_product_id": "53097071015",
+    "buy_url_orig": "",
+    "price_label": "",
+    "discount_guide": null,
+    "product_summary": "메종마르지엘라 레플리카(REPLICA) 재즈클럽 오 드 뚜왈렛입니다.\n용량은 100ml(3.4 fl.oz.) 스프레이 타입입니다.\n프랑스 메종마르지엘라(Maison Margiela Paris)의 제품입니다.",
+    "source_site": "ppomppu",
+    "category": "기타",
+    "category_bucket": "생활",
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [],
+    "tags": [
+      "메종마르지엘라",
+      "Maison Margiela",
+      "레플리카",
+      "REPLICA",
+      "재즈클럽",
+      "Jazz Club",
+      "오드뚜왈렛",
+      "향수",
+      "100ml"
+    ]
+  },
+  {
     "deal_id": "a90ca55c1f41",
     "title": "[네이버] 삼성 G7 32인치 게이밍모니터 IPS UHD 144Hz (599,230원/무료)",
     "deal_total": 599230,
@@ -11780,7 +11817,7 @@
     "category": "기타",
     "category_bucket": "생활",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "성분에디터",
@@ -11818,7 +11855,7 @@
     "category": "기타",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "딸기",
@@ -11853,7 +11890,7 @@
     "category": "식품/건강",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "광천김",
@@ -11890,7 +11927,7 @@
     "category": "PC제품",
     "category_bucket": "전자",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "알파스캔",
