@@ -2,27 +2,27 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://ssantime.com/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://ssantime.com/category/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://ssantime.com/category/digital.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://ssantime.com/category/food.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://ssantime.com/category/living.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://ssantime.com/category/fashion.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://ssantime.com/category/etc.html</loc>
@@ -328,6 +328,10 @@
     <lastmod>2026-12-06</lastmod>
   </url>
   <url>
+    <loc>https://ssantime.com/k/%EC%97%90%EC%96%B4%ED%94%84%EB%9D%BC%EC%9D%B4%EC%96%B4.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
     <loc>https://ssantime.com/k/%EC%9C%A0%EC%A0%95%EB%9E%80.html</loc>
     <lastmod>2026-12-21</lastmod>
   </url>
@@ -354,10 +358,6 @@
   <url>
     <loc>https://ssantime.com/k/%EC%84%B8%ED%83%81%EC%84%B8%EC%A0%9C.html</loc>
     <lastmod>2026-12-16</lastmod>
-  </url>
-  <url>
-    <loc>https://ssantime.com/k/%EC%97%90%EC%96%B4%ED%94%84%EB%9D%BC%EC%9D%B4%EC%96%B4.html</loc>
-    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://ssantime.com/k/%EB%B0%94%EB%94%94%EC%9B%8C%EC%8B%9C.html</loc>
@@ -1096,6 +1096,10 @@
     <lastmod>2026-11-26</lastmod>
   </url>
   <url>
+    <loc>https://ssantime.com/k/%EC%A0%9C%EC%9C%A1%EB%B3%B6%EC%9D%8C.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
     <loc>https://ssantime.com/k/%EC%A0%A4%EB%A6%AC.html</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -1360,10 +1364,6 @@
     <lastmod>2026-12-10</lastmod>
   </url>
   <url>
-    <loc>https://ssantime.com/k/%EC%A0%9C%EC%9C%A1%EB%B3%B6%EC%9D%8C.html</loc>
-    <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
     <loc>https://ssantime.com/k/%EC%A3%BC%EC%8A%A4.html</loc>
     <lastmod>2026-12-11</lastmod>
   </url>
@@ -1434,6 +1434,46 @@
   <url>
     <loc>https://ssantime.com/k/%ED%9B%84%EB%94%94.html</loc>
     <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://ssantime.com/deals/551804d746a0.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://ssantime.com/deals/d8a38a814f0a.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://ssantime.com/deals/25253417cabd.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://ssantime.com/deals/6b75596b2b98.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://ssantime.com/deals/b3ef8000b0c1.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://ssantime.com/deals/cf76e6a0d83c.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://ssantime.com/deals/bf3ba58af98e.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://ssantime.com/deals/e30a245a5ccb.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://ssantime.com/deals/a211d5561a83.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://ssantime.com/deals/6f4a10c1d3c0.html</loc>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://ssantime.com/deals/8ecad396a802.html</loc>
