@@ -1,5 +1,40 @@
 [
   {
+    "deal_id": "750ed54b5967",
+    "title": "[네이버] 생 블루베리 125g 4팩 (19,900원/무료)",
+    "deal_total": 19900,
+    "shipping_known": true,
+    "shipping_fee": 0,
+    "lprice": 24600,
+    "gap": 4700,
+    "mall_name": null,
+    "buy_url": "https://smartstore.naver.com/panda7269/products/11429528837",
+    "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=119&&no=758201",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_9015268/90152688719.jpg?type=f300",
+    "created_iso": "2026-12-22T05:35:08.214838+00:00",
+    "naver_url": null,
+    "naver_product_id": "90152688719",
+    "buy_url_orig": "",
+    "price_label": "",
+    "discount_guide": null,
+    "product_summary": "칠레산 생블루베리입니다.\n팩당 125g 용량으로 4팩 구성입니다.\n무료배송으로 제공됩니다.",
+    "source_site": "ppomppu",
+    "category": "식품/건강",
+    "category_bucket": "식품",
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [],
+    "tags": [
+      "블루베리",
+      "생블루베리",
+      "blueberry",
+      "과일",
+      "생과일",
+      "칠레산",
+      "냉장블루베리"
+    ]
+  },
+  {
     "deal_id": "cc78fad7e5fa",
     "title": "메가커피 금액권 30000원",
     "deal_total": 25000,
@@ -11819,7 +11854,7 @@
     "category": "식품/건강",
     "category_bucket": "기타",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [
       "https://gift.kakao.com/brand/1893"
     ],
@@ -11857,7 +11892,7 @@
     "category": "의류",
     "category_bucket": "패션",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "프로스펙스",
@@ -11894,7 +11929,7 @@
     "category": "먹거리",
     "category_bucket": "생활",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "에스트라",
@@ -11931,7 +11966,7 @@
     "category": "먹거리",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "베니하루카",
