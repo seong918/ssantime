@@ -1,5 +1,32 @@
 [
   {
+    "deal_id": "83c43e007c0f",
+    "title": "[톡딜] 시크릿데이 순한코튼 슬림핏 생리대 96장 (19,850원/무료)",
+    "deal_total": 19850,
+    "shipping_known": true,
+    "shipping_fee": 0,
+    "lprice": 30900,
+    "gap": 11050,
+    "mall_name": "네이버",
+    "buy_url": "https://store.kakao.com/secretday/products/43817805?ref=SHARE",
+    "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=120&&no=758395",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_6178534/61785347019.20260923164135.jpg?type=f300",
+    "created_iso": "2026-12-22T23:56:25.287434+00:00",
+    "naver_url": "https://search.shopping.naver.com/catalog/61785347019",
+    "naver_product_id": "61785347019",
+    "buy_url_orig": "",
+    "price_label": "",
+    "discount_guide": null,
+    "product_summary": null,
+    "source_site": "ppomppu",
+    "category": "기타",
+    "category_bucket": null,
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [],
+    "tags": []
+  },
+  {
     "deal_id": "e4cdcf500828",
     "title": "푸드앳홈 다진마늘 1kg x 2개 총2kg",
     "deal_total": 10592,
@@ -48,7 +75,7 @@
     "source_site": "quasarzone",
     "category": "PC/하드웨어",
     "category_bucket": null,
-    "is_end": false,
+    "is_end": true,
     "is_expired": false,
     "coupon_urls": [],
     "tags": []
@@ -11469,7 +11496,7 @@
     "category": "식품",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "다온햄",
@@ -11506,7 +11533,7 @@
     "category": "의류",
     "category_bucket": "패션",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "춘식이",
@@ -11542,7 +11569,7 @@
     "category": "먹거리",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "하림",
@@ -11580,7 +11607,7 @@
     "category": "PC제품",
     "category_bucket": "전자",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "AMD",
