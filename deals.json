@@ -1,5 +1,41 @@
 [
   {
+    "deal_id": "8cab8f135382",
+    "title": "꿀이구마 호박 찹쌀 약과, 30g, 30개",
+    "deal_total": 7800,
+    "shipping_known": false,
+    "shipping_fee": null,
+    "lprice": 10900,
+    "gap": 3100,
+    "mall_name": "네이버",
+    "buy_url": "https://toss.shopping/_m/zplw5Nyv",
+    "source_url": "https://arca.live/b/hotdeal/193187582",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_5869995/58699951930.20260619163049.jpg?type=f300",
+    "created_iso": "2026-12-24T00:31:47.013291+00:00",
+    "naver_url": "https://search.shopping.naver.com/catalog/58699951930",
+    "naver_product_id": "58699951930",
+    "buy_url_orig": "",
+    "price_label": "7,800원",
+    "discount_guide": null,
+    "product_summary": "꿀이구마 호박 찹쌀 약과입니다.\n호박과 찹쌀을 사용한 전통 약과 제품입니다.\n30g 개별 포장으로 총 30개가 구성되어 있습니다.",
+    "source_site": "arca",
+    "category": "식품",
+    "category_bucket": "식품",
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [],
+    "tags": [
+      "약과",
+      "찹쌀약과",
+      "호박약과",
+      "꿀이구마",
+      "전통과자",
+      "한과",
+      "개별포장",
+      "간식"
+    ]
+  },
+  {
     "deal_id": "26c55ba154be",
     "title": "[SSF] 라코스테 스니커즈 외 시즌오프 할인전 (93,870원/무료)",
     "deal_total": 93870,
@@ -122,7 +158,7 @@
     "source_site": "ppomppu",
     "category": "식품/건강",
     "category_bucket": null,
-    "is_end": false,
+    "is_end": true,
     "is_expired": false,
     "coupon_urls": [
       "https://www.gmarket.co.kr/n/smilehome?spm=gmktpc.home.0.0.319c486aj7UuFL"
@@ -11312,7 +11348,7 @@
     "category": "PC제품",
     "category_bucket": "전자",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "로지텍",
