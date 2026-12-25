@@ -1,5 +1,41 @@
 [
   {
+    "deal_id": "8bb0d71f6b9d",
+    "title": "닥터페퍼 오리지널, 500ml, 24개",
+    "deal_total": 18200,
+    "shipping_known": false,
+    "shipping_fee": null,
+    "lprice": 25500,
+    "gap": 7300,
+    "mall_name": "네이버",
+    "buy_url": "https://link.coupang.com/a/jLZsdC8S5c",
+    "source_url": "https://arca.live/b/hotdeal/193364232",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_5888910/58889100140.20260211113728.jpg?type=f300",
+    "created_iso": "2026-12-25T14:43:06.052600+00:00",
+    "naver_url": "https://search.shopping.naver.com/catalog/58889100140",
+    "naver_product_id": "58889100140",
+    "buy_url_orig": "https://www.coupang.com/vp/products/8157284143?itemId=11814092512&vendorItemId=90406944588",
+    "price_label": "18,200원",
+    "discount_guide": "1. 와우할인가 적용 시 53% 할인된 18,200원 (100ml당 152원)\n2. 일반판매가는 49% 할인된 20,000원 (100ml당 167원)\n※ 와우할인가 18,200원은 와우 회원 전용 가격입니다.",
+    "product_summary": "코카콜라에서 판매하는 닥터페퍼 오리지널 탄산음료입니다.\n500ml 용량 24개로 구성된 묶음 상품입니다.\n1병당 212kcal이며, 원산지는 상품 상세설명을 참조해야 합니다.",
+    "source_site": "arca",
+    "category": "식품",
+    "category_bucket": "식품",
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [],
+    "tags": [
+      "닥터페퍼",
+      "Dr Pepper",
+      "탄산음료",
+      "코카콜라",
+      "음료",
+      "닥페",
+      "500ml",
+      "24개입"
+    ]
+  },
+  {
     "deal_id": "cc69dae5f7be",
     "title": "[11번가] 일상비움 물에 잘녹는 3겹 엠보싱 천연펄프 롤 화장지 30m 30롤 2팩 (총 60롤)...",
     "deal_total": 13770,
@@ -10697,7 +10733,7 @@
     "category": "식품/건강",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "고춧가루",
@@ -10733,7 +10769,7 @@
     "category": "전자제품",
     "category_bucket": "전자",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "필립스",
@@ -10771,7 +10807,7 @@
     "category": "가전/가구",
     "category_bucket": "전자",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "필립스",
