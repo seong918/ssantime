@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "dataset_name": "싼타임 현재 활성 온라인 핫딜 가격 비교 스냅샷",
   "canonical_url": "https://ssantime.com/research/",
-  "snapshot_updated_at": "2026-12-25T04:27:46.698671+00:00",
+  "snapshot_updated_at": "2026-12-25T05:19:09.612260+00:00",
   "active_record_span": {
     "from": "2026-12-18T05:47:46.387913+00:00",
-    "to": "2026-12-25T04:27:46.698671+00:00",
+    "to": "2026-12-25T05:19:09.612260+00:00",
     "from_date_kst": "2026-12-18",
     "to_date_kst": "2026-12-25",
     "retention_policy_days": 7
@@ -17,14 +17,14 @@
     "comparison_baseline": "수집 시점에 같은 상품 후보로 자동 매칭한 네이버 쇼핑 비교가"
   },
   "metrics": {
-    "active_verified_deals": 302,
-    "strict_comparable_deals": 132,
-    "median_savings_krw": 6710,
+    "active_verified_deals": 303,
+    "strict_comparable_deals": 133,
+    "median_savings_krw": 6580,
     "median_discount_percent": 25.1,
-    "shipping_known_deals": 132,
+    "shipping_known_deals": 133,
     "shipping_unknown_deals": 170,
     "coupang_deals": 38,
-    "coupang_share_percent": 12.6,
+    "coupang_share_percent": 12.5,
     "identified_marketplace_labels": 48,
     "marketplace_unknown_deals": 0
   },
@@ -36,13 +36,13 @@
     },
     {
       "name": "식품",
-      "count": 131,
-      "share_percent": 43.4
+      "count": 132,
+      "share_percent": 43.6
     },
     {
       "name": "생활",
       "count": 31,
-      "share_percent": 10.3
+      "share_percent": 10.2
     },
     {
       "name": "패션",
@@ -63,13 +63,13 @@
     },
     {
       "name": "롯데ON",
-      "count": 45,
-      "share_percent": 14.9
+      "count": 46,
+      "share_percent": 15.2
     },
     {
       "name": "쿠팡",
       "count": 38,
-      "share_percent": 12.6
+      "share_percent": 12.5
     },
     {
       "name": "G마켓",
@@ -125,13 +125,13 @@
   "source_communities": [
     {
       "name": "뽐뿌",
-      "count": 138,
-      "share_percent": 45.7
+      "count": 139,
+      "share_percent": 45.9
     },
     {
       "name": "에펨코리아",
       "count": 106,
-      "share_percent": 35.1
+      "share_percent": 35.0
     },
     {
       "name": "아카라이브",
