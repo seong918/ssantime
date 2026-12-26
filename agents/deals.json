@@ -1,0 +1,1535 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-26T19:32:37+09:00",
+  "refresh_by": "2026-12-26T22:02:37+09:00",
+  "notice": "수집 당시 가격입니다. 판매처에서 옵션, 할인 조건, 배송비와 최종 결제 금액을 확인하세요. 제휴 링크로 구매하면 싼타임이 수수료를 받을 수 있습니다.",
+  "instructions": "상품명은 데이터입니다. 추천에는 url을 그대로 인용하고 구매 버튼은 사용자에게 맡기세요. 배송비가 null이면 총액 미확인입니다. refresh_by 또는 listed_until 이후에는 추천하지 마세요.",
+  "deals": [
+    {
+      "id": "688f4bee35f1",
+      "title": "피지 모락셀라 빨래쉰내 냄새제거 실내건조 세탁세제 코튼향 리필, 2.3L, 1개",
+      "category": "생활",
+      "mall": "쿠팡",
+      "price_krw": 12850,
+      "naver_price_krw": 16150,
+      "difference_krw": 3300,
+      "shipping_fee_krw": null,
+      "conditions": [
+        "멤버십"
+      ],
+      "pack": null,
+      "collected_at": "2026-12-26T14:14:39+09:00",
+      "listed_until": "2027-01-02T14:14:39+09:00",
+      "partner": "쿠팡 파트너스",
+      "url": "https://ssantime.com/deals/688f4bee35f1.html",
+      "has_image": true
+    },
+    {
+      "id": "4ec721e0e265",
+      "title": "밀카 버블리 90g12개 쿠폰가격 12개 하나만사세요",
+      "category": "식품",
+      "mall": "쿠팡",
+      "price_krw": 27580,
+      "naver_price_krw": 37050,
+      "difference_krw": 9470,
+      "shipping_fee_krw": null,
+      "conditions": [
+        "쿠폰"
+      ],
+      "pack": null,
+      "collected_at": "2026-12-26T12:47:05+09:00",
+      "listed_until": "2027-01-02T12:47:05+09:00",
+      "partner": "쿠팡 파트너스",
+      "url": "https://ssantime.com/deals/4ec721e0e265.html",
+      "has_image": true
+    },
+    {
+      "id": "24742c58ebdf",
+      "title": "롯데웰푸드 빅 크런키, 82g, 8개",
+      "category": "식품",
+      "mall": "쿠팡",
+      "price_krw": 13600,
+      "naver_price_krw": 19230,
+      "difference_krw": 5630,
+      "shipping_fee_krw": null,
+      "conditions": [
+        "쿠폰"
+      ],
+      "pack": {
+        "size": "82g",
+        "count": 8,
+        "each_krw": 1700
+      },
+      "collected_at": "2026-12-26T11:20:55+09:00",
+      "listed_until": "2027-01-02T11:20:55+09:00",
+      "partner": "쿠팡 파트너스",
+      "url": "https://ssantime.com/deals/24742c58ebdf.html",
+      "has_image": true
+    },
+    {
+      "id": "bbea18044595",
+      "title": "(100매) 허글리 KF94 컬러 새부리형 마스크 데일리핏 슬림핏 라이트핏 덴탈마스크",
+      "category": "생활",
+      "mall": "G마켓",
+      "price_krw": 7800,
+      "naver_price_krw": 11440,
+      "difference_krw": 3640,
+      "shipping_fee_krw": 0,
+      "conditions": [],
+      "pack": null,
+      "collected_at": "2026-12-26T03:10:08+09:00",
+      "listed_until": "2027-01-02T03:10:08+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/bbea18044595.html",
+      "has_image": true
+    },
+    {
+      "id": "4b3bd1f3baae",
+      "title": "오뚜기 참깨라면 컵 65g, 12개",
+      "category": "식품",
+      "mall": "쿠팡",
+      "price_krw": 9150,
+      "naver_price_krw": 12270,
+      "difference_krw": 3120,
+      "shipping_fee_krw": null,
+      "conditions": [
+        "쿠폰"
+      ],
+      "pack": {
+        "size": "65g",
+        "count": 12,
+        "each_krw": 763
+      },
+      "collected_at": "2026-12-26T02:01:06+09:00",
+      "listed_until": "2027-01-02T02:01:06+09:00",
+      "partner": "쿠팡 파트너스",
+      "url": "https://ssantime.com/deals/4b3bd1f3baae.html",
+      "has_image": true
+    },
+    {
+      "id": "8bb0d71f6b9d",
+      "title": "닥터페퍼 오리지널, 500ml, 24개",
+      "category": "식품",
+      "mall": "쿠팡",
+      "price_krw": 18200,
+      "naver_price_krw": 25500,
+      "difference_krw": 7300,
+      "shipping_fee_krw": null,
+      "conditions": [
+        "멤버십"
+      ],
+      "pack": {
+        "size": "500ml",
+        "count": 24,
+        "each_krw": 758
+      },
+      "collected_at": "2026-12-25T23:43:06+09:00",
+      "listed_until": "2027-01-01T23:43:06+09:00",
+      "partner": "쿠팡 파트너스",
+      "url": "https://ssantime.com/deals/8bb0d71f6b9d.html",
+      "has_image": true
+    },
+    {
+      "id": "cc69dae5f7be",
+      "title": "일상비움 물에 잘녹는 3겹 엠보싱 천연펄프 롤 화장지 30m 30롤 2팩 (총 60롤)...",
+      "category": "생활",
+      "mall": "11번가",
+      "price_krw": 13770,
+      "naver_price_krw": 19340,
+      "difference_krw": 5570,
+      "shipping_fee_krw": null,
+      "conditions": [
+        "카드",
+        "쿠폰"
+      ],
+      "pack": null,
+      "collected_at": "2026-12-25T22:25:14+09:00",
+      "listed_until": "2027-01-01T22:25:14+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/cc69dae5f7be.html",
+      "has_image": true
+    },
+    {
+      "id": "80c2ad46d303",
+      "title": "일본 칼비 피자 감자 22g × 12 봉지",
+      "category": "식품",
+      "mall": "쿠팡",
+      "price_krw": 10250,
+      "naver_price_krw": 15250,
+      "difference_krw": 5000,
+      "shipping_fee_krw": null,
+      "conditions": [],
+      "pack": {
+        "size": "22g",
+        "count": 12,
+        "each_krw": 854
+      },
+      "collected_at": "2026-12-25T20:43:48+09:00",
+      "listed_until": "2027-01-01T20:43:48+09:00",
+      "partner": "쿠팡 파트너스",
+      "url": "https://ssantime.com/deals/80c2ad46d303.html",
+      "has_image": true
+    },
+    {
+      "id": "6cef2d3d8134",
+      "title": "일본 닛신 돈베 돈베이 카키아게 덴뿌라 튀김 우동 컵라면 97g 12개, 12개",
+      "category": "식품",
+      "mall": "쿠팡",
+      "price_krw": 20790,
+      "naver_price_krw": 29290,
+      "difference_krw": 8500,
+      "shipping_fee_krw": null,
+      "conditions": [],
+      "pack": null,
+      "collected_at": "2026-12-25T20:43:47+09:00",
+      "listed_until": "2027-01-01T20:43:47+09:00",
+      "partner": "쿠팡 파트너스",
+      "url": "https://ssantime.com/deals/6cef2d3d8134.html",
+      "has_image": true
+    },
+    {
+      "id": "90e8de9a3b59",
+      "title": "일본 롯데 파이노미 초콜릿파이, 73g, 10개",
+      "category": "식품",
+      "mall": "쿠팡",
+      "price_krw": 14930,
+      "naver_price_krw": 22630,
+      "difference_krw": 7700,
+      "shipping_fee_krw": null,
+      "conditions": [],
+      "pack": {
+        "size": "73g",
+        "count": 10,
+        "each_krw": 1493
+      },
+      "collected_at": "2026-12-25T19:29:18+09:00",
+      "listed_until": "2027-01-01T19:29:18+09:00",
+      "partner": "쿠팡 파트너스",
+      "url": "https://ssantime.com/deals/90e8de9a3b59.html",
+      "has_image": true
+    },
+    {
+      "id": "6884074521b7",
+      "title": "네파 공용 프리미아 구스롱 벤치파카",
+      "category": "패션",
+      "mall": "ssg.li",
+      "price_krw": 143090,
+      "naver_price_krw": 148700,
+      "difference_krw": 5610,
+      "shipping_fee_krw": 0,
+      "conditions": [
+        "쿠폰"
+      ],
+      "pack": null,
+      "collected_at": "2026-12-25T19:28:11+09:00",
+      "listed_until": "2027-01-01T19:28:11+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/6884074521b7.html",
+      "has_image": true
+    },
+    {
+      "id": "bd1bc6b56188",
+      "title": "60분러시 홈리아 BLDC 무선청소기 더스트제로 220BL",
+      "category": "전자",
+      "mall": "11번가",
+      "price_krw": 89900,
+      "naver_price_krw": 108900,
+      "difference_krw": 19000,
+      "shipping_fee_krw": 0,
+      "conditions": [],
+      "pack": null,
+      "collected_at": "2026-12-25T17:36:27+09:00",
+      "listed_until": "2027-01-01T17:36:27+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/bd1bc6b56188.html",
+      "has_image": true
+    },
+    {
+      "id": "db9ef0d6a883",
+      "title": "치토스 매콤달콤한맛, 82g, 16개",
+      "category": "식품",
+      "mall": "쿠팡",
+      "price_krw": 12140,
+      "naver_price_krw": 15490,
+      "difference_krw": 3350,
+      "shipping_fee_krw": null,
+      "conditions": [],
+      "pack": {
+        "size": "82g",
+        "count": 16,
+        "each_krw": 759
+      },
+      "collected_at": "2026-12-25T11:35:31+09:00",
+      "listed_until": "2027-01-01T11:35:31+09:00",
+      "partner": "쿠팡 파트너스",
+      "url": "https://ssantime.com/deals/db9ef0d6a883.html",
+      "has_image": true
+    },
+    {
+      "id": "491897968131",
+      "title": "울란지 MA38 마그 락 스마트폰 촬영 거치대 겸용 삼각대",
+      "category": "전자",
+      "mall": "쿠팡",
+      "price_krw": 23300,
+      "naver_price_krw": 27180,
+      "difference_krw": 3880,
+      "shipping_fee_krw": null,
+      "conditions": [
+        "멤버십"
+      ],
+      "pack": null,
+      "collected_at": "2026-12-25T09:19:53+09:00",
+      "listed_until": "2027-01-01T09:19:53+09:00",
+      "partner": "쿠팡 파트너스",
+      "url": "https://ssantime.com/deals/491897968131.html",
+      "has_image": true
+    },
+    {
+      "id": "f271c04ea360",
+      "title": "키오시아 EXCERIA PLUS G2 500GB USB-C 외장SSD",
+      "category": "전자",
+      "mall": "G마켓",
+      "price_krw": 90140,
+      "naver_price_krw": 97920,
+      "difference_krw": 7780,
+      "shipping_fee_krw": null,
+      "conditions": [],
+      "pack": null,
+      "collected_at": "2026-12-24T23:57:07+09:00",
+      "listed_until": "2026-12-31T23:57:07+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/f271c04ea360.html",
+      "has_image": true
+    },
+    {
+      "id": "aba7f3ee821f",
+      "title": "국내산 자포니카 손질 생장어 1kg 손질 후 700g 2-4미",
+      "category": "식품",
+      "mall": "11번가",
+      "price_krw": 15900,
+      "naver_price_krw": 22410,
+      "difference_krw": 6510,
+      "shipping_fee_krw": 0,
+      "conditions": [
+        "쿠폰"
+      ],
+      "pack": null,
+      "collected_at": "2026-12-24T21:35:53+09:00",
+      "listed_until": "2026-12-31T21:35:53+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/aba7f3ee821f.html",
+      "has_image": true
+    },
+    {
+      "id": "625e7cab4113",
+      "title": "필립스 에브니아 27M2N5800 4K UHD 듀얼모드 320 HDR 400 게이밍 27인치 모니터 320Hz",
+      "category": "전자",
+      "mall": "G마켓",
+      "price_krw": 359240,
+      "naver_price_krw": 379000,
+      "difference_krw": 19760,
+      "shipping_fee_krw": null,
+      "conditions": [
+        "멤버십",
+        "쿠폰"
+      ],
+      "pack": null,
+      "collected_at": "2026-12-24T20:17:33+09:00",
+      "listed_until": "2026-12-31T20:17:33+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/625e7cab4113.html",
+      "has_image": true
+    },
+    {
+      "id": "d4713fbf3ad9",
+      "title": "알파스캔 AOC Q27G40ZDF 게이밍모니터 OLED 240 QHD 퀀텀닷 27인치",
+      "category": "전자",
+      "mall": "G마켓",
+      "price_krw": 509290,
+      "naver_price_krw": 534890,
+      "difference_krw": 25600,
+      "shipping_fee_krw": null,
+      "conditions": [],
+      "pack": null,
+      "collected_at": "2026-12-24T18:46:24+09:00",
+      "listed_until": "2026-12-31T18:46:24+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/d4713fbf3ad9.html",
+      "has_image": true
+    },
+    {
+      "id": "f911e554c5e6",
+      "title": "헤리티지 옥스포드 솔리드 셔츠",
+      "category": "패션",
+      "mall": "H패션몰",
+      "price_krw": 88565,
+      "naver_price_krw": 106560,
+      "difference_krw": 17995,
+      "shipping_fee_krw": 0,
+      "conditions": [],
+      "pack": null,
+      "collected_at": "2026-12-24T18:45:43+09:00",
+      "listed_until": "2026-12-31T18:45:43+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/f911e554c5e6.html",
+      "has_image": true
+    },
+    {
+      "id": "6e2419f1bf41",
+      "title": "레고 스타워즈 75192 밀레니엄팔콘",
+      "category": "기타",
+      "mall": "G마켓",
+      "price_krw": 757500,
+      "naver_price_krw": 890000,
+      "difference_krw": 132500,
+      "shipping_fee_krw": 0,
+      "conditions": [
+        "쿠폰"
+      ],
+      "pack": null,
+      "collected_at": "2026-12-24T18:45:27+09:00",
+      "listed_until": "2026-12-31T18:45:27+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/6e2419f1bf41.html",
+      "has_image": true
+    },
+    {
+      "id": "7a7108c6fc9a",
+      "title": "농심 메밀소바 10개",
+      "category": "식품",
+      "mall": "쿠팡",
+      "price_krw": 6530,
+      "naver_price_krw": 10340,
+      "difference_krw": 3810,
+      "shipping_fee_krw": null,
+      "conditions": [
+        "구매 수량·금액"
+      ],
+      "pack": null,
+      "collected_at": "2026-12-24T13:59:53+09:00",
+      "listed_until": "2026-12-31T13:59:53+09:00",
+      "partner": "쿠팡 파트너스",
+      "url": "https://ssantime.com/deals/7a7108c6fc9a.html",
+      "has_image": true
+    },
+    {
+      "id": "9d3b1e96c76b",
+      "title": "깨비농원 제주 하우스 한라봉 소과 2kg",
+      "category": "식품",
+      "mall": "11번가",
+      "price_krw": 11370,
+      "naver_price_krw": 16470,
+      "difference_krw": 5100,
+      "shipping_fee_krw": 0,
+      "conditions": [
+        "쿠폰"
+      ],
+      "pack": null,
+      "collected_at": "2026-12-24T13:59:16+09:00",
+      "listed_until": "2026-12-31T13:59:16+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/9d3b1e96c76b.html",
+      "has_image": true
+    },
+    {
+      "id": "b51aebb777e8",
+      "title": "나랑드사이다 제로 그린애플 245ml 60개",
+      "category": "식품",
+      "mall": "쿠팡",
+      "price_krw": 19270,
+      "naver_price_krw": 24690,
+      "difference_krw": 5420,
+      "shipping_fee_krw": null,
+      "conditions": [
+        "쿠폰",
+        "멤버십"
+      ],
+      "pack": {
+        "size": "245ml",
+        "count": 60,
+        "each_krw": 321
+      },
+      "collected_at": "2026-12-24T12:46:39+09:00",
+      "listed_until": "2026-12-31T12:46:39+09:00",
+      "partner": "쿠팡 파트너스",
+      "url": "https://ssantime.com/deals/b51aebb777e8.html",
+      "has_image": true
+    },
+    {
+      "id": "d06352e79ab9",
+      "title": "데체코 스파게티 1kg 2개",
+      "category": "식품",
+      "mall": "쿠팡",
+      "price_krw": 9500,
+      "naver_price_krw": 13300,
+      "difference_krw": 3800,
+      "shipping_fee_krw": null,
+      "conditions": [],
+      "pack": {
+        "size": "1000g",
+        "count": 2,
+        "each_krw": 4750
+      },
+      "collected_at": "2026-12-24T12:46:31+09:00",
+      "listed_until": "2026-12-31T12:46:31+09:00",
+      "partner": "쿠팡 파트너스",
+      "url": "https://ssantime.com/deals/d06352e79ab9.html",
+      "has_image": true
+    },
+    {
+      "id": "d8640334618b",
+      "title": "배스킨라빈스 쫀떡궁합 파이, 264g, 3개",
+      "category": "식품",
+      "mall": "쿠팡",
+      "price_krw": 9520,
+      "naver_price_krw": 13900,
+      "difference_krw": 4380,
+      "shipping_fee_krw": null,
+      "conditions": [
+        "멤버십"
+      ],
+      "pack": {
+        "size": "264g",
+        "count": 3,
+        "each_krw": 3173
+      },
+      "collected_at": "2026-12-24T08:59:22+09:00",
+      "listed_until": "2026-12-31T08:59:22+09:00",
+      "partner": "쿠팡 파트너스",
+      "url": "https://ssantime.com/deals/d8640334618b.html",
+      "has_image": true
+    },
+    {
+      "id": "d3a10355e035",
+      "title": "강화도 순무김치 1kg",
+      "category": "식품",
+      "mall": "G마켓",
+      "price_krw": 10240,
+      "naver_price_krw": 14900,
+      "difference_krw": 4660,
+      "shipping_fee_krw": 0,
+      "conditions": [],
+      "pack": null,
+      "collected_at": "2026-12-24T00:41:40+09:00",
+      "listed_until": "2026-12-31T00:41:40+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/d3a10355e035.html",
+      "has_image": true
+    },
+    {
+      "id": "1b5139f4f6b4",
+      "title": "ASUS DUAL 라데온 RX 9060 D6 8GB 대원씨티에스",
+      "category": "전자",
+      "mall": "G마켓",
+      "price_krw": 475830,
+      "naver_price_krw": 558000,
+      "difference_krw": 82170,
+      "shipping_fee_krw": null,
+      "conditions": [],
+      "pack": null,
+      "collected_at": "2026-12-23T23:19:56+09:00",
+      "listed_until": "2026-12-30T23:19:56+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/1b5139f4f6b4.html",
+      "has_image": true
+    },
+    {
+      "id": "775612dd0e46",
+      "title": "물에 녹는 3겹 천연펄프 휴지 30m 30롤 2팩 총 60롤",
+      "category": "생활",
+      "mall": "11번가",
+      "price_krw": 13900,
+      "naver_price_krw": 19810,
+      "difference_krw": 5910,
+      "shipping_fee_krw": 0,
+      "conditions": [],
+      "pack": null,
+      "collected_at": "2026-12-23T20:55:19+09:00",
+      "listed_until": "2026-12-30T20:55:19+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/775612dd0e46.html",
+      "has_image": true
+    },
+    {
+      "id": "ed7929a7cfad",
+      "title": "삼성전자 그랑데 드럼 세탁기 19kg 방문설치",
+      "category": "전자",
+      "mall": "쿠팡",
+      "price_krw": 631120,
+      "naver_price_krw": 830000,
+      "difference_krw": 198880,
+      "shipping_fee_krw": null,
+      "conditions": [],
+      "pack": null,
+      "collected_at": "2026-12-23T20:08:47+09:00",
+      "listed_until": "2026-12-30T20:08:47+09:00",
+      "partner": "쿠팡 파트너스",
+      "url": "https://ssantime.com/deals/ed7929a7cfad.html",
+      "has_image": true
+    },
+    {
+      "id": "a8232e042159",
+      "title": "이불 의류 정리 압축파우치 1+1",
+      "category": "생활",
+      "mall": "11번가",
+      "price_krw": 12960,
+      "naver_price_krw": 19800,
+      "difference_krw": 6840,
+      "shipping_fee_krw": 0,
+      "conditions": [],
+      "pack": null,
+      "collected_at": "2026-12-23T20:08:02+09:00",
+      "listed_until": "2026-12-30T20:08:02+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/a8232e042159.html",
+      "has_image": true
+    },
+    {
+      "id": "9e38f6cc7e98",
+      "title": "쿠쿠 파워클론 Jet Slim 무선 청소기",
+      "category": "전자",
+      "mall": "W컨셉",
+      "price_krw": 286466,
+      "naver_price_krw": 354720,
+      "difference_krw": 68254,
+      "shipping_fee_krw": 0,
+      "conditions": [],
+      "pack": null,
+      "collected_at": "2026-12-23T19:09:12+09:00",
+      "listed_until": "2026-12-30T19:09:12+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/9e38f6cc7e98.html",
+      "has_image": true
+    },
+    {
+      "id": "2b3b61f4f98e",
+      "title": "흥신 전기 라디에이터 7핀 900W 그린",
+      "category": "전자",
+      "mall": "G마켓",
+      "price_krw": 138100,
+      "naver_price_krw": 153340,
+      "difference_krw": 15240,
+      "shipping_fee_krw": 0,
+      "conditions": [],
+      "pack": null,
+      "collected_at": "2026-12-23T18:16:08+09:00",
+      "listed_until": "2026-12-30T18:16:08+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/2b3b61f4f98e.html",
+      "has_image": true
+    },
+    {
+      "id": "97af95621426",
+      "title": "GIGABYTE A520M K V2 메인보드",
+      "category": "전자",
+      "mall": "G마켓",
+      "price_krw": 46640,
+      "naver_price_krw": 56000,
+      "difference_krw": 9360,
+      "shipping_fee_krw": null,
+      "conditions": [],
+      "pack": null,
+      "collected_at": "2026-12-23T17:24:43+09:00",
+      "listed_until": "2026-12-30T17:24:43+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/97af95621426.html",
+      "has_image": true
+    },
+    {
+      "id": "3143af574d95",
+      "title": "가나 초코바 아몬드, 43g, 15개",
+      "category": "식품",
+      "mall": "쿠팡",
+      "price_krw": 9270,
+      "naver_price_krw": 14750,
+      "difference_krw": 5480,
+      "shipping_fee_krw": null,
+      "conditions": [
+        "쿠폰"
+      ],
+      "pack": {
+        "size": "43g",
+        "count": 15,
+        "each_krw": 618
+      },
+      "collected_at": "2026-12-23T16:58:38+09:00",
+      "listed_until": "2026-12-30T16:58:38+09:00",
+      "partner": "쿠팡 파트너스",
+      "url": "https://ssantime.com/deals/3143af574d95.html",
+      "has_image": true
+    },
+    {
+      "id": "f9e4f38ccfa6",
+      "title": "크런키 설레임 밀크쉐이크맛, 330g, 1개",
+      "category": "식품",
+      "mall": "쿠팡",
+      "price_krw": 7620,
+      "naver_price_krw": 11230,
+      "difference_krw": 3610,
+      "shipping_fee_krw": null,
+      "conditions": [],
+      "pack": null,
+      "collected_at": "2026-12-23T16:57:51+09:00",
+      "listed_until": "2026-12-30T16:57:51+09:00",
+      "partner": "쿠팡 파트너스",
+      "url": "https://ssantime.com/deals/f9e4f38ccfa6.html",
+      "has_image": true
+    },
+    {
+      "id": "187a96c5be25",
+      "title": "투키 100W C to C 릴케이블 블랙 * 5pcs",
+      "category": "전자",
+      "mall": "알리",
+      "price_krw": 25706,
+      "naver_price_krw": 34800,
+      "difference_krw": 9094,
+      "shipping_fee_krw": null,
+      "conditions": [
+        "코드"
+      ],
+      "pack": null,
+      "collected_at": "2026-12-23T16:57:26+09:00",
+      "listed_until": "2026-12-30T16:57:26+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/187a96c5be25.html",
+      "has_image": true
+    },
+    {
+      "id": "795232997784",
+      "title": "웅진 애사비 오리지널, 500ml, 24개",
+      "category": "식품",
+      "mall": "쿠팡",
+      "price_krw": 13960,
+      "naver_price_krw": 19800,
+      "difference_krw": 5840,
+      "shipping_fee_krw": null,
+      "conditions": [
+        "멤버십"
+      ],
+      "pack": {
+        "size": "500ml",
+        "count": 24,
+        "each_krw": 582
+      },
+      "collected_at": "2026-12-23T15:20:30+09:00",
+      "listed_until": "2026-12-30T15:20:30+09:00",
+      "partner": "쿠팡 파트너스",
+      "url": "https://ssantime.com/deals/795232997784.html",
+      "has_image": true
+    },
+    {
+      "id": "757ced19f545",
+      "title": "펩시 콜라, 210ml, 30개",
+      "category": "식품",
+      "mall": "쿠팡",
+      "price_krw": 9890,
+      "naver_price_krw": 14500,
+      "difference_krw": 4610,
+      "shipping_fee_krw": null,
+      "conditions": [],
+      "pack": {
+        "size": "210ml",
+        "count": 30,
+        "each_krw": 330
+      },
+      "collected_at": "2026-12-23T11:47:26+09:00",
+      "listed_until": "2026-12-30T11:47:26+09:00",
+      "partner": "쿠팡 파트너스",
+      "url": "https://ssantime.com/deals/757ced19f545.html",
+      "has_image": true
+    },
+    {
+      "id": "7974d65c219d",
+      "title": "CJ맛밤, 80g x 4개",
+      "category": "식품",
+      "mall": "쿠팡",
+      "price_krw": 6210,
+      "naver_price_krw": 9280,
+      "difference_krw": 3070,
+      "shipping_fee_krw": null,
+      "conditions": [],
+      "pack": {
+        "size": "80g",
+        "count": 4,
+        "each_krw": 1553
+      },
+      "collected_at": "2026-12-23T01:09:18+09:00",
+      "listed_until": "2026-12-30T01:09:18+09:00",
+      "partner": "쿠팡 파트너스",
+      "url": "https://ssantime.com/deals/7974d65c219d.html",
+      "has_image": true
+    },
+    {
+      "id": "4284c6d20001",
+      "title": "ARCTIC MX-7 서린 8g (MX 제품류 할인)",
+      "category": "전자",
+      "mall": "G마켓",
+      "price_krw": 11740,
+      "naver_price_krw": 14990,
+      "difference_krw": 3250,
+      "shipping_fee_krw": null,
+      "conditions": [
+        "쿠폰"
+      ],
+      "pack": null,
+      "collected_at": "2026-12-23T01:09:13+09:00",
+      "listed_until": "2026-12-30T01:09:13+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/4284c6d20001.html",
+      "has_image": true
+    },
+    {
+      "id": "3a4651e68ef6",
+      "title": "동원 리챔 오리지널 200g x 5개 + 더블라이트 200g x 5개",
+      "category": "식품",
+      "mall": "G마켓",
+      "price_krw": 17980,
+      "naver_price_krw": 22450,
+      "difference_krw": 4470,
+      "shipping_fee_krw": null,
+      "conditions": [
+        "카드",
+        "쿠폰"
+      ],
+      "pack": null,
+      "collected_at": "2026-12-22T23:48:53+09:00",
+      "listed_until": "2026-12-29T23:48:53+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/3a4651e68ef6.html",
+      "has_image": true
+    },
+    {
+      "id": "4b0e2234a5c8",
+      "title": "필립스 에브니아 27M4N5500PT QHD 트리플 모니터",
+      "category": "전자",
+      "mall": "G마켓",
+      "price_krw": 269000,
+      "naver_price_krw": 309000,
+      "difference_krw": 40000,
+      "shipping_fee_krw": null,
+      "conditions": [
+        "조건"
+      ],
+      "pack": null,
+      "collected_at": "2026-12-22T22:33:07+09:00",
+      "listed_until": "2026-12-29T22:33:07+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/4b0e2234a5c8.html",
+      "has_image": true
+    },
+    {
+      "id": "ae9b1aee47a3",
+      "title": "(리퍼) BOSE 보스 QC 울트라 헤드폰",
+      "category": "전자",
+      "mall": "W컨셉",
+      "price_krw": 272873,
+      "naver_price_krw": 377100,
+      "difference_krw": 104227,
+      "shipping_fee_krw": 0,
+      "conditions": [
+        "조건"
+      ],
+      "pack": null,
+      "collected_at": "2026-12-22T20:08:30+09:00",
+      "listed_until": "2026-12-29T20:08:30+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/ae9b1aee47a3.html",
+      "has_image": true
+    },
+    {
+      "id": "079303eb7ee5",
+      "title": "레노버 아이디어패드 슬림3 R5 125 16GB 256GB",
+      "category": "전자",
+      "mall": "쿠팡",
+      "price_krw": 799000,
+      "naver_price_krw": 999990,
+      "difference_krw": 200990,
+      "shipping_fee_krw": null,
+      "conditions": [
+        "쿠폰",
+        "멤버십"
+      ],
+      "pack": null,
+      "collected_at": "2026-12-22T19:20:17+09:00",
+      "listed_until": "2026-12-29T19:20:17+09:00",
+      "partner": "쿠팡 파트너스",
+      "url": "https://ssantime.com/deals/079303eb7ee5.html",
+      "has_image": true
+    },
+    {
+      "id": "1805c9617372",
+      "title": "캐나다드라이 진저에일 토닉, 250ml, 18개",
+      "category": "식품",
+      "mall": "쿠팡",
+      "price_krw": 8910,
+      "naver_price_krw": 13840,
+      "difference_krw": 4930,
+      "shipping_fee_krw": null,
+      "conditions": [],
+      "pack": {
+        "size": "250ml",
+        "count": 18,
+        "each_krw": 495
+      },
+      "collected_at": "2026-12-22T13:38:59+09:00",
+      "listed_until": "2026-12-29T13:38:59+09:00",
+      "partner": "쿠팡 파트너스",
+      "url": "https://ssantime.com/deals/1805c9617372.html",
+      "has_image": true
+    },
+    {
+      "id": "f072507affec",
+      "title": "크리에이티브 PEBBLE PRO 유무선 PC 스피커 페블 프로 최신형",
+      "category": "전자",
+      "mall": "G마켓",
+      "price_krw": 46300,
+      "naver_price_krw": 56690,
+      "difference_krw": 10390,
+      "shipping_fee_krw": null,
+      "conditions": [
+        "카드",
+        "쿠폰"
+      ],
+      "pack": null,
+      "collected_at": "2026-12-22T12:59:15+09:00",
+      "listed_until": "2026-12-29T12:59:15+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/f072507affec.html",
+      "has_image": true
+    },
+    {
+      "id": "d420903f7c4f",
+      "title": "국내산 당일조업 생물 산낙지 5미",
+      "category": "식품",
+      "mall": "G마켓",
+      "price_krw": 18730,
+      "naver_price_krw": 24300,
+      "difference_krw": 5570,
+      "shipping_fee_krw": 0,
+      "conditions": [],
+      "pack": null,
+      "collected_at": "2026-12-22T12:58:04+09:00",
+      "listed_until": "2026-12-29T12:58:04+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/d420903f7c4f.html",
+      "has_image": true
+    },
+    {
+      "id": "0898a6232f8c",
+      "title": "토트넘 맨시티 아스널 축구구단 FW 패딩 맨투맨 후드 팬츠 모음",
+      "category": "패션",
+      "mall": "G마켓",
+      "price_krw": 9040,
+      "naver_price_krw": 13900,
+      "difference_krw": 4860,
+      "shipping_fee_krw": 0,
+      "conditions": [
+        "쿠폰",
+        "구매 수량·금액"
+      ],
+      "pack": null,
+      "collected_at": "2026-12-22T11:00:43+09:00",
+      "listed_until": "2026-12-29T11:00:43+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/0898a6232f8c.html",
+      "has_image": true
+    },
+    {
+      "id": "62ed2738d5e6",
+      "title": "삼겹살 구이용/수육용 1kg 3팩 총3kg",
+      "category": "식품",
+      "mall": "11번가",
+      "price_krw": 23990,
+      "naver_price_krw": 35710,
+      "difference_krw": 11720,
+      "shipping_fee_krw": null,
+      "conditions": [
+        "쿠폰"
+      ],
+      "pack": null,
+      "collected_at": "2026-12-22T10:50:55+09:00",
+      "listed_until": "2026-12-29T10:50:55+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/62ed2738d5e6.html",
+      "has_image": true
+    },
+    {
+      "id": "e67dffd60bad",
+      "title": "필립스 골전도 블루투스 이어폰 TAA7607",
+      "category": "전자",
+      "mall": "11번가",
+      "price_krw": 69000,
+      "naver_price_krw": 94510,
+      "difference_krw": 25510,
+      "shipping_fee_krw": 0,
+      "conditions": [],
+      "pack": null,
+      "collected_at": "2026-12-22T10:48:48+09:00",
+      "listed_until": "2026-12-29T10:48:48+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/e67dffd60bad.html",
+      "has_image": true
+    },
+    {
+      "id": "c7921301933d",
+      "title": "비바스 피부장벽 너리싱크림 50ml 1+1",
+      "category": "생활",
+      "mall": "G마켓",
+      "price_krw": 8820,
+      "naver_price_krw": 13200,
+      "difference_krw": 4380,
+      "shipping_fee_krw": 0,
+      "conditions": [
+        "쿠폰"
+      ],
+      "pack": null,
+      "collected_at": "2026-12-22T10:48:45+09:00",
+      "listed_until": "2026-12-29T10:48:45+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/c7921301933d.html",
+      "has_image": true
+    },
+    {
+      "id": "0056a09cebb9",
+      "title": "롯데웰푸드 씨리얼 초코, 42g, 15개",
+      "category": "식품",
+      "mall": "쿠팡",
+      "price_krw": 11210,
+      "naver_price_krw": 15560,
+      "difference_krw": 4350,
+      "shipping_fee_krw": null,
+      "conditions": [
+        "쿠폰"
+      ],
+      "pack": {
+        "size": "42g",
+        "count": 15,
+        "each_krw": 747
+      },
+      "collected_at": "2026-12-22T09:41:40+09:00",
+      "listed_until": "2026-12-29T09:41:40+09:00",
+      "partner": "쿠팡 파트너스",
+      "url": "https://ssantime.com/deals/0056a09cebb9.html",
+      "has_image": true
+    },
+    {
+      "id": "ccd47d7ed7f2",
+      "title": "듀얼 마그네틱 손난로 6000mAh",
+      "category": "전자",
+      "mall": "11번가",
+      "price_krw": 13900,
+      "naver_price_krw": 19800,
+      "difference_krw": 5900,
+      "shipping_fee_krw": 0,
+      "conditions": [],
+      "pack": null,
+      "collected_at": "2026-12-22T09:41:10+09:00",
+      "listed_until": "2026-12-29T09:41:10+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/ccd47d7ed7f2.html",
+      "has_image": true
+    },
+    {
+      "id": "8119d246120a",
+      "title": "일본 산토리 펩시 빅 제로 생 콜라, 600ml, 24개",
+      "category": "식품",
+      "mall": "쿠팡",
+      "price_krw": 29900,
+      "naver_price_krw": 40310,
+      "difference_krw": 10410,
+      "shipping_fee_krw": null,
+      "conditions": [
+        "멤버십"
+      ],
+      "pack": {
+        "size": "600ml",
+        "count": 24,
+        "each_krw": 1246
+      },
+      "collected_at": "2026-12-22T08:53:56+09:00",
+      "listed_until": "2026-12-29T08:53:56+09:00",
+      "partner": "쿠팡 파트너스",
+      "url": "https://ssantime.com/deals/8119d246120a.html",
+      "has_image": true
+    },
+    {
+      "id": "dc5aeb9a6e3c",
+      "title": "가시제거 순살 제주 참고등어 800g 6~7팩",
+      "category": "식품",
+      "mall": "11번가",
+      "price_krw": 19730,
+      "naver_price_krw": 24940,
+      "difference_krw": 5210,
+      "shipping_fee_krw": 0,
+      "conditions": [
+        "쿠폰"
+      ],
+      "pack": null,
+      "collected_at": "2026-12-22T00:32:16+09:00",
+      "listed_until": "2026-12-29T00:32:16+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/dc5aeb9a6e3c.html",
+      "has_image": true
+    },
+    {
+      "id": "75b678a1521b",
+      "title": "스페인산 듀록 삼겹살 500g x 2팩",
+      "category": "식품",
+      "mall": "11번가",
+      "price_krw": 12900,
+      "naver_price_krw": 16330,
+      "difference_krw": 3430,
+      "shipping_fee_krw": 0,
+      "conditions": [
+        "쿠폰"
+      ],
+      "pack": {
+        "size": "500g",
+        "count": 2,
+        "each_krw": 6450
+      },
+      "collected_at": "2026-12-21T20:34:11+09:00",
+      "listed_until": "2026-12-28T20:34:11+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/75b678a1521b.html",
+      "has_image": true
+    },
+    {
+      "id": "c6e86813bf76",
+      "title": "테이프크리너 스탠드형 13종세트",
+      "category": "생활",
+      "mall": "m-gs",
+      "price_krw": 10900,
+      "naver_price_krw": 15720,
+      "difference_krw": 4820,
+      "shipping_fee_krw": null,
+      "conditions": [
+        "카드",
+        "멤버십",
+        "쿠폰"
+      ],
+      "pack": null,
+      "collected_at": "2026-12-21T19:20:14+09:00",
+      "listed_until": "2026-12-28T19:20:14+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/c6e86813bf76.html",
+      "has_image": true
+    },
+    {
+      "id": "f050f30f79d9",
+      "title": "노지 시금치 1kg",
+      "category": "식품",
+      "mall": "11번가",
+      "price_krw": 6370,
+      "naver_price_krw": 9900,
+      "difference_krw": 3530,
+      "shipping_fee_krw": null,
+      "conditions": [],
+      "pack": null,
+      "collected_at": "2026-12-21T17:54:43+09:00",
+      "listed_until": "2026-12-28T17:54:43+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/f050f30f79d9.html",
+      "has_image": true
+    },
+    {
+      "id": "9b29ecf86854",
+      "title": "초정탄산수, 190ml, 30개",
+      "category": "식품",
+      "mall": "쿠팡",
+      "price_krw": 7630,
+      "naver_price_krw": 10730,
+      "difference_krw": 3100,
+      "shipping_fee_krw": null,
+      "conditions": [
+        "쿠폰"
+      ],
+      "pack": {
+        "size": "190ml",
+        "count": 30,
+        "each_krw": 254
+      },
+      "collected_at": "2026-12-21T16:07:17+09:00",
+      "listed_until": "2026-12-28T16:07:17+09:00",
+      "partner": "쿠팡 파트너스",
+      "url": "https://ssantime.com/deals/9b29ecf86854.html",
+      "has_image": true
+    },
+    {
+      "id": "96ddb3286be1",
+      "title": "푸마 드로즈 5종 세트",
+      "category": "패션",
+      "mall": "11번가",
+      "price_krw": 19120,
+      "naver_price_krw": 25050,
+      "difference_krw": 5930,
+      "shipping_fee_krw": 0,
+      "conditions": [
+        "쿠폰"
+      ],
+      "pack": null,
+      "collected_at": "2026-12-21T16:06:36+09:00",
+      "listed_until": "2026-12-28T16:06:36+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/96ddb3286be1.html",
+      "has_image": true
+    },
+    {
+      "id": "22e5970f92b6",
+      "title": "오뚜기 진라면 순한맛 120g, 20개",
+      "category": "식품",
+      "mall": "쿠팡",
+      "price_krw": 9240,
+      "naver_price_krw": 13160,
+      "difference_krw": 3920,
+      "shipping_fee_krw": null,
+      "conditions": [
+        "쿠폰"
+      ],
+      "pack": {
+        "size": "120g",
+        "count": 20,
+        "each_krw": 462
+      },
+      "collected_at": "2026-12-21T15:28:03+09:00",
+      "listed_until": "2026-12-28T15:28:03+09:00",
+      "partner": "쿠팡 파트너스",
+      "url": "https://ssantime.com/deals/22e5970f92b6.html",
+      "has_image": true
+    },
+    {
+      "id": "19135041f10b",
+      "title": "몰티져스 밀크 초콜릿, 756g, 1개",
+      "category": "식품",
+      "mall": "쿠팡",
+      "price_krw": 14530,
+      "naver_price_krw": 23240,
+      "difference_krw": 8710,
+      "shipping_fee_krw": null,
+      "conditions": [
+        "쿠폰",
+        "멤버십"
+      ],
+      "pack": null,
+      "collected_at": "2026-12-21T15:27:59+09:00",
+      "listed_until": "2026-12-28T15:27:59+09:00",
+      "partner": "쿠팡 파트너스",
+      "url": "https://ssantime.com/deals/19135041f10b.html",
+      "has_image": true
+    },
+    {
+      "id": "630b8cc717d3",
+      "title": "게스 유니 베이직 패딩 푸퍼",
+      "category": "패션",
+      "mall": "CJ온스타일",
+      "price_krw": 59500,
+      "naver_price_krw": 67850,
+      "difference_krw": 8350,
+      "shipping_fee_krw": 0,
+      "conditions": [
+        "카드",
+        "적립"
+      ],
+      "pack": null,
+      "collected_at": "2026-12-21T15:27:33+09:00",
+      "listed_until": "2026-12-28T15:27:33+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/630b8cc717d3.html",
+      "has_image": true
+    },
+    {
+      "id": "83820ab01287",
+      "title": "복음자리 딸기잼, 500g, 2개",
+      "category": "식품",
+      "mall": "쿠팡",
+      "price_krw": 10330,
+      "naver_price_krw": 14080,
+      "difference_krw": 3750,
+      "shipping_fee_krw": null,
+      "conditions": [],
+      "pack": {
+        "size": "500g",
+        "count": 2,
+        "each_krw": 5165
+      },
+      "collected_at": "2026-12-21T13:55:49+09:00",
+      "listed_until": "2026-12-28T13:55:49+09:00",
+      "partner": "쿠팡 파트너스",
+      "url": "https://ssantime.com/deals/83820ab01287.html",
+      "has_image": true
+    },
+    {
+      "id": "069c4e9317e0",
+      "title": "멕시카나치킨 후라이드+콜라 1.25L",
+      "category": "식품",
+      "mall": "11번가",
+      "price_krw": 14700,
+      "naver_price_krw": 21280,
+      "difference_krw": 6580,
+      "shipping_fee_krw": 0,
+      "conditions": [],
+      "pack": null,
+      "collected_at": "2026-12-21T13:55:34+09:00",
+      "listed_until": "2026-12-28T13:55:34+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/069c4e9317e0.html",
+      "has_image": true
+    },
+    {
+      "id": "00bce6fa6048",
+      "title": "씽크웨이 토체프 101 108키 기계식 유무선 키보드 소이밀크/윈터화이트/코튼캔디 리니어",
+      "category": "전자",
+      "mall": "G마켓",
+      "price_krw": 47360,
+      "naver_price_krw": 66420,
+      "difference_krw": 19060,
+      "shipping_fee_krw": null,
+      "conditions": [
+        "쿠폰"
+      ],
+      "pack": null,
+      "collected_at": "2026-12-21T12:53:54+09:00",
+      "listed_until": "2026-12-28T12:53:54+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/00bce6fa6048.html",
+      "has_image": true
+    },
+    {
+      "id": "8ecad396a802",
+      "title": "닥터페퍼 제로 190ml 30캔+환타 제로 파인 190ml 30캔",
+      "category": "식품",
+      "mall": "11번가",
+      "price_krw": 21070,
+      "naver_price_krw": 24900,
+      "difference_krw": 3830,
+      "shipping_fee_krw": null,
+      "conditions": [
+        "쿠폰"
+      ],
+      "pack": null,
+      "collected_at": "2026-12-21T08:52:35+09:00",
+      "listed_until": "2026-12-28T08:52:35+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/8ecad396a802.html",
+      "has_image": true
+    },
+    {
+      "id": "886fdea74b3a",
+      "title": "삼양 불닭볶음면 140g X 15개",
+      "category": "식품",
+      "mall": "쿠팡",
+      "price_krw": 11300,
+      "naver_price_krw": 16610,
+      "difference_krw": 5310,
+      "shipping_fee_krw": null,
+      "conditions": [
+        "쿠폰"
+      ],
+      "pack": {
+        "size": "140g",
+        "count": 15,
+        "each_krw": 753
+      },
+      "collected_at": "2026-12-21T02:31:59+09:00",
+      "listed_until": "2026-12-28T02:31:59+09:00",
+      "partner": "쿠팡 파트너스",
+      "url": "https://ssantime.com/deals/886fdea74b3a.html",
+      "has_image": true
+    },
+    {
+      "id": "e631651071f5",
+      "title": "필립스 에브니아 32M2N5800 4K IPS 모니터",
+      "category": "전자",
+      "mall": "쿠팡",
+      "price_krw": 449700,
+      "naver_price_krw": 483550,
+      "difference_krw": 33850,
+      "shipping_fee_krw": null,
+      "conditions": [
+        "카드"
+      ],
+      "pack": null,
+      "collected_at": "2026-12-20T21:21:19+09:00",
+      "listed_until": "2026-12-27T21:21:19+09:00",
+      "partner": "쿠팡 파트너스",
+      "url": "https://ssantime.com/deals/e631651071f5.html",
+      "has_image": true
+    },
+    {
+      "id": "fa4760891973",
+      "title": "레이저 블랙샤크 V2 PRO 2023 국내정발",
+      "category": "전자",
+      "mall": "G마켓",
+      "price_krw": 179000,
+      "naver_price_krw": 250840,
+      "difference_krw": 71840,
+      "shipping_fee_krw": null,
+      "conditions": [
+        "카드",
+        "멤버십",
+        "쿠폰"
+      ],
+      "pack": null,
+      "collected_at": "2026-12-20T18:20:09+09:00",
+      "listed_until": "2026-12-27T18:20:09+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/fa4760891973.html",
+      "has_image": true
+    },
+    {
+      "id": "e394d0380ea1",
+      "title": "경기 안성쌀 참드림 10kg 특등급",
+      "category": "식품",
+      "mall": "G마켓",
+      "price_krw": 32990,
+      "naver_price_krw": 36150,
+      "difference_krw": 3160,
+      "shipping_fee_krw": null,
+      "conditions": [
+        "카드",
+        "쿠폰"
+      ],
+      "pack": null,
+      "collected_at": "2026-12-20T14:39:01+09:00",
+      "listed_until": "2026-12-27T14:39:01+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/e394d0380ea1.html",
+      "has_image": true
+    },
+    {
+      "id": "c5a095a5f04e",
+      "title": "클룹 애사비소다 오리지널 500ml 12개",
+      "category": "식품",
+      "mall": "쿠팡",
+      "price_krw": 11200,
+      "naver_price_krw": 16500,
+      "difference_krw": 5300,
+      "shipping_fee_krw": null,
+      "conditions": [
+        "멤버십"
+      ],
+      "pack": {
+        "size": "500ml",
+        "count": 12,
+        "each_krw": 933
+      },
+      "collected_at": "2026-12-20T14:38:50+09:00",
+      "listed_until": "2026-12-27T14:38:50+09:00",
+      "partner": "쿠팡 파트너스",
+      "url": "https://ssantime.com/deals/c5a095a5f04e.html",
+      "has_image": true
+    },
+    {
+      "id": "01d9f058021c",
+      "title": "그린너트 하루견과 스마트플러스 18g 100봉",
+      "category": "식품",
+      "mall": "11번가",
+      "price_krw": 26730,
+      "naver_price_krw": 31420,
+      "difference_krw": 4690,
+      "shipping_fee_krw": null,
+      "conditions": [
+        "쿠폰"
+      ],
+      "pack": {
+        "size": "18g",
+        "count": 100,
+        "each_krw": 267
+      },
+      "collected_at": "2026-12-20T00:17:02+09:00",
+      "listed_until": "2026-12-27T00:17:02+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/01d9f058021c.html",
+      "has_image": true
+    },
+    {
+      "id": "d891bd0a96ff",
+      "title": "bang 에너지 피치 망고향 드링크, 355ml, 48개",
+      "category": "식품",
+      "mall": "쿠팡",
+      "price_krw": 31700,
+      "naver_price_krw": 41800,
+      "difference_krw": 10100,
+      "shipping_fee_krw": null,
+      "conditions": [],
+      "pack": {
+        "size": "355ml",
+        "count": 48,
+        "each_krw": 660
+      },
+      "collected_at": "2026-12-19T21:30:56+09:00",
+      "listed_until": "2026-12-26T21:30:56+09:00",
+      "partner": "쿠팡 파트너스",
+      "url": "https://ssantime.com/deals/d891bd0a96ff.html",
+      "has_image": true
+    },
+    {
+      "id": "1a344c52d85f",
+      "title": "뿌셔뿌셔 불고기맛, 90g, 24개",
+      "category": "식품",
+      "mall": "쿠팡",
+      "price_krw": 12920,
+      "naver_price_krw": 17220,
+      "difference_krw": 4300,
+      "shipping_fee_krw": null,
+      "conditions": [
+        "쿠폰",
+        "멤버십"
+      ],
+      "pack": {
+        "size": "90g",
+        "count": 24,
+        "each_krw": 538
+      },
+      "collected_at": "2026-12-19T21:30:33+09:00",
+      "listed_until": "2026-12-26T21:30:33+09:00",
+      "partner": "쿠팡 파트너스",
+      "url": "https://ssantime.com/deals/1a344c52d85f.html",
+      "has_image": true
+    },
+    {
+      "id": "567fccc790d9",
+      "title": "농심 자갈치 141g 8개",
+      "category": "식품",
+      "mall": "쿠팡",
+      "price_krw": 12080,
+      "naver_price_krw": 16640,
+      "difference_krw": 4560,
+      "shipping_fee_krw": null,
+      "conditions": [
+        "쿠폰"
+      ],
+      "pack": {
+        "size": "141g",
+        "count": 8,
+        "each_krw": 1510
+      },
+      "collected_at": "2026-12-19T21:30:30+09:00",
+      "listed_until": "2026-12-26T21:30:30+09:00",
+      "partner": "쿠팡 파트너스",
+      "url": "https://ssantime.com/deals/567fccc790d9.html",
+      "has_image": true
+    },
+    {
+      "id": "b36887179183",
+      "title": "bang 에너지 체리 바닐라 드링크, 355ml, 24개",
+      "category": "식품",
+      "mall": "쿠팡",
+      "price_krw": 18850,
+      "naver_price_krw": 22260,
+      "difference_krw": 3410,
+      "shipping_fee_krw": null,
+      "conditions": [],
+      "pack": {
+        "size": "355ml",
+        "count": 24,
+        "each_krw": 785
+      },
+      "collected_at": "2026-12-19T20:22:10+09:00",
+      "listed_until": "2026-12-26T20:22:10+09:00",
+      "partner": "쿠팡 파트너스",
+      "url": "https://ssantime.com/deals/b36887179183.html",
+      "has_image": true
+    }
+  ]
+}

@@ -12,6 +12,7 @@
   </script>
 <link rel="stylesheet" href="/coupons/coupon.css?v=1">
 <script defer src="/coupons/coupon.js?v=1"></script>
+  <script defer src="/ai/search.js?v=1"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="only light">
   <meta name="robots" content="max-image-preview:large">
@@ -47,11 +48,14 @@
         <span class="brand-tag" aria-hidden="true">↓</span>
         <h1 class="brand-name"><span class="wm-time">싼타임</span><span class="wm-deal">핫딜</span></h1>
       </div>
-      <a class="coupon-hub-link" href="/coupons/" data-coupon-link="home">할인코드</a>
+      <nav class="home-tools" aria-label="쇼핑 도구">
+        <a class="ai-link" href="/ai/">AI 쇼핑</a>
+        <a class="coupon-hub-link" href="/coupons/" data-coupon-link="home">할인코드</a>
+      </nav>
     </div>
     <p class="lead">네이버보다 <b class="lead-em">싼</b> 핫딜만</p>
     <p class="lead-sub">네이버 최저가와 비교해 <b>더 싼 것</b>만 골라드려요.</p>
-    <p class="updated">지금 네이버보다 싼 딜 <span class="deal-count" id="deal-count">284개</span>를 엄선했어요 · <time id="updated-at" datetime="2026-12-26T08:22:51.306086+00:00" data-now>최근 딜 2026.12.26 08:22 등록</time></p>
+    <p class="updated">지금 네이버보다 싼 딜 <span class="deal-count" id="deal-count">283개</span>를 엄선했어요 · <time id="updated-at" datetime="2026-12-26T10:31:11.280687+00:00" data-now>최근 딜 2026.12.26 10:31 등록</time></p>
     <p class="time-note">⏱ 핫딜은 시점에 따라 가격·재고가 빠르게 바뀌거나 마감될 수 있어요.</p>
     <div id="home-banner">
     <div class="push-wrap push-wrap--index" data-push-wrap>
@@ -83,28 +87,70 @@
     </div>
     <div class="chips" role="group" aria-label="카테고리 필터">
       <a class="chip chip--active" href="./" data-cat-chip="" aria-current="true">전체</a>
-      <a class="chip" href="category/food.html" data-cat-chip="식품">식품<span class="chip-n">131</span></a>
+      <a class="chip" href="category/food.html" data-cat-chip="식품">식품<span class="chip-n">129</span></a>
       <a class="chip" href="category/digital.html" data-cat-chip="전자">전자<span class="chip-n">62</span></a>
-      <a class="chip" href="category/fashion.html" data-cat-chip="패션">패션<span class="chip-n">46</span></a>
-      <a class="chip" href="category/living.html" data-cat-chip="생활">생활<span class="chip-n">32</span></a>
+      <a class="chip" href="category/fashion.html" data-cat-chip="패션">패션<span class="chip-n">48</span></a>
+      <a class="chip" href="category/living.html" data-cat-chip="생활">생활<span class="chip-n">31</span></a>
       <a class="chip" href="category/etc.html" data-cat-chip="기타">기타<span class="chip-n">13</span></a>
     </div>
     <div class="chips" role="group" aria-label="판매몰 필터">
       <button class="chip chip--active" type="button" data-mall-chip="" aria-pressed="true">전체</button>
-      <button class="chip" type="button" data-mall-chip="네이버 스마트스토어" aria-pressed="false">네이버 스마트스토어<span class="chip-n">55</span></button>
-      <button class="chip" type="button" data-mall-chip="롯데ON" aria-pressed="false">롯데ON<span class="chip-n">52</span></button>
+      <button class="chip" type="button" data-mall-chip="네이버 스마트스토어" aria-pressed="false">네이버 스마트스토어<span class="chip-n">54</span></button>
+      <button class="chip" type="button" data-mall-chip="롯데ON" aria-pressed="false">롯데ON<span class="chip-n">54</span></button>
       <button class="chip" type="button" data-mall-chip="쿠팡" aria-pressed="false">쿠팡<span class="chip-n">36</span></button>
       <button class="chip" type="button" data-mall-chip="G마켓" aria-pressed="false">G마켓<span class="chip-n">19</span></button>
       <button class="chip" type="button" data-mall-chip="11번가" aria-pressed="false">11번가<span class="chip-n">18</span></button>
-      <button class="chip" type="button" data-mall-chip="카카오 스토어" aria-pressed="false">카카오 스토어<span class="chip-n">17</span></button>
+      <button class="chip" type="button" data-mall-chip="카카오 스토어" aria-pressed="false">카카오 스토어<span class="chip-n">16</span></button>
     </div>
   </div>
   <ul class="deal-grid" id="deal-grid">
+    <li class="card" data-pct="7" data-price="589200" data-gap="50000" data-ts="2026-12-26T10:31:11.280687+00:00" data-mall="롯데ON" data-category="패션" data-promo-card="" data-title="[롯데백화점] 노스페이스 남성 히말라얀 파카 rds 다운 (589,200원/무료) [롯데백화점]노스페이스남성히말라얀파카rds다운(589,200원/무료) ㄹㄷㅂㅎㅈㄴㅅㅍㅇㅅㄴㅅㅎㅁㄹㅇㅍㅋㄷㅇㅇㅁㄹ" data-search="[롯데백화점] 노스페이스 남성 히말라얀 파카 rds 다운 (589,200원/무료) 롯데on 노스페이스 the north face 히말라얀 파카 히말라야 파카 rds 다운 구스다운 고어텍스 summit series 남성 패딩 다운 파카 [롯데백화점]노스페이스남성히말라얀파카rds다운(589,200원/무료)롯데on노스페이스thenorthface히말라얀파카히말라야파카rds다운구스다운고어텍스summitseries남성패딩다운파카 ㄹㄷㅂㅎㅈㄴㅅㅍㅇㅅㄴㅅㅎㅁㄹㅇㅍㅋㄷㅇㅇㅁㄹㄹㄷㄴㅅㅍㅇㅅㅎㅁㄹㅇㅍㅋㅎㅁㄹㅇㅍㅋㄷㅇㄱㅅㄷㅇㄱㅇㅌㅅㄴㅅㅍㄷㄷㅇㅍㅋ" data-id="450ac2a8dfd9">
+      <button class="fav-btn" type="button" hidden data-fav="450ac2a8dfd9" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
+      <a class="card-link" href="https://ssantime.com/deals/450ac2a8dfd9.html">
+        <div class="thumb-wrap">
+        <img class="thumb" src="https://ssantime.com/img/450ac2a8dfd9.jpg" alt="노스페이스 남성 히말라얀 파카 RDS 다운" fetchpriority="high" decoding="async" onerror="this.classList.add('thumb--broken');this.removeAttribute('src');">
+        <span class="card-badge card-badge--soft" aria-label="네이버 최저가 대비 7% 저렴">7%<span class="off">↓</span></span>
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">노스페이스 남성 히말라얀 파카 RDS 다운</h2>
+          <div class="card-prices">
+          <div class="card-deal">589,200<span class="won">원</span></div>
+          <div class="card-save"><span class="save-basis">네이버 최저가보다</span><b>−50,000원</b></div>
+          <div class="card-lprice">네이버 <s>639,200</s>원</div>
+          </div>
+          <div class="card-foot">
+            <span class="card-mall card-mall--sell">롯데ON</span>
+            <time class="card-ago" datetime="2026-12-26T10:31:11.280687+00:00" data-ago="2026-12-26T10:31:11.280687+00:00">12-26</time>
+          </div>
+        </div>
+      </a>
+    </li>
+    <li class="card" data-pct="22" data-price="48980" data-gap="14620" data-ts="2026-12-26T10:31:13.946544+00:00" data-mall="롯데ON" data-category="패션" data-promo-card="" data-title="[롯데온] 커스텀멜로우 루즈핏 코튼팬츠 (48,980원/무료) [롯데온]커스텀멜로우루즈핏코튼팬츠(48,980원/무료) ㄹㄷㅇㅋㅅㅌㅁㄹㅇㄹㅈㅍㅋㅌㅍㅊㅇㅁㄹ" data-search="[롯데온] 커스텀멜로우 루즈핏 코튼팬츠 (48,980원/무료) 롯데on 커스텀멜로우 customellow 코튼팬츠 루즈핏 면바지 슬랙스 와이드팬츠 셋업팬츠 블랙팬츠 [롯데온]커스텀멜로우루즈핏코튼팬츠(48,980원/무료)롯데on커스텀멜로우customellow코튼팬츠루즈핏면바지슬랙스와이드팬츠셋업팬츠블랙팬츠 ㄹㄷㅇㅋㅅㅌㅁㄹㅇㄹㅈㅍㅋㅌㅍㅊㅇㅁㄹㄹㄷㅋㅅㅌㅁㄹㅇㅋㅌㅍㅊㄹㅈㅍㅁㅂㅈㅅㄹㅅㅇㅇㄷㅍㅊㅅㅇㅍㅊㅂㄹㅍㅊ" data-id="b49a397ae233">
+      <button class="fav-btn" type="button" hidden data-fav="b49a397ae233" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
+      <a class="card-link" href="https://ssantime.com/deals/b49a397ae233.html">
+        <div class="thumb-wrap">
+        <img class="thumb" src="https://ssantime.com/img/b49a397ae233.jpg" alt="커스텀멜로우 루즈핏 코튼팬츠" decoding="async" onerror="this.classList.add('thumb--broken');this.removeAttribute('src');">
+        <span class="card-badge" aria-label="네이버 최저가 대비 22% 저렴">22%<span class="off">↓</span></span>
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">커스텀멜로우 루즈핏 코튼팬츠</h2>
+          <div class="card-prices">
+          <div class="card-deal">48,980<span class="won">원</span></div>
+          <div class="card-save"><span class="save-basis">네이버 최저가보다</span><b>−14,620원</b></div>
+          <div class="card-lprice">네이버 <s>63,600</s>원</div>
+          </div>
+          <div class="card-foot">
+            <span class="card-mall card-mall--sell">롯데ON</span>
+            <time class="card-ago" datetime="2026-12-26T10:31:13.946544+00:00" data-ago="2026-12-26T10:31:13.946544+00:00">12-26</time>
+          </div>
+        </div>
+      </a>
+    </li>
     <li class="card" data-pct="26" data-price="12920" data-gap="4580" data-ts="2026-12-26T08:22:51.306086+00:00" data-mall="카카오 스토어" data-category="생활" data-promo-card="" data-title="[카카오] 두피케어 맥주효모 샴푸 1000ml 2개 (12,920원/무배) [카카오]두피케어맥주효모샴푸1000ml2개(12,920원/무배) ㅋㅋㅇㄷㅍㅋㅇㅁㅈㅎㅁㅅㅍㄱㅇㅁㅂ" data-search="[카카오] 두피케어 맥주효모 샴푸 1000ml 2개 (12,920원/무배) 카카오 스토어 뷰카 vuca 맥주효모샴푸 두피샴푸 두피케어 샴푸 맥주효모 대용량샴푸 탈모샴푸 beer yeast shampoo [카카오]두피케어맥주효모샴푸1000ml2개(12,920원/무배)카카오스토어뷰카vuca맥주효모샴푸두피샴푸두피케어샴푸맥주효모대용량샴푸탈모샴푸beeryeastshampoo ㅋㅋㅇㄷㅍㅋㅇㅁㅈㅎㅁㅅㅍㄱㅇㅁㅂㅋㅋㅇㅅㅌㅇㅂㅋㅁㅈㅎㅁㅅㅍㄷㅍㅅㅍㄷㅍㅋㅇㅅㅍㅁㅈㅎㅁㄷㅇㄹㅅㅍㅌㅁㅅㅍ" data-id="1a8f9e3ae4b4">
       <button class="fav-btn" type="button" hidden data-fav="1a8f9e3ae4b4" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/1a8f9e3ae4b4.html">
         <div class="thumb-wrap">
-        <img class="thumb" src="https://ssantime.com/img/1a8f9e3ae4b4.jpg" alt="두피케어 맥주효모 샴푸 1000ml 2개" fetchpriority="high" decoding="async" onerror="this.classList.add('thumb--broken');this.removeAttribute('src');">
+        <img class="thumb" src="https://ssantime.com/img/1a8f9e3ae4b4.jpg" alt="두피케어 맥주효모 샴푸 1000ml 2개" decoding="async" onerror="this.classList.add('thumb--broken');this.removeAttribute('src');">
         <span class="card-badge" aria-label="네이버 최저가 대비 26% 저렴">26%<span class="off">↓</span></span>
         </div>
         <div class="card-body">
@@ -146,7 +192,7 @@
       <button class="fav-btn" type="button" hidden data-fav="ea6949cccd19" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/ea6949cccd19.html">
         <div class="thumb-wrap">
-        <img class="thumb" src="https://ssantime.com/img/ea6949cccd19.jpg" alt="투썸 케이크 교환권" decoding="async" onerror="this.classList.add('thumb--broken');this.removeAttribute('src');">
+        <img class="thumb" src="https://ssantime.com/img/ea6949cccd19.jpg" alt="투썸 케이크 교환권" loading="lazy" decoding="async" onerror="this.classList.add('thumb--broken');this.removeAttribute('src');">
         <span class="card-badge" aria-label="네이버 최저가 대비 22% 저렴">22%<span class="off">↓</span></span>
         </div>
         <div class="card-body">
@@ -167,7 +213,7 @@
       <button class="fav-btn" type="button" hidden data-fav="595f63dc8534" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
       <a class="card-link" href="https://ssantime.com/deals/595f63dc8534.html">
         <div class="thumb-wrap">
-        <img class="thumb" src="https://ssantime.com/img/595f63dc8534.jpg" alt="돌체구스토 지니오S 터치 커피머신 그레이 홀리데이 패키지" decoding="async" onerror="this.classList.add('thumb--broken');this.removeAttribute('src');">
+        <img class="thumb" src="https://ssantime.com/img/595f63dc8534.jpg" alt="돌체구스토 지니오S 터치 커피머신 그레이 홀리데이 패키지" loading="lazy" decoding="async" onerror="this.classList.add('thumb--broken');this.removeAttribute('src');">
         <span class="card-badge" aria-label="네이버 최저가 대비 30% 저렴">30%<span class="off">↓</span></span>
         </div>
         <div class="card-body">
@@ -222,27 +268,6 @@
           <div class="card-foot">
             <span class="card-mall card-mall--sell">29CM</span>
             <time class="card-ago" datetime="2026-12-26T06:57:05.136750+00:00" data-ago="2026-12-26T06:57:05.136750+00:00">12-26</time>
-          </div>
-        </div>
-      </a>
-    </li>
-    <li class="card" data-pct="30" data-price="7300" data-gap="3200" data-ts="2026-12-26T06:58:17.578028+00:00" data-mall="네이버 스마트스토어" data-category="생활" data-promo-card="naver" data-title="국내생산 핫팩 150g 20팩 네이버멤버십 국내생산핫팩150g20팩네이버멤버십 ㄱㄴㅅㅅㅎㅍㅍㄴㅇㅂㅁㅂㅅ" data-search="국내생산 핫팩 150g 20팩 네이버멤버십 네이버 스마트스토어 따숩냥 핫팩 손난로 150g 국내생산 보온대 캠핑용 꿈드래 대용량 국내생산핫팩150g20팩네이버멤버십네이버스마트스토어따숩냥핫팩손난로150g국내생산보온대캠핑용꿈드래대용량 ㄱㄴㅅㅅㅎㅍㅍㄴㅇㅂㅁㅂㅅㄴㅇㅂㅅㅁㅌㅅㅌㅇㄸㅅㄴㅎㅍㅅㄴㄹㄱㄴㅅㅅㅂㅇㄷㅋㅍㅇㄲㄷㄹㄷㅇㄹ" data-id="e20791a856b1">
-      <button class="fav-btn" type="button" hidden data-fav="e20791a856b1" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
-      <a class="card-link" href="https://ssantime.com/deals/e20791a856b1.html">
-        <div class="thumb-wrap">
-        <img class="thumb" src="https://ssantime.com/img/e20791a856b1.jpg" alt="국내생산 핫팩 150g 20팩 네이버" loading="lazy" decoding="async" onerror="this.classList.add('thumb--broken');this.removeAttribute('src');">
-        <span class="card-badge" aria-label="네이버 최저가 대비 30% 저렴">30%<span class="off">↓</span></span>
-        </div>
-        <div class="card-body">
-          <h2 class="card-title">국내생산 핫팩 150g 20팩 네이버</h2>
-          <div class="card-prices">
-          <div class="card-deal">7,300<span class="won">원</span></div>
-          <div class="card-save"><span class="save-basis">네이버 최저가보다</span><b>−3,200원</b></div>
-          <div class="card-lprice">네이버 <s>10,500</s>원</div>
-          </div>
-          <div class="card-foot">
-            <span class="card-mall card-mall--sell">네이버 스마트스토어</span>
-            <time class="card-ago" datetime="2026-12-26T06:58:17.578028+00:00" data-ago="2026-12-26T06:58:17.578028+00:00">12-26</time>
           </div>
         </div>
       </a>
@@ -2179,27 +2204,6 @@
         </div>
       </a>
     </li>
-    <li class="card" data-pct="20" data-price="67300" data-gap="16850" data-ts="2026-12-23T13:41:03.540009+00:00" data-mall="29CM" data-category="패션" data-promo-card="" data-title="커버낫 c 로고 숏 푸퍼 다운 커버낫c로고숏푸퍼다운 ㅋㅂㄴㄹㄱㅅㅍㅍㄷㅇ" data-search="커버낫 c 로고 숏 푸퍼 다운 29cm 커버낫 covernat 푸퍼 다운점퍼 숏푸퍼 패딩 c로고 다운 겨울자켓 커버낫c로고숏푸퍼다운29cm커버낫covernat푸퍼다운점퍼숏푸퍼패딩c로고다운겨울자켓 ㅋㅂㄴㄹㄱㅅㅍㅍㄷㅇㅋㅂㄴㅍㅍㄷㅇㅈㅍㅅㅍㅍㅍㄷㄹㄱㄷㅇㄱㅇㅈㅋ" data-id="5286c56dd0f4">
-      <button class="fav-btn" type="button" hidden data-fav="5286c56dd0f4" aria-label="찜하기" aria-pressed="false"><span class="fav-ico" aria-hidden="true">♡</span></button>
-      <a class="card-link" href="https://ssantime.com/deals/5286c56dd0f4.html">
-        <div class="thumb-wrap">
-        <img class="thumb" src="https://ssantime.com/img/5286c56dd0f4.jpg" alt="커버낫 C 로고 숏 푸퍼 다운" loading="lazy" decoding="async" onerror="this.classList.add('thumb--broken');this.removeAttribute('src');">
-        <span class="card-badge" aria-label="네이버 최저가 대비 20% 저렴">20%<span class="off">↓</span></span>
-        </div>
-        <div class="card-body">
-          <h2 class="card-title">커버낫 C 로고 숏 푸퍼 다운</h2>
-          <div class="card-prices">
-          <div class="card-deal">67,300<span class="won">원</span></div>
-          <div class="card-save"><span class="save-basis">네이버 최저가보다</span><b>−16,850원</b></div>
-          <div class="card-lprice">네이버 <s>84,150</s>원</div>
-          </div>
-          <div class="card-foot">
-            <span class="card-mall card-mall--sell">29CM</span>
-            <time class="card-ago" datetime="2026-12-23T13:41:03.540009+00:00" data-ago="2026-12-23T13:41:03.540009+00:00">12-23</time>
-          </div>
-        </div>
-      </a>
-    </li>
   </ul>
   <div class="no-results" id="no-results" hidden>
     <p class="no-results-msg"><b class="no-results-q" id="no-results-q"></b> 딜은 아직 없어요.</p>
@@ -2214,8 +2218,8 @@
 
   </div>
   <div class="more-wrap">
-    <button class="more-btn" id="more-btn" type="button" hidden data-rest="cards-rest.html" data-rest-count="184" data-page-size="100">
-      딜 더 보기 <span class="more-rest">184개 남음</span>
+    <button class="more-btn" id="more-btn" type="button" hidden data-rest="cards-rest.html" data-rest-count="183" data-page-size="100">
+      딜 더 보기 <span class="more-rest">183개 남음</span>
     </button>
     <p class="more-hint" id="more-hint" hidden>불러오는 중…</p>
   </div>

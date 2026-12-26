@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-3N8JQ3GBDV"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-3N8JQ3GBDV');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>싼타임 AI 쇼핑 · 내 조건에 맞는 핫딜 비교</title>
+  <meta name="description" content="상품명과 예산을 넣고 네이버 비교가, 배송비와 묶음 단가를 살펴보세요. 피클이나 ChatGPT에 물어볼 질문과 상품 정보를 복사할 수 있어요.">
+  <link rel="canonical" href="https://ssantime.com/ai/">
+  <link id="feed-link" rel="alternate" type="application/json" href="https://ssantime.com/agents/deals.json">
+  <link rel="icon" href="/favicon.svg">
+  <link rel="stylesheet" href="/ai/shopping.css?v=1">
+  <script defer src="/ai/search.js?v=1"></script>
+  <script defer src="/ai/shopping.js?v=1"></script>
+</head>
+<body>
+<header><a class="brand" href="/"><span aria-hidden="true">↓</span>싼타임</a><a href="/">핫딜 전체 보기 →</a></header>
+<main>
+  <section class="intro">
+    <span class="eyebrow">AI 쇼핑</span>
+    <h1>내 조건에 맞는 핫딜 찾기</h1>
+    <p>핫딜을 찾고 피클이나 ChatGPT에 비교를 맡겨보세요.</p>
+  </section>
+  <form id="filters" role="search" autocomplete="off">
+    <div class="inputs">
+      <label>상품명 또는 판매처<input id="query" type="search" maxlength="100" placeholder="예) 라면, 닥터페퍼, 쿠팡"></label>
+      <label>카테고리<select id="category"><option value="">전체</option><option>전자</option><option>식품</option><option>생활</option><option>패션</option><option>기타</option></select></label>
+      <label>배송비 포함 예산<span class="money"><input id="budget" inputmode="numeric" maxlength="13" placeholder="제한 없음" aria-describedby="hint"><span>원</span></span></label>
+    </div>
+    <div id="examples" aria-label="추천 검색어"></div>
+    <div class="checks">
+      <label><input id="free" type="checkbox">무료배송만</label>
+      <label><input id="plain" type="checkbox">할인 조건 표시 상품 제외</label>
+      <details id="packs">
+        <summary>묶음 식품 비교</summary>
+        <div>
+          <label>낱개 규격<select id="size"><option value="">전체 규격</option></select></label>
+          <label>최소 수량<input id="count" type="number" min="1" max="999" placeholder="제한 없음" inputmode="numeric"></label>
+        </div>
+        <p>규격을 고르면 낱개 가격순으로 볼 수 있어요. 같은 종류의 상품끼리 비교하세요.</p>
+      </details>
+      <button type="reset" class="reset">초기화</button>
+    </div>
+    <p id="hint">예산을 입력하면 배송비 미확인 상품은 빠져요.</p>
+  </form>
+  <div class="layout">
+    <aside id="assistant" hidden>
+      <h2><span aria-hidden="true">✦</span> 내 AI에 물어보기</h2>
+      <p id="summary"></p>
+      <button id="copy" type="button">질문과 상품 정보 복사</button>
+      <p id="copy-state" role="status"></p>
+      <details id="preview">
+        <summary>질문 미리보기와 사용법</summary>
+        <textarea readonly id="prompt" rows="9" aria-label="AI에 보낼 질문"></textarea>
+        <p class="small">복사한 내용을 AI 채팅창에 직접 붙여 넣으세요. 자동으로 전송되지 않아요.</p>
+        <div class="external">
+          <a href="https://apps.apple.com/kr/app/id6795790129" target="_blank" rel="noopener noreferrer">피클 앱스토어 ↗</a>
+          <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">ChatGPT ↗</a>
+        </div>
+      </details>
+    </aside>
+    <section class="results" aria-labelledby="result-heading">
+      <div class="bar">
+        <h2 id="result-heading" aria-live="polite">상품 불러오는 중</h2>
+        <select id="sort" aria-label="정렬 기준">
+          <option value="recent">최신순</option>
+          <option value="price">낮은 가격순</option>
+          <option id="sort-unit" value="each" disabled>낱개 가격순</option>
+        </select>
+      </div>
+      <p class="small" id="updated"></p>
+      <p class="small">제휴 상품 구매 시 싼타임이 수수료를 받을 수 있어요.</p>
+      <p class="small">수집가와 다를 수 있어요. 최종가는 판매처에서 확인하세요.</p>
+      <noscript><a href="/agents/">자바스크립트 없이 상품 목록 보기</a></noscript>
+      <div id="empty" hidden>
+        <h3>조건에 맞는 제휴 상품이 없어요</h3>
+        <p id="unknown"></p>
+        <p>검색어나 예산을 바꿔 보세요. 싼타임 앱에서는 새 상품을 키워드로 알려드려요.</p>
+        <a href="https://play.google.com/store/apps/details?id=com.ssantime.app" id="alert" rel="noopener">Android 앱에서 키워드 알림 설정 →</a>
+        <p class="small">알림에는 예산과 배송 조건이 적용되지 않아요.</p>
+      </div>
+      <div id="error" hidden role="alert"><p></p><button type="button" id="reload">다시 불러오기</button></div>
+      <ol id="items"></ol>
+      <button id="more" type="button" hidden>더 보기</button>
+    </section>
+  </div>
+</main>
+<footer><a href="/agents/">AI용 상품 목록과 사용법</a> · <a href="/guide.html">가격 비교 기준</a>    <p class="affiliate-notice">이 사이트는 쿠팡 파트너스, 애드픽 등 제휴 마케팅 활동의 일환으로, 이에 따라 일정액의 수수료를 제공받을 수 있습니다.</p>
+</footer>
+</body>
+</html>

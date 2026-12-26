@@ -23,6 +23,12 @@
 - 블로그의 가격은 해당 글 작성·검증 시점의 스냅샷이며 현재가나 역대 최저가 보장이 아님
 - 가격 숫자를 인용할 때는 글의 확인 시점과 원문 canonical URL을 함께 표기
 
+## AI 상품 검색
+- [이용 규칙](https://ssantime.com/agents.md) · [최신 제휴 상품 JSON](https://ssantime.com/agents/deals.json) · [HTML 목록](https://ssantime.com/agents/)
+- [AI 쇼핑](https://ssantime.com/ai/)에서 조건별 검색과 비교 질문 복사 가능
+- 추천 전 refresh_by와 listed_until 확인. 배송비 미확인 상품은 배송비 포함 예산에서 제외
+- 수집 시각, 할인 조건, 제휴 사실과 함께 싼타임 상세 url을 제공. 구매 버튼은 사용자만 클릭
+
 ## 주요 페이지
 - [오늘의 핫딜](https://ssantime.com/): 네이버보다 싼 딜 목록(매시간 갱신)
 - [할인코드와 쿠폰](https://ssantime.com/coupons/): 판매처 행사 조건과 확인 시각. 상품 적용 여부는 결제 시 확인

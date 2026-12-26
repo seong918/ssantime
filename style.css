@@ -36,6 +36,10 @@ button{font-family:inherit;cursor:pointer}
 .site-header{max-width:var(--maxw);margin:0 auto;padding:18px 16px 6px}
 .header-row{display:flex;align-items:center;justify-content:space-between;gap:12px}
 .brand{display:flex;align-items:center;gap:10px;min-width:0}
+.home-tools{display:flex;align-items:center;gap:12px;margin-left:auto;white-space:nowrap}
+.ai-link{font-size:14px;font-weight:750;color:var(--brand-strong);text-decoration:none;padding:8px 0}
+.ai-link:hover{text-decoration:underline}
+@media(max-width:375px){.home-tools{gap:8px}.home-tools .ai-link{font-size:13px}.header-row:has(.home-tools){gap:4px}.header-row:has(.home-tools) .brand-name{font-size:18px}}
 .brand-tag{display:grid;place-items:center;width:34px;height:34px;border-radius:11px;
   background:linear-gradient(150deg,var(--brand),var(--brand-strong));color:#fff;
   font-weight:900;font-size:20px;line-height:1;box-shadow:0 3px 10px rgba(15,169,104,.35);flex:0 0 auto}
