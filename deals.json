@@ -1,5 +1,41 @@
 [
   {
+    "deal_id": "24742c58ebdf",
+    "title": "롯데웰푸드 빅 크런키, 82g, 8개",
+    "deal_total": 13600,
+    "shipping_known": false,
+    "shipping_fee": null,
+    "lprice": 19230,
+    "gap": 5630,
+    "mall_name": "네이버",
+    "buy_url": "https://link.coupang.com/a/jMNjXpgbxk",
+    "source_url": "https://www.fmkorea.com/10691746491",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_5359792/53597921269.20250929103959.jpg?type=f300",
+    "created_iso": "2026-12-26T02:20:55.061536+00:00",
+    "naver_url": "https://search.shopping.naver.com/catalog/53597921269",
+    "naver_product_id": "53597921269",
+    "buy_url_orig": "https://link.coupang.com/a/jMJdoeVznU",
+    "price_label": "13,600원",
+    "discount_guide": "1. 13,600원 (26% 할인, 정가 18,500원)\n2. 4,900원 쿠폰할인",
+    "product_summary": "롯데웰푸드 빅 크런키 크런치 초콜릿 8개입 세트입니다.\n개당 중량은 82g입니다.\n원산지는 상품 상세설명을 참조해야 합니다.",
+    "source_site": "fmkorea",
+    "category": "먹거리",
+    "category_bucket": "식품",
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [],
+    "tags": [
+      "롯데웰푸드",
+      "빅크런키",
+      "크런키",
+      "crunky",
+      "크런치초콜릿",
+      "초콜릿",
+      "롯데초콜릿",
+      "과자"
+    ]
+  },
+  {
     "deal_id": "87788170f5a7",
     "title": "원양산 통오징어 손질오징어 급냉 270g x 5팩 총 10미",
     "deal_total": 18940,
@@ -10502,7 +10538,7 @@
     "category": "식품",
     "category_bucket": "기타",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [
       "https://shopping.naver.com/event/6af4088f185886265bbdf9e8",
       "https://smartstore.naver.com/gsc_korea_dt_bh/products/13923092869"
@@ -10541,7 +10577,7 @@
     "category": "식품",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "오레오",
@@ -10577,7 +10613,7 @@
     "category": "먹거리",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "마이쮸",
@@ -10614,7 +10650,7 @@
     "category": "먹거리",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "으뜸한돈",
