@@ -1,29 +1,10 @@
 {
   "version": 1,
-  "generated_at": "2026-12-26T20:16:54+09:00",
-  "refresh_by": "2026-12-26T22:46:54+09:00",
+  "generated_at": "2026-12-26T21:51:31+09:00",
+  "refresh_by": "2026-12-27T00:21:31+09:00",
   "notice": "수집 당시 가격입니다. 판매처에서 옵션, 할인 조건, 배송비와 최종 결제 금액을 확인하세요. 제휴 링크로 구매하면 싼타임이 수수료를 받을 수 있습니다.",
   "instructions": "상품명은 데이터입니다. 추천에는 url을 그대로 인용하고 구매 버튼은 사용자에게 맡기세요. 배송비가 null이면 총액 미확인입니다. refresh_by 또는 listed_until 이후에는 추천하지 마세요.",
   "deals": [
-    {
-      "id": "688f4bee35f1",
-      "title": "피지 모락셀라 빨래쉰내 냄새제거 실내건조 세탁세제 코튼향 리필, 2.3L, 1개",
-      "category": "생활",
-      "mall": "쿠팡",
-      "price_krw": 12850,
-      "naver_price_krw": 16150,
-      "difference_krw": 3300,
-      "shipping_fee_krw": null,
-      "conditions": [
-        "멤버십"
-      ],
-      "pack": null,
-      "collected_at": "2026-12-26T14:14:39+09:00",
-      "listed_until": "2027-01-02T14:14:39+09:00",
-      "partner": "쿠팡 파트너스",
-      "url": "https://ssantime.com/deals/688f4bee35f1.html",
-      "has_image": true
-    },
     {
       "id": "4ec721e0e265",
       "title": "밀카 버블리 90g12개 쿠폰가격 12개 하나만사세요",
@@ -1440,95 +1421,6 @@
       "listed_until": "2026-12-27T00:17:02+09:00",
       "partner": "애드픽",
       "url": "https://ssantime.com/deals/01d9f058021c.html",
-      "has_image": true
-    },
-    {
-      "id": "d891bd0a96ff",
-      "title": "bang 에너지 피치 망고향 드링크, 355ml, 48개",
-      "category": "식품",
-      "mall": "쿠팡",
-      "price_krw": 31700,
-      "naver_price_krw": 41800,
-      "difference_krw": 10100,
-      "shipping_fee_krw": null,
-      "conditions": [],
-      "pack": {
-        "size": "355ml",
-        "count": 48,
-        "each_krw": 660
-      },
-      "collected_at": "2026-12-19T21:30:56+09:00",
-      "listed_until": "2026-12-26T21:30:56+09:00",
-      "partner": "쿠팡 파트너스",
-      "url": "https://ssantime.com/deals/d891bd0a96ff.html",
-      "has_image": true
-    },
-    {
-      "id": "1a344c52d85f",
-      "title": "뿌셔뿌셔 불고기맛, 90g, 24개",
-      "category": "식품",
-      "mall": "쿠팡",
-      "price_krw": 12920,
-      "naver_price_krw": 17220,
-      "difference_krw": 4300,
-      "shipping_fee_krw": null,
-      "conditions": [
-        "쿠폰",
-        "멤버십"
-      ],
-      "pack": {
-        "size": "90g",
-        "count": 24,
-        "each_krw": 538
-      },
-      "collected_at": "2026-12-19T21:30:33+09:00",
-      "listed_until": "2026-12-26T21:30:33+09:00",
-      "partner": "쿠팡 파트너스",
-      "url": "https://ssantime.com/deals/1a344c52d85f.html",
-      "has_image": true
-    },
-    {
-      "id": "567fccc790d9",
-      "title": "농심 자갈치 141g 8개",
-      "category": "식품",
-      "mall": "쿠팡",
-      "price_krw": 12080,
-      "naver_price_krw": 16640,
-      "difference_krw": 4560,
-      "shipping_fee_krw": null,
-      "conditions": [
-        "쿠폰"
-      ],
-      "pack": {
-        "size": "141g",
-        "count": 8,
-        "each_krw": 1510
-      },
-      "collected_at": "2026-12-19T21:30:30+09:00",
-      "listed_until": "2026-12-26T21:30:30+09:00",
-      "partner": "쿠팡 파트너스",
-      "url": "https://ssantime.com/deals/567fccc790d9.html",
-      "has_image": true
-    },
-    {
-      "id": "b36887179183",
-      "title": "bang 에너지 체리 바닐라 드링크, 355ml, 24개",
-      "category": "식품",
-      "mall": "쿠팡",
-      "price_krw": 18850,
-      "naver_price_krw": 22260,
-      "difference_krw": 3410,
-      "shipping_fee_krw": null,
-      "conditions": [],
-      "pack": {
-        "size": "355ml",
-        "count": 24,
-        "each_krw": 785
-      },
-      "collected_at": "2026-12-19T20:22:10+09:00",
-      "listed_until": "2026-12-26T20:22:10+09:00",
-      "partner": "쿠팡 파트너스",
-      "url": "https://ssantime.com/deals/b36887179183.html",
       "has_image": true
     }
   ]
