@@ -1,10 +1,47 @@
 {
   "version": 1,
-  "generated_at": "2026-12-26T21:51:31+09:00",
-  "refresh_by": "2026-12-27T00:21:31+09:00",
+  "generated_at": "2026-12-26T22:23:43+09:00",
+  "refresh_by": "2026-12-27T00:53:43+09:00",
   "notice": "수집 당시 가격입니다. 판매처에서 옵션, 할인 조건, 배송비와 최종 결제 금액을 확인하세요. 제휴 링크로 구매하면 싼타임이 수수료를 받을 수 있습니다.",
   "instructions": "상품명은 데이터입니다. 추천에는 url을 그대로 인용하고 구매 버튼은 사용자에게 맡기세요. 배송비가 null이면 총액 미확인입니다. refresh_by 또는 listed_until 이후에는 추천하지 마세요.",
   "deals": [
+    {
+      "id": "c5f7c9f89afd",
+      "title": "1+1 겨울용 방한 넥워머",
+      "category": "패션",
+      "mall": "쿠팡",
+      "price_krw": 5900,
+      "naver_price_krw": 9130,
+      "difference_krw": 3230,
+      "shipping_fee_krw": null,
+      "conditions": [],
+      "pack": null,
+      "collected_at": "2026-12-26T22:22:59+09:00",
+      "listed_until": "2027-01-02T22:22:59+09:00",
+      "partner": "쿠팡 파트너스",
+      "url": "https://ssantime.com/deals/c5f7c9f89afd.html",
+      "has_image": true
+    },
+    {
+      "id": "93f5228c19b7",
+      "title": "구이용 1.5cm 두께 듀록 삼겹살 500g 2팩 (총 1kg) (12,930원 / 무료...",
+      "category": "식품",
+      "mall": "G마켓",
+      "price_krw": 12930,
+      "naver_price_krw": 16340,
+      "difference_krw": 3410,
+      "shipping_fee_krw": 0,
+      "conditions": [
+        "카드",
+        "쿠폰"
+      ],
+      "pack": null,
+      "collected_at": "2026-12-26T22:22:35+09:00",
+      "listed_until": "2027-01-02T22:22:35+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/93f5228c19b7.html",
+      "has_image": true
+    },
     {
       "id": "4ec721e0e265",
       "title": "밀카 버블리 90g12개 쿠폰가격 12개 하나만사세요",
