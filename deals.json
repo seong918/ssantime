@@ -1,5 +1,41 @@
 [
   {
+    "deal_id": "87788170f5a7",
+    "title": "원양산 통오징어 손질오징어 급냉 270g x 5팩 총 10미",
+    "deal_total": 18940,
+    "shipping_known": false,
+    "shipping_fee": null,
+    "lprice": 21940,
+    "gap": 3000,
+    "mall_name": null,
+    "buy_url": "https://www.lotteon.com/m/product/LO2635364627",
+    "source_url": "https://www.fmkorea.com/10691709488",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_5923303/59233031183.jpg?type=f300",
+    "created_iso": "2026-12-26T01:11:50.182688+00:00",
+    "naver_url": null,
+    "naver_product_id": "59233031183",
+    "buy_url_orig": "",
+    "price_label": "18,940원",
+    "discount_guide": "1. 온누리 7% 혜택 (온누리몰)\n※ 상품가 24,400원 → 나의 혜택가 18,940원",
+    "product_summary": "원양산 통오징어(손질 오징어)를 급속 냉동한 수산물입니다.\n한 팩에 2마리씩 포장되어 5팩, 총 10마리로 구성됩니다.\n팩당 270g, 총 중량은 1,350g입니다.\n내장 등을 손질한 손질 오징어로 제공됩니다.",
+    "source_site": "fmkorea",
+    "category": "먹거리",
+    "category_bucket": "식품",
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [],
+    "tags": [
+      "오징어",
+      "통오징어",
+      "손질오징어",
+      "원양산오징어",
+      "급냉오징어",
+      "냉동오징어",
+      "수산물",
+      "해산물"
+    ]
+  },
+  {
     "deal_id": "bbea18044595",
     "title": "(100매) 허글리 KF94 컬러 새부리형 마스크 데일리핏 슬림핏 라이트핏 덴탈마스크 (7,800원/무배)",
     "deal_total": 7800,
@@ -10615,7 +10651,7 @@
     "category": "식품",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "이디야",
@@ -10652,7 +10688,7 @@
     "category": "의류",
     "category_bucket": "패션",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [
       "https://www.musinsa.com/products/7436084",
       "https://www.musinsa.com/onboarding/engagement/footwearbrandnew"
