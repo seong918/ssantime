@@ -1,5 +1,43 @@
 [
   {
+    "deal_id": "bfdff347a447",
+    "title": "매일야채 고농축 125ml 3종 혼합 24팩",
+    "deal_total": 21900,
+    "shipping_known": false,
+    "shipping_fee": null,
+    "lprice": 25480,
+    "gap": 3580,
+    "mall_name": null,
+    "buy_url": "https://m.nsmall.com/goods/35969812",
+    "source_url": "https://www.fmkorea.com/10694496471",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_5997552/59975528328.jpg?type=f300",
+    "created_iso": "2026-12-27T01:20:29.935463+00:00",
+    "naver_url": null,
+    "naver_product_id": "59975528328",
+    "buy_url_orig": "",
+    "price_label": "21,900원",
+    "discount_guide": null,
+    "product_summary": "매일야채 고농축 야채주스 3종 혼합 세트입니다.\n한 팩당 125ml로 토마토, 당근, 호박 각 8팩씩 총 24팩 구성입니다.\n당류가 함유되어 있어 단맛이 나는 제품입니다.",
+    "source_site": "fmkorea",
+    "category": "먹거리",
+    "category_bucket": "식품",
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [],
+    "tags": [
+      "매일야채",
+      "매일야채 고농축",
+      "야채주스",
+      "채소주스",
+      "토마토주스",
+      "당근주스",
+      "호박주스",
+      "125ml",
+      "24팩",
+      "3종 혼합"
+    ]
+  },
+  {
     "deal_id": "c14c9bc3c004",
     "title": "[광동상회] 꼬소꼬미 200ml 40입 세트(옥수수차20입 + 보리차20입) (19,900원/무료)",
     "deal_total": 19900,
@@ -167,7 +205,7 @@
     "source_site": "quasarzone",
     "category": "생활/식품",
     "category_bucket": "식품",
-    "is_end": false,
+    "is_end": true,
     "is_expired": false,
     "coupon_urls": [],
     "tags": [
@@ -9831,7 +9869,7 @@
     "category": "식품/건강",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "하겐다즈",
@@ -9867,7 +9905,7 @@
     "category": "기타",
     "category_bucket": "전자",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "휴스톰",
@@ -9904,7 +9942,7 @@
     "category": "식품/건강",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "흑돼지",
@@ -9940,7 +9978,7 @@
     "category": "의류",
     "category_bucket": "패션",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "나이키",
@@ -9977,7 +10015,7 @@
     "category": "생활용품",
     "category_bucket": "생활",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "모나리자",
