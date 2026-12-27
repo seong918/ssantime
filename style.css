@@ -323,6 +323,9 @@ button{font-family:inherit;cursor:pointer}
 .row-val{text-align:right}
 .deal-total{font-size:30px;font-weight:900;letter-spacing:-.03em;color:var(--ink)}
 .deal-total .won{font-size:.55em}
+.offer-facts{font-size:14px;font-weight:700;line-height:1.55;word-break:keep-all;overflow-wrap:anywhere;
+  margin:0;padding:8px 0;border-bottom:1px dashed var(--line);text-wrap:balance}
+.offer-facts span{font-size:13px;font-weight:500;color:var(--ink-2)}
 .lprice{font-size:15px;color:var(--ink-2);font-weight:600}
 .lprice s{color:var(--strike);font-weight:700;text-decoration-thickness:1.5px;
   text-decoration-color:var(--strike-line)}

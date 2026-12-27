@@ -26,7 +26,17 @@
     valid(data, Date.now());
     return data;
   }
-  function clean(s) { return s.normalize('NFKC').toLowerCase().replace(/\s/g, ''); }
+  function normalize(s) {
+    return s.normalize('NFKC').toLowerCase()
+      .replace(/\bkf[\s‐‑-]+(80|94|99)(?!\d)/g, 'kf$1')
+      .replace(/(kf(?:80|94|99)),/g, '$1 ')
+      .replace(/(\d),(?=\d{3}(?!\d))/g, '$1')
+      .replace(/(\d)\s+(?=ml|kg|gb|tb|mah|g|l|개|팩|병|캔|매|인치)/g, '$1');
+  }
+  function clean(s) {
+    // 'KF94 100매'의 두 숫자를 이어 붙이지 않는다.
+    return normalize(s).replace(/\s+/g, (gap, i, text) => /\d/.test(text[i - 1]) && /\d/.test(text[i + gap.length]) ? ' ' : '');
+  }
   function filter(catalog, options, now = Date.now()) {
     valid(catalog, now);
     for (const [key, val] of Object.entries(options)) {
@@ -37,7 +47,7 @@
     }
     const size = clean(options.size || '');
     if (options.sort === 'each' && !size) throw Error('낱개 가격을 비교할 규격을 선택해 주세요.');
-    const words = (options.query || '').trim().replace(/(\d)\s+(?=ml|kg|g|l|개|팩|병|캔)/gi, '$1').split(/\s+/).map(clean);
+    const words = normalize(options.query || '').trim().split(/\s+/);
     const matches = catalog.deals.filter(d => {
       if (!(Date.parse(d.listed_until) > now) || Date.parse(d.collected_at) > now + 300000) return false;
       if (options.category && d.category !== options.category) return false;
@@ -48,11 +58,14 @@
       if (options.min_count && !(d.pack?.count >= options.min_count)) return false;
       const text = clean([d.title, d.mall, d.category, d.pack?.size || ''].join(' '));
       return words.every(word => {
-        // 500ml가 1500ml와, 2팩이 12팩과 일치하지 않게 숫자의 왼쪽 경계를 검사한다.
-        if (!/^\d/.test(word)) return text.includes(word);
-        let i = text.indexOf(word);
-        while (i > 0 && /[\d.]/.test(text[i - 1])) i = text.indexOf(word, i + 1);
-        return i >= 0;
+        // 숫자 일부가 다른 규격에 매칭되는 것을 막는다. 예를 들어 100매와 1100매, KF94와 KF940.
+        if (!word) return true;
+        for (let i = text.indexOf(word); i >= 0; i = text.indexOf(word, i + 1)) {
+          if (/^\d/.test(word) && /[\d.]/.test(text[i - 1])) continue;
+          if (/\d$/.test(word) && /\d/.test(text[i + word.length])) continue;
+          return true;
+        }
+        return false;
       });
     });
     if (options.sort === 'price') matches.sort((a, b) => a.price_krw - b.price_krw);
