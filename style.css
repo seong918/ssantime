@@ -56,6 +56,15 @@ button{font-family:inherit;cursor:pointer}
 .cat-title{margin:14px 0 0;font-size:25px;line-height:1.22;letter-spacing:-.03em;font-weight:900;color:var(--ink)}
 .cat-intro{margin:7px 0 0;font-size:14px;line-height:1.5;font-weight:600;color:var(--ink-2);word-break:keep-all}
 .deal-count{color:var(--brand-strong);font-weight:800}
+.recent-prices{max-width:var(--maxw);margin:0 auto 16px;padding:0 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);font-size:14px;line-height:1.55;word-break:keep-all;overflow-wrap:anywhere}
+.recent-prices summary{cursor:pointer;padding:14px 0;font-weight:800;color:var(--brand-strong)}
+.recent-prices summary span{margin-left:5px;font-size:12px;color:var(--ink-2)}
+.recent-prices ul{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr))}
+.recent-prices li{padding-top:12px;border-top:1px solid var(--line)}
+.recent-prices p,.recent-prices small{display:block;margin:3px 0;font-size:13px;color:var(--ink-2)}
+.recent-prices a{display:block;font-weight:700;color:var(--ink)}.recent-prices a:hover{text-decoration:underline}
+.recent-prices strong{display:block;margin:6px 0;font-size:19px;color:var(--brand-strong)}
+.recent-prices>a{padding:14px 0;color:var(--brand-strong)}
 .controls{max-width:var(--maxw);margin:0 auto;
   padding:10px 16px 12px;border-bottom:1px solid var(--line)}
 .search-wrap{position:relative;display:flex;align-items:center}
@@ -326,6 +335,7 @@ button{font-family:inherit;cursor:pointer}
 .offer-facts{font-size:14px;font-weight:700;line-height:1.55;word-break:keep-all;overflow-wrap:anywhere;
   margin:0;padding:8px 0;border-bottom:1px dashed var(--line);text-wrap:balance}
 .offer-facts span{font-size:13px;font-weight:500;color:var(--ink-2)}
+.price-evidence{font-size:13px;line-height:1.5;color:var(--ink-2);margin:4px 0 12px;word-break:keep-all}
 .lprice{font-size:15px;color:var(--ink-2);font-weight:600}
 .lprice s{color:var(--strike);font-weight:700;text-decoration-thickness:1.5px;
   text-decoration-color:var(--strike-line)}
@@ -359,17 +369,18 @@ button{font-family:inherit;cursor:pointer}
 .time-note--cond{background:#FFF7E6;border:1px solid #F2DFAE;color:#7A4F00;
   text-align:left;font-weight:700}
 .time-note--cond b{font-weight:900}
+.time-note a{white-space:nowrap}
 .time-note--cond a{color:#7A4F00;font-weight:900;text-decoration:underline}
 .time-note--guide{text-align:left}
 .time-note--guide a{color:var(--save-ink);font-weight:900;text-decoration:underline}
 .buy-btn{display:flex;align-items:center;justify-content:center;gap:10px;
-  background:linear-gradient(150deg,var(--brand),var(--brand-strong));color:#fff;
+  background:var(--brand-strong);color:#fff;
   font-weight:800;letter-spacing:-.01em;padding:16px 18px;border-radius:var(--r-md);
   text-decoration:none;box-shadow:0 8px 22px rgba(15,169,104,.34);
   transition:transform .15s var(--ease),box-shadow .2s,filter .2s}
 .buy-main{display:flex;flex-direction:column;align-items:flex-start}
 .buy-label{display:block;font-size:18px;line-height:1.2}
-.buy-dom{display:block;font-size:12px;font-weight:700;opacity:.92;margin-top:2px}
+.buy-dom{display:block;font-size:12px;font-weight:700;margin-top:2px}
 .buy-dom::before{content:'↗ ';font-weight:800}
 .buy-btn::after{content:'→';font-weight:900;font-size:18px;transition:transform .2s var(--ease)}
 .buy-btn:hover{filter:brightness(1.05);box-shadow:0 12px 30px rgba(15,169,104,.44)}
