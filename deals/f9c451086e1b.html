@@ -8,8 +8,10 @@
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
+    gtag('set', {content_group: (navigator.userAgent || '').indexOf('SsantimeApp/') >= 0 ? 'android_webview' : 'web'});
     gtag('config', 'G-3N8JQ3GBDV');
   </script>
+  <script defer src="/events.js?v=1"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="only light">
   <meta name="theme-color" content="#F7F8F6">
@@ -216,10 +218,12 @@ ssFavInit();ssFavBind();
 var mainEl=document.querySelector('main.deal');
 var D=mainEl?{id:mainEl.getAttribute('data-ga-id')||'',price:parseInt(mainEl.getAttribute('data-ga-price'),10)||undefined,gap:parseInt(mainEl.getAttribute('data-ga-gap'),10)||0,site:mainEl.getAttribute('data-ga-site')||'',cat:mainEl.getAttribute('data-ga-cat')||'',mall:mainEl.getAttribute('data-ga-mall')||''}:null;
 function dItem(){var t=document.querySelector('.deal-title');return {item_id:D.id,item_name:t?t.textContent.slice(0,80):'',price:D.price,discount:D.gap,item_category:D.cat,item_brand:D.mall,affiliation:D.site};}
+function gaPartner(a){var path=a.origin+a.pathname;return /^https:\/\/(?:link\.coupang\.com\/a\/|bitl\.bz\/api@)[\w-]+$/.test(path)?path:'';}
+var dealState='ended';
 if(D&&D.id){
-  ssGa('view_item',{currency:'KRW',value:D.price,items:[dItem()]});
+  ssGa('view_item',{placement:'detail',state:dealState,currency:'KRW',value:D.price,items:[dItem()]});
   var bb=document.querySelector('.buy-btn');
-  if(bb){var pbDone=false;bb.addEventListener('click',function(){ssGa('buy_click',{deal_id:D.id,price:D.price,gap:D.gap,mall:D.mall,category:D.cat,site:D.site,link_url:bb.getAttribute('href')||''});
+  if(bb){var pbDone=false;bb.addEventListener('click',function(){ssGa('buy_click',{deal_id:D.id,price:D.price,gap:D.gap,mall:D.mall,category:D.cat,site:D.site,placement:'detail',state:dealState,link_url:gaPartner(bb)});
   if(pbDone)return;pbDone=true;
   var pua=navigator.userAgent||'';if(pua.indexOf('SsantimeApp')>=0||ssInapp())return;
   var pp=document.getElementById('post-buy-push');
@@ -229,8 +233,8 @@ if(D&&D.id){
   var fk=document.querySelector('.kakao-wrap--detail:not(#post-buy-kakao)');if(fk)fk.hidden=true;}}
   });}
   var nl=document.querySelector('.naver-link');
-  if(nl){nl.addEventListener('click',function(){ssGa('naver_click',{deal_id:D.id,link_url:nl.getAttribute('href')||''});});}
-  [].slice.call(document.querySelectorAll('.coupon-link')).forEach(function(cl){cl.addEventListener('click',function(){ssGa('coupon_click',{deal_id:D.id,coupon_type:cl.getAttribute('data-coupon-type')||'',link_url:cl.getAttribute('href')||''});});});
+  if(nl){nl.addEventListener('click',function(){ssGa('naver_click',{deal_id:D.id,placement:'detail',state:dealState});});}
+  [].slice.call(document.querySelectorAll('.coupon-link')).forEach(function(cl){cl.addEventListener('click',function(){ssGa('coupon_click',{deal_id:D.id,coupon_type:cl.getAttribute('data-coupon-type')||'',placement:'detail',state:cl.getAttribute('data-coupon-type')||'',link_url:gaPartner(cl)});});});
 }
 var rg=document.getElementById('related-grid');
 if(rg){rg.addEventListener('click',function(ev){
@@ -238,7 +242,7 @@ if(rg){rg.addEventListener('click',function(ev){
   if(!t||t===rg)return;var href=t.getAttribute('href')||'';
   var id=(href.match(/deals\/([a-z0-9]+)\.html/)||[])[1]||href;
   var tt=t.querySelector('.card-title');
-  ssGa('select_item',{item_list_id:'related',item_list_name:'관련 딜',items:[{item_id:id,item_name:tt?tt.textContent.slice(0,80):''}]});});}
+  ssGa('select_item',{placement:'related',item_list_id:'related',item_list_name:'관련 딜',items:[{item_id:id,item_name:tt?tt.textContent.slice(0,80):''}]});});}
 (function(){
 var LV_ID="f9c451086e1b",LV_CAT="패션",LV_BASE="https://ssantime.com",LV_KW="나우",LV_KWL="나우",LV_CATURL="https://ssantime.com/category/fashion.html";
 var sec=document.querySelector('.related');

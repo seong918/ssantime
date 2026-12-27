@@ -8,8 +8,10 @@
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
+    gtag('set', {content_group: (navigator.userAgent || '').indexOf('SsantimeApp/') >= 0 ? 'android_webview' : 'web'});
     gtag('config', 'G-3N8JQ3GBDV');
   </script>
+  <script defer src="/events.js?v=1"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="only light">
   <meta name="robots" content="noindex, follow, max-image-preview:large">
