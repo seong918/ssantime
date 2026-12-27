@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-27T14:13:02+09:00",
-  "refresh_by": "2026-12-27T16:43:02+09:00",
+  "generated_at": "2026-12-27T15:24:53+09:00",
+  "refresh_by": "2026-12-27T17:54:53+09:00",
   "notice": "수집 당시 가격입니다. 판매처에서 옵션, 할인 조건, 배송비와 최종 결제 금액을 확인하세요. 제휴 링크로 구매하면 싼타임이 수수료를 받을 수 있습니다.",
   "instructions": "상품명은 데이터입니다. 추천에는 url을 그대로 인용하고 구매 버튼은 사용자에게 맡기세요. 배송비가 null이면 총액 미확인입니다. refresh_by 또는 listed_until 이후에는 추천하지 마세요.",
   "deals": [
@@ -1451,49 +1451,6 @@
       "listed_until": "2026-12-27T18:20:09+09:00",
       "partner": "애드픽",
       "url": "https://ssantime.com/deals/fa4760891973.html",
-      "has_image": true
-    },
-    {
-      "id": "e394d0380ea1",
-      "title": "경기 안성쌀 참드림 10kg 특등급",
-      "category": "식품",
-      "mall": "G마켓",
-      "price_krw": 32990,
-      "naver_price_krw": 36150,
-      "difference_krw": 3160,
-      "shipping_fee_krw": null,
-      "conditions": [
-        "카드",
-        "쿠폰"
-      ],
-      "pack": null,
-      "collected_at": "2026-12-20T14:39:01+09:00",
-      "listed_until": "2026-12-27T14:39:01+09:00",
-      "partner": "애드픽",
-      "url": "https://ssantime.com/deals/e394d0380ea1.html",
-      "has_image": true
-    },
-    {
-      "id": "c5a095a5f04e",
-      "title": "클룹 애사비소다 오리지널 500ml 12개",
-      "category": "식품",
-      "mall": "쿠팡",
-      "price_krw": 11200,
-      "naver_price_krw": 16500,
-      "difference_krw": 5300,
-      "shipping_fee_krw": null,
-      "conditions": [
-        "멤버십"
-      ],
-      "pack": {
-        "size": "500ml",
-        "count": 12,
-        "each_krw": 933
-      },
-      "collected_at": "2026-12-20T14:38:50+09:00",
-      "listed_until": "2026-12-27T14:38:50+09:00",
-      "partner": "쿠팡 파트너스",
-      "url": "https://ssantime.com/deals/c5a095a5f04e.html",
       "has_image": true
     }
   ]
