@@ -15,7 +15,10 @@
   let expiryTimer,searchTimer, loading=false, failed=false, lastRead=0, latestTime=0;
   const evt=(name,props={})=>{
     // Never include codes, URLs, typed strings, customer identifiers or cart contents.
-    try{if(typeof window.gtag==='function')window.gtag('event','coupon_'+name,{coupon_surface:surface,coupon_location:place,...props});}catch{}
+    const state=props.coupon_reason||props.coupon_state||props.coupon_guide||props.coupon_origin||
+      props.coupon_store||props.coupon_type||(name==='search'?(props.coupon_count?'found':'empty'):'');
+    try{if(typeof window.gtag==='function')window.gtag('event','coupon_'+name,
+      {placement:place,state,coupon_surface:surface,coupon_location:place,...props});}catch{}
   };
   const attrs=o=>({coupon_store:o.store,coupon_type:o.kind});
   const make=(tag,cls,label)=>{
@@ -117,6 +120,13 @@
     row.scrollLeft=before;
   }
   const norm=s=>s.toLowerCase().replace(/\s+/g,'');
+  let searchCount=null;
+  function flushSearch(){
+    if(searchCount===null)return;
+    clearTimeout(searchTimer);
+    evt('search',{coupon_count:searchCount});
+    searchCount=null;
+  }
   function renderList(){
     const visible=offers.filter(o=>(!store||o.store===store)&&(!kind||o.kind===kind)&&
       norm([o.name,o.amount,o.rule,o.code].join(' ')).includes(norm(query)));
@@ -130,7 +140,11 @@
       const msg=failed?'행사 정보를 불러오지 못했어요.':offers.length?'조건에 맞는 혜택이 없어요.':'현재 확인된 쿠폰이 없어요.';
       const box=make('div','cp-none');box.append(make('p','',msg));
       const btn=make('button','',failed||!offers.length?'다시 확인':'검색과 필터 초기화');
-      btn.onclick=()=>{store=kind=query=q('#cp-search').value='';refresh();};
+      btn.onclick=()=>{
+        flushSearch();
+        evt(failed||!offers.length?'reload':'reset',{coupon_state:failed?'failed':offers.length?'filter':'empty'});
+        store=kind=query=q('#cp-search').value='';refresh();
+      };
       box.append(btn);list.append(box);
     }
     return visible.length;
@@ -184,6 +198,7 @@
   }
   document.addEventListener('click',e=>{
     const a=e.target.closest('a[href]');if(!a)return;
+    if(a.origin!==location.origin||(a.hash&&a.pathname===location.pathname))return;
     if(a.dataset.couponLink||a.pathname==='/coupons/')evt('open',{coupon_origin:a.dataset.couponLink||'guide'});
     const guide=routes[a.pathname.slice(1)];
     if(guide)evt('guide_click',{coupon_guide:guide});
@@ -193,9 +208,12 @@
   if(list){
     evt('hub_view',{coupon_origin:app&&entry.get('from')==='tab'?'tab':entry.get('from')==='extension'?'extension':'link'});
     q('#cp-search').oninput=e=>{
-      query=e.target.value;const count=renderList();clearTimeout(searchTimer);
-      if(query.trim())searchTimer=setTimeout(()=>evt('search',{coupon_count:count}),600);
+      query=e.target.value;
+      if(!query.trim())flushSearch();
+      const count=renderList();clearTimeout(searchTimer);
+      if(query.trim()){searchCount=count;searchTimer=setTimeout(flushSearch,600);}
     };
+    document.addEventListener('visibilitychange',()=>{if(document.hidden)flushSearch();});
   }
   if(!list&&!detail&&!q('.deal-grid')&&!q('[data-promo-card]'))return;
   refresh();

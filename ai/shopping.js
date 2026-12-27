@@ -101,7 +101,11 @@
     return node;
   }
   function track(event, data) {
-    if (typeof window.gtag === 'function') window.gtag('event', event, data);
+    try {
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', event, {placement: currentAgent, ...data});
+      }
+    } catch {} // 계측 실패가 상품 확인이나 이동을 막지 않는다.
   }
   function options() {
     const args = {sort: $('sort').value, free_shipping: $('free').checked, exclude_conditions: $('plain').checked};
@@ -117,8 +121,19 @@
     if ($('count').value) args.min_count = Number($('count').value);
     return args;
   }
+  function trackDetail(d, state) {
+    const index = matches.indexOf(d);
+    track('ai_deal_click', {deal_id: d.id, position: index + 1, state});
+    track('select_item', {placement: 'ai_list', state, item_list_id: 'ai_list',
+      items: [{item_id: d.id, item_list_id: 'ai_list', index}]});
+  }
   async function openDetail(event, d, link) {
-    if (event.defaultPrevented || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    if (event.defaultPrevented) return;
+    flushSearch();
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) {
+      trackDetail(d, 'modified');
+      return;
+    }
     event.preventDefault();
     if (link.hasAttribute('aria-busy')) return;
     link.setAttribute('aria-busy', 'true');
@@ -129,13 +144,17 @@
       if (!link.isConnected) return;
       const current = api.filter(latest, options()).find(item => item.id === d.id);
       if (!sameOffer(d, current)) {
+        track('ai_deal_unavailable', {state: 'changed'});
         showError('상품이 종료됐거나 조건이 바뀌었어요. 새 목록을 확인해 주세요.', true);
         return;
       }
-      track('ai_deal_click', {deal_id: d.id, position: matches.indexOf(d) + 1});
+      trackDetail(d, 'verified');
       window.location.assign(link.href);
     } catch {
-      if (link.isConnected) showError('최신 상품 정보를 불러오지 못했어요.', true);
+      if (link.isConnected) {
+        track('ai_feed_error', {state: 'recheck'});
+        showError('최신 상품 정보를 불러오지 못했어요.', true);
+      }
     }
   }
   function renderMore() {
@@ -241,12 +260,26 @@
     $('assistant').hidden = false;
     $('prompt').value = makePrompt(args, selected, catalog, $('feed-link').href, currentAgent);
   }
+  function flushSearch(leaving = false) {
+    if (!lastSearch) return;
+    clearTimeout(lastSearch);
+    if (!catalog) {
+      if (leaving) {
+        lastSearch = null;
+        return track('ai_search', {state: 'partial'});
+      }
+      lastSearch = 'waiting';
+      return;
+    }
+    lastSearch = null;
+    if (!$('error').hidden) return track('ai_search_error', {state: 'invalid'});
+    track('ai_search', {result_count: matches.length, sort_order: $('sort').value,
+      state: matches.length ? 'found' : 'empty'});
+  }
   function refreshUI() {
     render();
     clearTimeout(lastSearch);
-    lastSearch = setTimeout(() => {
-      if (catalog && $('error').hidden) track('ai_search', {result_count: matches.length, sort_order: $('sort').value});
-    }, 650);
+    lastSearch = setTimeout(flushSearch, 650);
   }
   async function load() {
     clearTimeout(timer);
@@ -265,15 +298,19 @@
         if (!api.filter(catalog, {query: k}).length) continue;
         const btn = el('button', '', k);
         btn.type = 'button';
-        btn.onclick = () => { $('query').value = k; refreshUI(); };
+        btn.onclick = () => { track('ai_filter', {state: 'example'}); $('query').value = k; refreshUI(); };
         $('examples').append(btn);
         if ($('examples').childElementCount >= 4) break;
       }
       render();
+      if (lastSearch === 'waiting') flushSearch();
       // 백그라운드 탭은 다시 열릴 때도 기한을 확인한다.
       timer = setTimeout(load, Math.max(1000, Date.parse(catalog.refresh_by) - Date.now() + 50));
     } catch (e) {
       catalog = null;
+      clearTimeout(lastSearch);
+      lastSearch = null;
+      track('ai_feed_error', {state: 'load'});
       showError('상품 목록을 확인할 수 없어요. 잠시 후 다시 불러와 주세요.', true);
     }
   }
@@ -283,10 +320,11 @@
     btn.dataset.agent = key;
     btn.onclick = () => {
       if ($('assistant').hidden) return;
+      flushSearch();
       currentAgent = currentAgent === key ? 'general' : key;
       resetDestination();
       renderAssistant(options());
-      track('ai_agent_select', {agent: currentAgent});
+      track('ai_agent_select', {agent: currentAgent, state: currentAgent === 'general' ? 'clear' : 'select'});
     };
     $('agents').append(btn);
   }
@@ -295,15 +333,21 @@
     track('ai_agent_open', {agent: currentAgent});
   };
   $('filters').oninput = refreshUI;
+  $('filters').onchange = e => {
+    const id = e.target.id;
+    if (['category', 'free', 'plain', 'budget', 'size', 'count'].includes(id)) track('ai_filter', {state: id});
+  };
   $('filters').onsubmit = e => { e.preventDefault(); refreshUI(); };
   $('filters').onreset = () => {
+    flushSearch(true);
+    track('ai_reset', {state: 'reset'});
     $('packs').open = false;
     $('sort').value = 'recent';
-    setTimeout(refreshUI, 0);
+    setTimeout(render, 0);
   };
-  $('sort').onchange = refreshUI;
-  $('more').onclick = renderMore;
-  $('reload').onclick = load;
+  $('sort').onchange = () => { track('ai_filter', {state: $('sort').value}); refreshUI(); };
+  $('more').onclick = () => { track('ai_more', {state: 'more'}); renderMore(); };
+  $('reload').onclick = () => { track('ai_reload', {state: 'manual'}); load(); };
   function showDestination(agent) {
     if (!agent) return;
     const link = $('open-agent');
@@ -324,6 +368,7 @@
     if (!promptCurrent()) return event.preventDefault();
     resetDestination();
     if (field.selectionStart || field.selectionEnd !== field.value.length) return;
+    track('ai_prompt_copy', {item_count: Math.min(3, matches.length), agent: currentAgent, state: 'manual'});
     $('copy-state').textContent = '복사한 내용을 AI 채팅창에 붙여 넣으세요.';
     showDestination(agents[currentAgent]);
   };
@@ -337,6 +382,7 @@
       if (revision !== promptRevision || !promptCurrent()) return;
     } catch {
       if (revision !== promptRevision || !promptCurrent()) return;
+      track('ai_copy_fallback', {state: 'clipboard'});
       $('preview').open = true;
       $('prompt').focus();
       $('prompt').select();
@@ -345,13 +391,14 @@
     }
     $('copy-state').textContent = '복사했어요. ' + (agent?.name || 'AI') + ' 채팅창에 붙여 넣으세요.';
     showDestination(agent);
-    track('ai_prompt_copy', {item_count: count, agent: key});
+    track('ai_prompt_copy', {item_count: count, agent: key, placement: key, state: 'button'});
   };
   window.addEventListener('pageshow', event => {
     if (event.persisted) load();
   });
   document.addEventListener('visibilitychange', () => {
-    if (document.hidden || !catalog) return;
+    if (document.hidden) return flushSearch(true);
+    if (!catalog) return;
     if (Date.parse(catalog.refresh_by) <= Date.now()) load();
     else if (nextExpiry <= Date.now()) render();
   });

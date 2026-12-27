@@ -8,8 +8,10 @@
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
+    gtag('set', {content_group: (navigator.userAgent || '').indexOf('SsantimeApp/') >= 0 ? 'android_webview' : 'web'});
     gtag('config', 'G-3N8JQ3GBDV');
   </script>
+  <script defer src="/events.js?v=1"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="only light">
   <meta name="robots" content="max-image-preview:large">
@@ -39,7 +41,7 @@
   <link rel="manifest" href="/manifest.webmanifest">
   <script>window.SS_PUSH={"apiKey":"AIzaSyBYGCf2XiFP-uy5x3b-Z_eh_RpR6u-yDjQ","projectId":"ssantime-naver","messagingSenderId":"1009738371231","appId":"1:1009738371231:web:0a434891055eee1a7d12aa","vapidKey":"BK1Kn6kGcNG9FlQLpyYEp78lbM28Gzy8CZ_3YBtNPiOurYUn3K1O6DavNCBdHfVqi7jOlRwjFZ4POrV_SnKxMQA","sw":"/firebase-messaging-sw.js","topic":"deals"};</script>
 <link rel="stylesheet" href="/coupons/coupon.css?v=1">
-<script defer src="/coupons/coupon.js?v=1"></script>
+<script defer src="/coupons/coupon.js?v=2"></script>
 </head>
 <body class="page-category">
   <div id="app-nudge" hidden>
@@ -1236,16 +1238,18 @@ var kwQ=document.getElementById('no-results-kw-q');
 var kwUA=navigator.userAgent||'';
 var kwMode=kwUA.indexOf('SsantimeApp')>=0?'app':(/Android/i.test(kwUA)?'play':'');
 var kwShown='';
+function gaTerm(q){return /@|:\/\/|\bwww\.|\.[a-z]{2,}(?:[/?#]|$)|[?&]\w+=|(?:\d[\s.()+-]*){8}/i.test(q)?'':q.slice(0,100);}
 function kwCta(q){
   if(!kwEl)return;
   if(!kwMode||q.length<2){kwEl.hidden=true;return;}
+  if(!gaTerm(q)){kwEl.hidden=true;kwEl.removeAttribute('href');return;}
   var enc=encodeURIComponent(q);
   kwEl.href=(kwMode==='app')?('ssantime://keyword?q='+enc):('https://play.google.com/store/apps/details?id=com.ssantime.app&referrer=utm_source%3Dssantime%26utm_medium%3Dweb%26utm_campaign%3Dkeyword_cta%26kw%3D'+encodeURIComponent(enc));
   if(kwQ)kwQ.textContent='\''+q+'\'';
   kwEl.hidden=false;
-  if(kwShown!==q){kwShown=q;ssGa('keyword_cta_show',{search_term:q.slice(0,100),target:kwMode});}
+  if(kwShown!==q){kwShown=q;ssGa('keyword_cta_show',{placement:kwMode,target:kwMode});}
 }
-if(kwEl){kwEl.addEventListener('click',function(){ssGa('keyword_cta_click',{search_term:kwShown.slice(0,100),target:kwMode});});}
+if(kwEl){kwEl.addEventListener('click',function(){ssGa('keyword_cta_click',{placement:kwMode,target:kwMode});});}
 var countEl=document.getElementById('deal-count');
 var sug=document.getElementById('search-sug');
 var actSeg=document.querySelector('.sort-seg .seg--active');
@@ -1284,9 +1288,11 @@ function loadRest(cb){
     var tpl=document.createElement('template');tpl.innerHTML=html;
     grid.appendChild(tpl.content);
     origin=[].slice.call(grid.querySelectorAll('.card'));
+    if(io)origin.forEach(observeCard);
     restLoaded=true;restLoading=false;if(moreHint)moreHint.hidden=true;
     ssFillTimes();ssFavInit(grid);restDone(true);
   })['catch'](function(){
+    ssGa('deal_list_error',{placement:'deal_grid',state:'load_rest'});
     restLoading=false;if(moreHint){moreHint.hidden=false;moreHint.textContent='불러오지 못했어요 · 다시 눌러주세요';}
     restDone(false);
   });
@@ -1357,19 +1363,19 @@ if(favChip){favChip.addEventListener('click',function(){
 var ctrls=document.querySelector('.controls');
 if(ctrls&&moreBtn){var armed=false;['focusin','input','click'].forEach(function(ev){
   ctrls.addEventListener(ev,function(){if(armed)return;armed=true;loadRest(apply);},true);});}
-if(noResReset){noResReset.addEventListener('click',function(){state.q='';state.fav=false;favSync();if(search){search.value='';}if(clearBtn){clearBtn.hidden=true;}apply();if(search){search.focus();}});}
+if(noResReset){noResReset.addEventListener('click',function(){flushSearch();state.q='';state.fav=false;favSync();if(search){search.value='';}if(clearBtn){clearBtn.hidden=true;}apply();if(search){search.focus();}});}
 if(search){search.addEventListener('input',function(){state.q=search.value;if(clearBtn)clearBtn.hidden=!search.value;if(sug)sug.hidden=true;apply();});}
-if(clearBtn){clearBtn.addEventListener('click',function(){search.value='';state.q='';clearBtn.hidden=true;search.focus();apply();});}
+if(clearBtn){clearBtn.addEventListener('click',function(){flushSearch();search.value='';state.q='';clearBtn.hidden=true;search.focus();apply();});}
 var sugRec=[].slice.call(document.querySelectorAll('#search-terms option')).map(function(o){return o.value;});
 function e2(s){return String(s).replace(/[&<>"]/g,function(c){return c==='&'?'&amp;':c==='<'?'&lt;':c==='>'?'&gt;':'&quot;';});}
 function recG(){try{return JSON.parse(localStorage.getItem('ss_recent')||'[]');}catch(e){return [];}}
 function recA(q){if(!q)return;try{var r=recG().filter(function(x){return x!==q;});r.unshift(q);localStorage.setItem('ss_recent',JSON.stringify(r.slice(0,6)));}catch(e){}}
 function sChip(t){return '<button class="sug-chip" type="button" data-q="'+e2(t)+'">'+e2(t)+'</button>';}
 function sugShow(){if(!sug)return;var h='',r=recG();if(r.length)h+='<span class="sug-lbl">최근</span>'+r.map(sChip).join('');var rd=sugRec.slice(0,8);if(rd.length)h+='<span class="sug-lbl">추천</span>'+rd.map(sChip).join('');sug.innerHTML=h;sug.hidden=!h;}
-if(search&&sug){search.addEventListener('focus',function(){if(!search.value)sugShow();});search.addEventListener('blur',function(){setTimeout(function(){sug.hidden=true;},150);});sug.addEventListener('mousedown',function(ev){var b=ev.target.closest&&ev.target.closest('.sug-chip');if(!b)return;ev.preventDefault();var q=b.getAttribute('data-q');search.value=q;state.q=q;if(clearBtn)clearBtn.hidden=false;if(sug)sug.hidden=true;apply();recA(q);});}
+if(search&&sug){search.addEventListener('focus',function(){if(!search.value)sugShow();});search.addEventListener('blur',function(){setTimeout(function(){sug.hidden=true;},150);});sug.addEventListener('mousedown',function(ev){var b=ev.target.closest&&ev.target.closest('.sug-chip');if(!b)return;ev.preventDefault();var q=b.getAttribute('data-q');search.value=q;state.q=q;if(clearBtn)clearBtn.hidden=false;if(sug)sug.hidden=true;apply();gaSearch('suggestion');});}
 document.querySelectorAll('[data-sort]').forEach(function(btn){btn.addEventListener('click',function(){state.sort=btn.getAttribute('data-sort');document.querySelectorAll('[data-sort]').forEach(function(b){var on=b===btn;b.classList.toggle('seg--active',on);b.setAttribute('aria-pressed',on?'true':'false');});apply();});});
 document.querySelectorAll('[data-mall-chip]').forEach(function(btn){btn.addEventListener('click',function(){state.mall=btn.getAttribute('data-mall-chip');document.querySelectorAll('[data-mall-chip]').forEach(function(b){var on=b===btn;b.classList.toggle('chip--active',on);b.setAttribute('aria-pressed',on?'true':'false');});apply();});});
-document.querySelectorAll('[data-cat-chip]').forEach(function(btn){btn.addEventListener('click',function(e){if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();state.cat=btn.getAttribute('data-cat-chip');document.querySelectorAll('[data-cat-chip]').forEach(function(b){var on=b===btn;b.classList.toggle('chip--active',on);if(on){b.setAttribute('aria-current','true');}else{b.removeAttribute('aria-current');}});apply();});});
+document.querySelectorAll('[data-cat-chip]').forEach(function(btn){btn.addEventListener('click',function(e){if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();state.cat=btn.getAttribute('data-cat-chip');ssGa('filter_use',{placement:'category',state:state.cat||'all',filter_type:'category',filter_value:state.cat||'all'});document.querySelectorAll('[data-cat-chip]').forEach(function(b){var on=b===btn;b.classList.toggle('chip--active',on);if(on){b.setAttribute('aria-current','true');}else{b.removeAttribute('aria-current');}});apply();});});
 function listInit(){
   if(!listRestore){apply();return;}
   moreBtn.disabled=true;loadRest(function(ok){moreBtn.disabled=false;
@@ -1389,13 +1395,17 @@ var toTop=document.getElementById('to-top');
 if(toTop){window.addEventListener('scroll',function(){toTop.hidden=window.scrollY<600;},{passive:true});toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});}
 function cItem(c,i){var a=c.querySelector('.card-link'),href=a?a.getAttribute('href'):'';var id=(href.match(/deals\/([a-z0-9]+)\.html/)||[])[1]||href;var t=c.querySelector('.card-title');return {item_id:id,item_name:t?t.textContent.slice(0,80):'',price:parseInt(c.getAttribute('data-price'),10)||undefined,index:i,item_category:c.getAttribute('data-category')||'',item_brand:c.getAttribute('data-mall')||''};}
 var impQ=[],impT=null;
-function impFlush(){if(!impQ.length)return;ssGa('view_item_list',{item_list_id:'deal_grid',item_list_name:'딜 목록',items:impQ.splice(0,impQ.length)});}
-if('IntersectionObserver' in window){var impSeen={};var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var c=e.target,i=origin.indexOf(c);var a=c.querySelector('.card-link'),key=a?a.getAttribute('href'):String(i);if(impSeen[key])return;impSeen[key]=1;io.unobserve(c);impQ.push(cItem(c,i));if(impQ.length>=10){impFlush();}else{clearTimeout(impT);impT=setTimeout(impFlush,2000);}});},{threshold:0.5});origin.forEach(function(c){io.observe(c);});window.addEventListener('pagehide',impFlush);}
-grid.addEventListener('click',function(ev){var t=ev.target;while(t&&t!==grid&&!(t.classList&&t.classList.contains('card-link'))){t=t.parentNode;}if(!t||t===grid)return;var c=t;while(c&&!(c.classList&&c.classList.contains('card'))){c=c.parentNode;}if(!c)return;listSave();ssGa('select_item',{item_list_id:'deal_grid',items:[cItem(c,origin.indexOf(c))]});});
-if(search){var gaQT=null;search.addEventListener('input',function(){clearTimeout(gaQT);gaQT=setTimeout(function(){var q=search.value.trim();if(q){ssGa('search',{search_term:q.slice(0,100)});if(lastShown>0)recA(q);else ssGa('search_no_results',{search_term:q.slice(0,100)});}},1200);});}
-document.querySelectorAll('[data-sort]').forEach(function(b){b.addEventListener('click',function(){ssGa('sort_use',{sort_type:b.getAttribute('data-sort')||''});});});
-document.querySelectorAll('[data-mall-chip]').forEach(function(b){b.addEventListener('click',function(){ssGa('filter_use',{filter_type:'mall',filter_value:b.getAttribute('data-mall-chip')||'all'});});});
-document.querySelectorAll('[data-cat-chip]').forEach(function(b){b.addEventListener('click',function(){ssGa('filter_use',{filter_type:'category',filter_value:b.getAttribute('data-cat-chip')||'all'});});});
+function impFlush(){if(!impQ.length)return;ssGa('view_item_list',{placement:'deal_grid',item_list_id:'deal_grid',item_list_name:'딜 목록',items:impQ.splice(0,impQ.length)});}
+function observeCard(c){var a=c.querySelector('.card-link');if(!document.hidden&&a&&!impSeen[a.getAttribute('href')])io.observe(c);}
+if('IntersectionObserver' in window){var impSeen={};var io=new IntersectionObserver(function(es){es.forEach(function(e){if(document.hidden||!e.isIntersecting||e.intersectionRatio<0.5||e.target.hidden)return;var c=e.target,i=origin.indexOf(c);var a=c.querySelector('.card-link'),key=a?a.getAttribute('href'):String(i);if(impSeen[key])return;impSeen[key]=1;io.unobserve(c);impQ.push(cItem(c,i));if(impQ.length>=10){impFlush();}else{clearTimeout(impT);impT=setTimeout(impFlush,2000);}});},{threshold:0.5});origin.forEach(observeCard);document.addEventListener('visibilitychange',function(){if(document.hidden){impFlush();io.disconnect();}else origin.forEach(observeCard);});window.addEventListener('pagehide',impFlush);}
+grid.addEventListener('click',function(ev){var t=ev.target;while(t&&t!==grid&&!(t.classList&&t.classList.contains('card-link'))){t=t.parentNode;}if(!t||t===grid)return;var c=t;while(c&&!(c.classList&&c.classList.contains('card'))){c=c.parentNode;}if(!c)return;flushSearch();listSave();ssGa('select_item',{placement:'deal_grid',item_list_id:'deal_grid',items:[cItem(c,origin.indexOf(c))]});});
+var gaQT=null,pendingSearch=null,gaRev=0;
+function flushSearch(){if(!pendingSearch)return;clearTimeout(gaQT);var done=pendingSearch;pendingSearch=null;done();}
+function afterLoad(){if(restLoading){var rev=gaRev;restWait.push(function(){if(rev===gaRev)flushSearch();});}else flushSearch();}
+function gaSearch(where){var rev=++gaRev,q=search.value.trim();clearTimeout(gaQT);pendingSearch=null;if(!q)return;pendingSearch=function(){if(rev!==gaRev||q!==search.value.trim())return;var info={search_term:gaTerm(q),placement:where,state:!restLoaded?'partial':lastShown?'found':'empty'};ssGa('search',info);if(lastShown>0)recA(q);else if(restLoaded)ssGa('search_no_results',info);};if(where==='suggestion')afterLoad();else gaQT=setTimeout(afterLoad,1200);}
+if(search){search.addEventListener('input',function(){gaSearch('typed');});document.addEventListener('visibilitychange',function(){if(document.hidden)flushSearch();});}
+document.querySelectorAll('[data-sort]').forEach(function(b){b.addEventListener('click',function(){ssGa('sort_use',{placement:'deal_grid',state:b.getAttribute('data-sort')||'all',sort_type:b.getAttribute('data-sort')||''});});});
+document.querySelectorAll('[data-mall-chip]').forEach(function(b){b.addEventListener('click',function(){ssGa('filter_use',{placement:'mall',state:b.getAttribute('data-mall-chip')||'all',filter_type:'mall',filter_value:b.getAttribute('data-mall-chip')||'all'});});});
 ssScrollDepth();
 })();</script>
 </body>

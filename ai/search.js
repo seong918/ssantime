@@ -81,8 +81,19 @@
       annotations: {readOnlyHint: true, untrustedContentHint: true},
       inputSchema: {type: 'object', properties, required, additionalProperties: false},
       async execute(args = {}) {
-        const data = await read();
-        const matches = select(data, args);
+        // 고정된 도구 이름과 성공 여부만 남긴다. 인수·상품·대화 내용은 전송하지 않는다.
+        let data, matches;
+        try {
+          data = await read();
+          matches = select(data, args);
+        } finally {
+          try {
+            if (typeof window !== 'undefined' && typeof window.gtag === 'function') {
+              window.gtag('event', 'ai_tool_use', {placement: name,
+                state: !matches ? 'error' : matches.length ? 'found' : 'empty'});
+            }
+          } catch {}
+        }
         return JSON.stringify({
           generated_at: data.generated_at, refresh_by: data.refresh_by,
           notice: data.notice, instructions: data.instructions, total: matches.length,

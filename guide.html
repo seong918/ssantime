@@ -8,8 +8,10 @@
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
+    gtag('set', {content_group: (navigator.userAgent || '').indexOf('SsantimeApp/') >= 0 ? 'android_webview' : 'web'});
     gtag('config', 'G-3N8JQ3GBDV');
   </script>
+  <script defer src="/events.js?v=1"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="only light">
   <meta name="robots" content="max-image-preview:large">
@@ -38,7 +40,7 @@
   <link rel="manifest" href="/manifest.webmanifest">
   <script>window.SS_PUSH={"apiKey":"AIzaSyBYGCf2XiFP-uy5x3b-Z_eh_RpR6u-yDjQ","projectId":"ssantime-naver","messagingSenderId":"1009738371231","appId":"1:1009738371231:web:0a434891055eee1a7d12aa","vapidKey":"BK1Kn6kGcNG9FlQLpyYEp78lbM28Gzy8CZ_3YBtNPiOurYUn3K1O6DavNCBdHfVqi7jOlRwjFZ4POrV_SnKxMQA","sw":"/firebase-messaging-sw.js","topic":"deals"};</script>
 <link rel="stylesheet" href="/coupons/coupon.css?v=1">
-<script defer src="/coupons/coupon.js?v=1"></script>
+<script defer src="/coupons/coupon.js?v=2"></script>
 </head>
 <body class="page-guide">
   <header class="site-header">
