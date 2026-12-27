@@ -1,8 +1,9 @@
 # 싼타임 AI 쇼핑
 
-[상품 목록](https://ssantime.com/agents/deals.json) · [HTML 목록](https://ssantime.com/agents/) · [직접 검색](https://ssantime.com/ai/)
+[상품 목록](https://ssantime.com/agents/deals.json) · [텍스트 목록](https://ssantime.com/agents/deals.txt) · [HTML 목록](https://ssantime.com/agents/) · [직접 검색](https://ssantime.com/ai/)
 
 - GET /agents/deals.json 으로 전체 제휴 상품을 읽고 deals 배열에서 상품명, 규격, 판매처, 카테고리를 비교하세요.
+- JSON이 열리지 않으면 /agents/deals.txt 에서 같은 상품을 한 줄씩 읽으세요. 최신 목록을 확인하지 못하면 과거 참고 가격으로만 안내하세요.
 - 매시간 갱신합니다. generated_at은 파일 생성 시각이고 collected_at은 해당 가격을 수집한 시각입니다.
 - refresh_by가 지났으면 새 파일을 조회하세요. 여전히 오래됐거나 listed_until이 지났거나 최신 목록에 없는 상품은 추천에서 제외하세요.
 - price_krw는 원화 표시가입니다. shipping_fee_krw가 숫자면 이미 포함했고 0은 무료입니다. null이면 미확인으로 배송비 포함 예산에서 제외하세요.

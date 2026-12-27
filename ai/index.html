@@ -12,13 +12,14 @@
   </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>싼타임 AI 쇼핑 · 내 조건에 맞는 핫딜 비교</title>
-  <meta name="description" content="상품명과 예산을 넣고 네이버 비교가, 배송비와 묶음 단가를 살펴보세요. 피클이나 ChatGPT에 물어볼 질문과 상품 정보를 복사할 수 있어요.">
+  <meta name="description" content="싼타임에서 배송비 포함 예산과 묶음 단가로 핫딜을 찾아보세요. 피클, Muse, Dots, Vooy, 버드, 키링에 붙여 넣을 질문과 가격 근거를 준비해 드려요.">
   <link rel="canonical" href="https://ssantime.com/ai/">
   <link id="feed-link" rel="alternate" type="application/json" href="https://ssantime.com/agents/deals.json">
+  <link rel="alternate" type="text/plain" href="https://ssantime.com/agents/deals.txt">
   <link rel="icon" href="/favicon.svg">
-  <link rel="stylesheet" href="/ai/shopping.css?v=1">
+  <link rel="stylesheet" href="/ai/shopping.css?v=2">
   <script defer src="/ai/search.js?v=2"></script>
-  <script defer src="/ai/shopping.js?v=2"></script>
+  <script defer src="/ai/shopping.js?v=3"></script>
 </head>
 <body>
 <header><a class="brand" href="/"><span aria-hidden="true">↓</span>싼타임</a><a href="/">핫딜 전체 보기 →</a></header>
@@ -26,7 +27,7 @@
   <section class="intro">
     <span class="eyebrow">AI 쇼핑</span>
     <h1>내 조건에 맞는 핫딜 찾기</h1>
-    <p>핫딜을 찾고 피클이나 ChatGPT에 비교를 맡겨보세요.</p>
+    <p>상품을 찾고, 원하는 AI에 가격과 구매 조건을 물어보세요.</p>
   </section>
   <form id="filters" role="search" autocomplete="off">
     <div class="inputs">
@@ -52,30 +53,32 @@
   </form>
   <div class="layout">
     <aside id="assistant" hidden>
-      <h2><span aria-hidden="true">✦</span> 내 AI에 물어보기</h2>
-      <p id="summary"></p>
+      <div class="agent-heading">
+        <h2>내 AI에 물어보기</h2>
+        <a id="summary" href="#result-heading"></a>
+      </div>
+      <div id="agents" role="group" aria-label="비교할 AI 선택. 다시 누르면 선택 해제"></div>
+      <p id="focus-note" aria-live="polite"></p>
       <button id="copy" type="button">질문과 상품 정보 복사</button>
       <p id="copy-state" role="status"></p>
+      <a id="open-agent" target="_blank" rel="noopener noreferrer" hidden></a>
       <details id="preview">
         <summary>질문 미리보기와 사용법</summary>
-        <textarea readonly id="prompt" rows="9" aria-label="AI에 보낼 질문"></textarea>
-        <p class="small">복사한 내용을 AI 채팅창에 직접 붙여 넣으세요. 자동으로 전송되지 않아요.</p>
-        <div class="external">
-          <a href="https://apps.apple.com/kr/app/id6795790129" target="_blank" rel="noopener noreferrer">피클 앱스토어 ↗</a>
-          <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">ChatGPT ↗</a>
-        </div>
+        <textarea readonly id="prompt" rows="9" aria-label="복사할 질문과 상품 정보"></textarea>
+        <p class="small">선택한 AI를 다시 누르면 공통 질문으로 돌아와요. <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">ChatGPT ↗</a> 등 다른 AI에서도 쓸 수 있어요.</p>
       </details>
+      <p class="small" id="privacy">직접 붙여 넣을 때만 AI에 전달돼요.</p>
     </aside>
     <section class="results" aria-labelledby="result-heading">
       <div class="bar">
-        <h2 id="result-heading" aria-live="polite">최근 제휴 상품</h2>
+        <h2 id="result-heading" tabindex="-1" aria-live="polite">최근 제휴 상품</h2>
         <select id="sort" aria-label="정렬 기준">
           <option value="recent">최신순</option>
           <option value="price">낮은 가격순</option>
           <option id="sort-unit" value="each" disabled>낱개 가격순</option>
         </select>
       </div>
-      <p class="small" id="updated">목록 생성 <time datetime="2026-12-27T18:06:48+09:00">2026.12.27 18:06</time> (한국 시각)<br>다시 확인할 시각 <time datetime="2026-12-27T20:36:48+09:00">2026.12.27 20:36</time></p>
+      <p class="small" id="updated">목록 생성 <time datetime="2026-12-27T18:38:52+09:00">2026.12.27 18:38</time> (한국 시각)<br>다시 확인할 시각 <time datetime="2026-12-27T21:08:52+09:00">2026.12.27 21:08</time></p>
       <p class="small">제휴 상품 구매 시 싼타임이 수수료를 받을 수 있어요.</p>
       <p class="small">상품명 기준 단가예요. 옵션별 가격과 재고는 판매처에서 확인하세요.</p>
       <noscript><a href="/agents/">전체 상품과 수집 시각 보기</a></noscript>

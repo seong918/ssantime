@@ -25,6 +25,7 @@
 
 ## AI 상품 검색
 - [이용 규칙](https://ssantime.com/agents.md) · [최신 제휴 상품 JSON](https://ssantime.com/agents/deals.json) · [HTML 목록](https://ssantime.com/agents/)
+- [텍스트 목록](https://ssantime.com/agents/deals.txt)에서 같은 상품의 가격, 조건, 수집 시각과 상세 주소를 한 줄씩 확인 가능
 - [AI 쇼핑](https://ssantime.com/ai/)에서 조건별 검색과 비교 질문 복사 가능
 - 추천 전 refresh_by와 listed_until 확인. 배송비 미확인 상품은 배송비 포함 예산에서 제외
 - 수집 시각, 할인 조건, 제휴 사실과 함께 싼타임 상세 url을 제공. 구매 버튼은 사용자만 클릭
