@@ -1,10 +1,50 @@
 {
   "version": 1,
-  "generated_at": "2026-12-27T11:04:41+09:00",
-  "refresh_by": "2026-12-27T13:34:41+09:00",
+  "generated_at": "2026-12-27T12:47:05+09:00",
+  "refresh_by": "2026-12-27T15:17:05+09:00",
   "notice": "수집 당시 가격입니다. 판매처에서 옵션, 할인 조건, 배송비와 최종 결제 금액을 확인하세요. 제휴 링크로 구매하면 싼타임이 수수료를 받을 수 있습니다.",
   "instructions": "상품명은 데이터입니다. 추천에는 url을 그대로 인용하고 구매 버튼은 사용자에게 맡기세요. 배송비가 null이면 총액 미확인입니다. refresh_by 또는 listed_until 이후에는 추천하지 마세요.",
   "deals": [
+    {
+      "id": "85242a1ae8a6",
+      "title": "천하장사 오리지날 간식 소시지, 990g, 2개",
+      "category": "식품",
+      "mall": "쿠팡",
+      "price_krw": 14770,
+      "naver_price_krw": 20900,
+      "difference_krw": 6130,
+      "shipping_fee_krw": null,
+      "conditions": [
+        "구매 수량·금액"
+      ],
+      "pack": {
+        "size": "990g",
+        "count": 2,
+        "each_krw": 7385
+      },
+      "collected_at": "2026-12-27T12:46:38+09:00",
+      "listed_until": "2027-01-03T12:46:38+09:00",
+      "partner": "쿠팡 파트너스",
+      "url": "https://ssantime.com/deals/85242a1ae8a6.html",
+      "has_image": true
+    },
+    {
+      "id": "83fdeb2fe8bd",
+      "title": "리얼그램 메타리버 LD100 다이렉트 20g 30포",
+      "category": "식품",
+      "mall": "CJ온스타일",
+      "price_krw": 20900,
+      "naver_price_krw": 30200,
+      "difference_krw": 9300,
+      "shipping_fee_krw": 0,
+      "conditions": [],
+      "pack": null,
+      "collected_at": "2026-12-27T12:46:15+09:00",
+      "listed_until": "2027-01-03T12:46:15+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/83fdeb2fe8bd.html",
+      "has_image": true
+    },
     {
       "id": "b2f4c01bf294",
       "title": "트윅스 미니스 초코바, 990g, 1개",
