@@ -355,7 +355,9 @@ function ssInapp(){return /KAKAOTALK/i.test(navigator.userAgent||'');}if(ssInapp
 var slot=document.getElementById('home-banner');
 if(slot&&(navigator.userAgent||'').indexOf('SsantimeApp')>=0){slot.hidden=true;}
 ssFillTimes();
-var grid=document.getElementById('deal-grid');if(!grid)return;
+var guideAlert=document.getElementById('guide-app-alert');
+if(guideAlert&&(navigator.userAgent||'').indexOf('SsantimeApp')>=0){guideAlert.hidden=false;ssGa('keyword_cta_show',{placement:'price_guide',target:'app'});guideAlert.addEventListener('click',function(){ssGa('keyword_cta_click',{placement:'price_guide',target:'app'});});}
+var grid=document.getElementById('deal-grid');if(!grid){if(document.querySelector('.price-guide')){ssFavInit();ssFavBind();ssScrollDepth();}return;}
 var cards=[].slice.call(grid.querySelectorAll('.card'));
 var origin=cards.slice();
 var now=document.querySelector('[data-now]');
@@ -432,9 +434,12 @@ function loadRest(cb){
 function num(c,k){return parseFloat(c.getAttribute(k))||0;}
 function relScore(c,q,qns){
   var t=c.getAttribute('data-title')||'',s=c.getAttribute('data-search')||'';
+  if(c.hasAttribute('data-part')&&/(^| )(노트북|게이밍모니터|모니터|laptop|notebook|monitor)($| )/.test(q)&&!/받침|거치|필름|케이스|조명|파우치|스탠드|쿨러|모니터암|가방|충전기|어댑터|스크린바|스피커|쿨링패드|백팩|슬리브|키스킨|케이블|배터리|메모리|도킹|모니터 암|(?:^| )램(?: |$)|포터블|액정 보호/.test(q))return 0;
+  var model=c.getAttribute('data-model');  if(model&&q.split(/\s+/).some(function(w){return /[a-z]/.test(w)&&(w.match(/\d/g)||[]).length>=3&&model!==w&&(model.indexOf(w)>=0||w.indexOf(model)>=0);}))return 0;
   if(t.lastIndexOf(q,0)===0)return 3;
   if(t.indexOf(q)>-1||(qns&&t.indexOf(qns)>-1))return 2;
   if(s.indexOf(q)>-1||(qns&&s.indexOf(qns)>-1))return 1;
+  if(c.hasAttribute('data-device')&&q.split(/\s+/).every(function(w){return s.indexOf(w)>=0;}))return 1;
   return 0;
 }
 function hl(el,q){var t=el.textContent;if(!q){el.textContent=t;return;}var i=t.toLowerCase().indexOf(q);if(i<0){el.textContent=t;return;}function e(s){return s.replace(/[&<>]/g,function(c){return c==='&'?'&amp;':c==='<'?'&lt;':'&gt;';});}el.innerHTML=e(t.slice(0,i))+'<mark>'+e(t.slice(i,i+q.length))+'</mark>'+e(t.slice(i+q.length));}
