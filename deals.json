@@ -9707,7 +9707,7 @@
     "category": "가전/가구",
     "category_bucket": null,
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": []
   },
@@ -9734,7 +9734,7 @@
     "category": "기타",
     "category_bucket": null,
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": []
   },
@@ -9761,7 +9761,7 @@
     "category": "패키지/이용권",
     "category_bucket": null,
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": []
   },
@@ -9788,7 +9788,7 @@
     "category": "PC제품",
     "category_bucket": null,
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [
       "https://m.gmarket.co.kr/vi/product/4826451087",
       "https://m.gmarket.co.kr/n/showroom/201"
@@ -9818,7 +9818,7 @@
     "category": "먹거리",
     "category_bucket": null,
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [
       "https://shopping.naver.com/event/6ae80bb199587a3115b64f94"
     ],
