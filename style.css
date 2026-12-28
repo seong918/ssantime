@@ -62,7 +62,9 @@ button{font-family:inherit;cursor:pointer}
 .recent-prices ul{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr))}
 .recent-prices li{padding-top:12px;border-top:1px solid var(--line)}
 .recent-prices p,.recent-prices small{display:block;margin:3px 0;font-size:13px;color:var(--ink-2)}
-.recent-prices a{display:block;font-weight:700;color:var(--ink)}.recent-prices a:hover{text-decoration:underline}
+.recent-prices a{display:block;font-weight:700;color:var(--ink)}.recent-prices li>a{text-decoration:none}
+.recent-prices li>a>span:first-child,.recent-prices li>a:is(:hover,:focus-visible) strong{text-decoration:underline}
+.recent-prices a p,.recent-prices a small{font-weight:400}.record-address{display:block;font-size:13px;font-weight:500;line-height:1.5;overflow-wrap:anywhere;color:var(--save-ink);margin-top:6px}
 .recent-prices strong{display:block;margin:6px 0;font-size:19px;color:var(--brand-strong)}
 .recent-prices>a{padding:14px 0;color:var(--brand-strong)}
 .controls{max-width:var(--maxw);margin:0 auto;

@@ -5,7 +5,7 @@
     pickle: {
       name: '피클', url: 'https://apps.apple.com/kr/app/id6795790129', store: true,
       note: '구성별 단가와 옵션 확인', source: 'deals.json',
-      question: '상품마다 수량과 단가를 정리하고, 제목에 나온 옵션과 실제 가격이 확인된 옵션을 구분해 줘.'
+      question: '수집 당시 특가와 네이버 비교가, 표시가 차이, 수량과 단가를 비교해 줘. 제목에 나온 옵션과 실제 가격이 확인된 옵션을 구분하고, 각 상품에 목록 주소 대신 해당 상품의 상세 URL을 붙여 줘.'
     },
     muse: {
       name: 'Muse', url: 'https://muse.ai/',
