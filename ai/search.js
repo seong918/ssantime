@@ -48,7 +48,10 @@
     const size = clean(options.size || '');
     if (options.sort === 'each' && !size) throw Error('낱개 가격을 비교할 규격을 선택해 주세요.');
     const words = normalize(options.query || '').trim().split(/\s+/);
+    const typeSearch = words.some(w => /^(?:노트북|게이밍모니터|모니터|laptop|notebook|monitor)$/.test(w))
+      && !/받침|거치|필름|케이스|조명|파우치|스탠드|쿨러|모니터암|가방|충전기|어댑터|스크린바|스피커|쿨링패드|백팩|슬리브|키스킨|케이블|배터리|메모리|도킹|모니터 암|(?:^| )램(?: |$)|포터블|액정 보호/.test(words.join(' '));
     const matches = catalog.deals.filter(d => {
+      if (typeSearch && d.accessory) return false;
       if (!(Date.parse(d.listed_until) > now) || Date.parse(d.collected_at) > now + 300000) return false;
       if (options.category && d.category !== options.category) return false;
       if (options.max_krw && (!Number.isInteger(d.shipping_fee_krw) || d.price_krw > options.max_krw)) return false;
@@ -56,10 +59,15 @@
       if (options.exclude_conditions && d.conditions.length) return false;
       if (size && d.pack?.size !== size) return false;
       if (options.min_count && !(d.pack?.count >= options.min_count)) return false;
-      const text = clean([d.title, d.mall, d.category, d.pack?.size || ''].join(' '));
+      const text = [d.title, d.mall, d.category, d.pack?.size || '', ...(d.search_terms || [])].map(clean).join(' ');
       return words.every(word => {
         // 숫자 일부가 다른 규격에 매칭되는 것을 막는다. 예를 들어 100매와 1100매, KF94와 KF940.
         if (!word) return true;
+        // 27M2N5800과 27M2N5800A 등 접미사가 다른 모델을 섞지 않는다.
+        if (d.model && /[a-z]/.test(word) && (word.match(/\d/g) || []).length >= 3 &&
+            (d.model.toLowerCase().includes(word) || word.includes(d.model.toLowerCase()))) {
+          return word === d.model.toLowerCase();
+        }
         for (let i = text.indexOf(word); i >= 0; i = text.indexOf(word, i + 1)) {
           if (/^\d/.test(word) && /[\d.]/.test(text[i - 1])) continue;
           if (/\d$/.test(word) && /\d/.test(text[i + word.length])) continue;

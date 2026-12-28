@@ -176,7 +176,7 @@
       for (const label of d.conditions) tags.append(el('span', 'check', label + ' 확인'));
       const cost = el('p');
       cost.append(el('b', 'price', won(d.price_krw)), el('span', 'unit', unit(d)));
-      text.append(el('p', 'small', [d.mall, d.category, time(d.collected_at)].filter(Boolean).join(' · ')),
+      text.append(el('p', 'small', [d.mall, d.product_type || d.category, time(d.collected_at)].filter(Boolean).join(' · ')),
         el('h3', '', d.title), cost,
         el('p', 'small', '네이버 비교가 ' + won(d.naver_price_krw) + ' · 차이 ' + won(d.difference_krw)),
         tags, el('span', 'go', '상세 확인하고 구매하기 →'));

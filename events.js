@@ -29,6 +29,9 @@
     return match ? match[1] : 'other';
   }
   function place(a) {
+    if (a.closest('.price-guides')) return 'price_guides';
+    if (a.closest('.guide-previous')) return 'previous_price';
+    if (a.closest('.guide-offers')) return 'price_guide';
     if (a.closest('#price-records')) return 'price_records';
     if (a.closest('.hub-c-name')) return 'hub_history';
     if (a.closest('.blog-live')) return 'blog_live';
@@ -143,7 +146,7 @@
   // 보이는 상세와 구매 버튼 노출은 page_view, view_item, buy_click과 별개다.
   var visible = false;
   var seen = Object.create(null);
-  var watch = '#price-records li a,.hub-c-name a,.blog-live a,.blog-article a[href*="/deals/"],body.agents li a,#related-grid .card-link,#items a.product';
+  var watch = '.guide-offers a,#price-records li a,.hub-c-name a,.blog-live a,.blog-article a[href*="/deals/"],body.agents li a,#related-grid .card-link,#items a.product';
   var observer;
   function observe() {
     if (document.hidden) return;
