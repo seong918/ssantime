@@ -1,5 +1,41 @@
 [
   {
+    "deal_id": "4c10158870b3",
+    "title": "하이아미 쌀, 특등급, 2026년산, 5kg",
+    "deal_total": 17600,
+    "shipping_known": true,
+    "shipping_fee": 0,
+    "lprice": 22000,
+    "gap": 4400,
+    "mall_name": null,
+    "buy_url": "https://toss.shopping/_m/tvrWz29p",
+    "source_url": "https://www.fmkorea.com/10700515281",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_8893521/88935212243.4.jpg?type=f300",
+    "created_iso": "2026-12-29T04:23:18.946125+00:00",
+    "naver_url": null,
+    "naver_product_id": "88935212243",
+    "buy_url_orig": "",
+    "price_label": "17,600원",
+    "discount_guide": "1. 최대할인가 17,600원 (41% 할인, 무료배송)\n2. 토스프라임 가입 시 최대 1,232원 적립",
+    "product_summary": "농촌진흥청이 개발한 하이아미 품종의 쌀입니다.\n2026년산 특등급으로 5kg 한 포 구성입니다.\n일반 쌀보다 필수 아미노산 비율이 약 30% 높고 라이신 함량이 높은 품종입니다.",
+    "source_site": "fmkorea",
+    "category": "먹거리",
+    "category_bucket": "식품",
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [],
+    "tags": [
+      "하이아미",
+      "하이아미쌀",
+      "쌀",
+      "특등급쌀",
+      "2026년산",
+      "쌀5kg",
+      "필수아미노산",
+      "라이신"
+    ]
+  },
+  {
     "deal_id": "cdc468bb99c1",
     "title": "[시코몰] 플마제 원적외선 히터 Y010 베이지 외 겨울가전 모음전(34,900원/무료)",
     "deal_total": 34900,
@@ -9170,7 +9206,7 @@
     "category": "식품/건강",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "세척사과",
@@ -9206,7 +9242,7 @@
     "category": "식품/건강",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "산낙지",
@@ -9242,7 +9278,7 @@
     "category": "가전제품",
     "category_bucket": "전자",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "MIDEA",
@@ -9279,7 +9315,7 @@
     "category": "생활용품",
     "category_bucket": "생활",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "센토",
@@ -9317,7 +9353,7 @@
     "category": "먹거리",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "삼겹살",
@@ -9353,7 +9389,7 @@
     "category": "의류",
     "category_bucket": "패션",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "아디다스",
@@ -9391,7 +9427,7 @@
     "category": "가전제품",
     "category_bucket": "전자",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [
       "https://m.gmarket.co.kr/n/showroom/201"
     ],
@@ -9430,7 +9466,7 @@
     "category": "먹거리",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "오쏘몰",
@@ -9468,7 +9504,7 @@
     "category": "먹거리",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "구운계란",
