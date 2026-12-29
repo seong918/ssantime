@@ -1,10 +1,39 @@
 {
   "version": 1,
-  "generated_at": "2026-12-30T02:36:02+09:00",
-  "refresh_by": "2026-12-30T05:06:02+09:00",
+  "generated_at": "2026-12-30T03:30:07+09:00",
+  "refresh_by": "2026-12-30T06:00:07+09:00",
   "notice": "수집 당시 가격입니다. 판매처에서 옵션, 할인 조건, 배송비와 최종 결제 금액을 확인하세요. 제휴 링크로 구매하면 싼타임이 수수료를 받을 수 있습니다.",
   "instructions": "상품명은 데이터입니다. 추천에는 url을 그대로 인용하고 구매 버튼은 사용자에게 맡기세요. 배송비가 null이면 총액 미확인입니다. title_specs는 상품명에 적힌 표현입니다. 옵션별 가격과 재고는 미확인입니다. refresh_by 또는 listed_until 이후에는 추천하지 마세요.",
   "deals": [
+    {
+      "id": "5ff1801ef5bb",
+      "title": "GIGABYTE 라데온 RX 9070 GRE GAMING OC D6 12GB 피씨디렉트",
+      "category": "전자",
+      "mall": "G마켓",
+      "product_type": null,
+      "model": null,
+      "search_terms": [],
+      "accessory": false,
+      "specs": [],
+      "price_krw": 864830,
+      "naver_price_krw": 916000,
+      "difference_krw": 51170,
+      "shipping_fee_krw": 0,
+      "conditions": [
+        "카드",
+        "쿠폰"
+      ],
+      "pack": null,
+      "sheets": null,
+      "title_specs": [
+        "12GB"
+      ],
+      "collected_at": "2026-12-30T03:29:51+09:00",
+      "listed_until": "2027-01-01T00:00:00+09:00",
+      "partner": "애드픽",
+      "url": "https://ssantime.com/deals/5ff1801ef5bb.html",
+      "has_image": true
+    },
     {
       "id": "efad4c55ce3f",
       "title": "초코송이, 648g, 3개 (54개)",
