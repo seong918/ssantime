@@ -9269,7 +9269,7 @@
     "category": "생활/식품",
     "category_bucket": null,
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": []
   },
@@ -9296,7 +9296,7 @@
     "category": "PC/하드웨어",
     "category_bucket": null,
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [
       "https://m.gmarket.co.kr/n/showroom/201?spm=gmktpc.home.0.0.1fbf486aTCVW0Q"
     ],
@@ -9325,7 +9325,7 @@
     "category": "생활/식품",
     "category_bucket": null,
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": []
   },
@@ -9352,7 +9352,7 @@
     "category": "생활/식품",
     "category_bucket": null,
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": []
   },
@@ -9379,7 +9379,7 @@
     "category": "생활/식품",
     "category_bucket": null,
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": []
   },
@@ -9406,7 +9406,7 @@
     "category": "가전/TV",
     "category_bucket": null,
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": []
   },
