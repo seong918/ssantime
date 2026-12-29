@@ -1,5 +1,39 @@
 [
   {
+    "deal_id": "456aa8be3296",
+    "title": "[29CM] 슬릭앤이지 잡스티 (29,400원/무료)",
+    "deal_total": 29400,
+    "shipping_known": true,
+    "shipping_fee": 0,
+    "lprice": 32900,
+    "gap": 3500,
+    "mall_name": "네이버",
+    "buy_url": "https://www.29cm.co.kr/products/2439879",
+    "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=120&&no=759432",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_6155653/61556531934.20260911231538.jpg?type=f300",
+    "created_iso": "2026-12-29T01:43:19.056846+00:00",
+    "naver_url": "https://search.shopping.naver.com/catalog/61556531934",
+    "naver_product_id": "61556531934",
+    "buy_url_orig": "",
+    "price_label": "",
+    "discount_guide": "1. 상품 페이지에서 30% 쿠폰을 받아 적용하면 42,000원에서 29,400원으로 할인됩니다.\n2. 무신사 삼성카드 31,000원 이상 첫 결제 시 3만원 할인\n※ 쿠폰 적용가 29,400원으로는 카드 할인 최소 결제 금액을 충족하지 않습니다.\n※ 조건부 무료배송입니다.",
+    "product_summary": "슬릭앤이지 잡스티(Jobs Tee 4 Color)입니다.\n살짝 두께감이 있어 니트나 셔츠 안에 입거나 단독으로 착용할 수 있는 티셔츠입니다.",
+    "source_site": "ppomppu",
+    "category": "의류/잡화",
+    "category_bucket": "패션",
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [],
+    "tags": [
+      "슬릭앤이지",
+      "잡스티",
+      "Jobs Tee",
+      "티셔츠",
+      "이너티",
+      "레이어드티"
+    ]
+  },
+  {
     "deal_id": "13843cfab165",
     "title": "[G마켓] 국내생산 대용량 군인 핫팩 160g 50개 (16,350원/무배)",
     "deal_total": 16350,
@@ -9435,7 +9469,7 @@
     "category": "식품/건강",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "풀무원샘물",
@@ -9472,7 +9506,7 @@
     "category": "가전/가구",
     "category_bucket": "전자",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "모란카노",
@@ -9508,7 +9542,7 @@
     "category": "식품/건강",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "꿀고구마",
@@ -9545,7 +9579,7 @@
     "category": "식품",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "롯데웰푸드",
@@ -9582,7 +9616,7 @@
     "category": "식품",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "미에로화이바",
