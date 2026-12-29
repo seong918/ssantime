@@ -9242,7 +9242,7 @@
     "category": "PC/하드웨어",
     "category_bucket": null,
     "is_end": true,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": []
   },
