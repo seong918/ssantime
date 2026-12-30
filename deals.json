@@ -1,5 +1,43 @@
 [
   {
+    "deal_id": "be427adbec27",
+    "title": "[스팀] Baldur's Gate 3_첫 35% 할인",
+    "deal_total": 42900,
+    "shipping_known": false,
+    "shipping_fee": null,
+    "lprice": 59560,
+    "gap": 16660,
+    "mall_name": null,
+    "buy_url": "https://store.steampowered.com/app/1086940/Baldurs_Gate_3/",
+    "source_url": "https://quasarzone.com/bbs/qb_saleinfo/views/2012349",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_9075576/90755762726.1.jpg?type=f300",
+    "created_iso": "2026-12-30T03:46:39.225245+00:00",
+    "naver_url": null,
+    "naver_product_id": "90755762726",
+    "buy_url_orig": "",
+    "price_label": "",
+    "discount_guide": "스팀에서 Baldur's Gate 3를 정가 66,000원에서 35% 할인된 42,900원에 구매할 수 있습니다.\n※ 할인 종료일은 2027년 1월 5일입니다.",
+    "product_summary": "Baldur's Gate 3는 턴제 전투 기반의 RPG입니다.\n역대 최초로 GOTY 5관왕을 달성한 작품입니다.\n출시 이후에도 편의성 개선 패치와 신규 클래스 추가 등 사후 지원을 이어가고 있습니다.\n전투 진행 속도가 느리고 대사 분량이 많은 편입니다.",
+    "source_site": "quasarzone",
+    "category": "게임/SW",
+    "category_bucket": "전자",
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [],
+    "tags": [
+      "Baldur's Gate 3",
+      "발더스 게이트 3",
+      "발더스게이트3",
+      "발더스3",
+      "BG3",
+      "RPG",
+      "턴제 RPG",
+      "턴제 전투",
+      "CRPG",
+      "라리안 스튜디오"
+    ]
+  },
+  {
     "deal_id": "bf1346106d9b",
     "title": "[지마켓] HEAD 헤드 남녀 방수/발수 방한화 쿠셔닝 운동화 (45,900원/무료)",
     "deal_total": 45900,
@@ -9243,7 +9281,7 @@
     "category": "음식",
     "category_bucket": null,
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [
       "https://shopping.naver.com/promotion?type=WAFFLE&index=0"
     ],
