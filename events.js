@@ -17,6 +17,7 @@
   var productPath = /^\/deals\/([a-zA-Z0-9_-]{1,64})\.html$/;
   var documents = {
     '/': 'home', '/index.html': 'home', '/agents.md': 'agents_guide',
+    '/mcp/': 'mcp', '/mcp/index.html': 'mcp', '/mcp/ssantime-mcp.zip': 'mcp_download',
     '/agents/deals.json': 'agents_json', '/agents/deals.txt': 'agents_text',
     '/guide.html': 'guide', '/landing.html': 'landing', '/editorial-policy.html': 'editorial',
     '/privacy.html': 'privacy', '/account-delete.html': 'account_delete',

@@ -1,0 +1,46 @@
+main,header,footer{max-width:740px}
+header a,footer a,.connect li a,.alternative a{display:inline-flex;align-items:center;min-height:44px}
+header{padding:10px 0}
+main{padding:12px 0 20px}
+.intro p{max-width:38em}
+section{margin-bottom:32px}
+section>p{margin-top:8px}
+.connect{padding:24px 24px 4px;background:var(--sheet);border:1px solid var(--line);border-radius:20px}
+.connect>p{margin-bottom:18px;color:var(--muted)}
+details{border-top:1px solid var(--line)}
+summary{font-size:16px;padding:16px 0;line-height:1.5}
+summary span{margin-left:6px;font-weight:500;font-size:13px;color:var(--muted)}
+summary:hover,summary:active,details[open] summary{color:var(--brand)}
+details>div{padding:0 0 18px}
+details p+ol,details p+p,details ol+p{margin-top:10px}
+.connect ol{list-style:decimal outside;padding-left:1.45em}
+li+li{margin-top:6px}
+li::marker{font-weight:700;color:var(--brand)}
+code{font-size:.9em;letter-spacing:0;overflow-wrap:anywhere}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;padding:14px;border-radius:12px;background:var(--bg)}
+.example,.copy-row{display:flex;align-items:center;gap:16px;margin-top:12px;background:var(--light);padding:18px;border-radius:14px}
+.copy-row{background:var(--bg);padding:12px}
+.copy-row code,.example p{flex:1;min-width:0;user-select:all}
+#question{scroll-margin-top:min(20rem,50vh)}
+button,.download{display:inline-flex;flex-shrink:0;min-height:44px;align-items:center;justify-content:center;padding:0 15px;font-size:14px;font-weight:700;border:1px solid var(--brand);border-radius:11px;color:var(--brand);background:var(--sheet);white-space:nowrap}
+button:hover,.download:hover{background:var(--brand);color:var(--sheet);text-decoration:none}
+button:active,.download:active{transform:translateY(1px)}
+button[aria-busy=true]{opacity:.7;cursor:progress}
+[role=status]:empty{display:none}
+[role=status][data-error]{color:var(--warm)}
+dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:12px 20px;margin:14px 0 18px}
+dt{color:var(--brand);font-weight:700}
+dd{margin:0}
+section:last-of-type p{color:var(--muted);font-size:14px}
+footer{border-top:1px solid var(--line);text-align:left}
+@media(max-width:620px){
+  main{padding-top:4px}
+  section{margin-bottom:24px}
+  .connect{padding:16px 16px 0;border-radius:16px}
+  .download{width:100%}
+  .example,.copy-row{flex-direction:column;align-items:stretch;gap:12px;padding:14px}
+  dl{grid-template-columns:minmax(0,1fr);gap:4px}
+  dt:not(:first-child){margin-top:8px}
+  summary{font-size:15px}
+  summary span{font-size:12px;margin-left:3px;white-space:nowrap}
+}

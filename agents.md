@@ -2,6 +2,12 @@
 
 [상품 목록](https://ssantime.com/agents/deals.json) · [텍스트 목록](https://ssantime.com/agents/deals.txt) · [HTML 목록](https://ssantime.com/agents/) · [직접 검색](https://ssantime.com/ai/)
 
+[싼타임 MCP 연결 방법](https://ssantime.com/mcp/) · search_deals로 상품 검색, get_deal로 재확인
+
+Streamable HTTP MCP endpoint: https://ssantime-mcp-721130909189.asia-northeast3.run.app/mcp
+
+원격 MCP는 한국 IP만 허용합니다. 403이면 자동 재시도하지 마세요. 429이면 Retry-After를 따르세요.
+
 - GET /agents/deals.json 으로 전체 제휴 상품을 읽고 deals 배열에서 상품명, 규격, 판매처, 카테고리를 비교하세요.
 - JSON이 열리지 않으면 /agents/deals.txt 에서 같은 상품을 한 줄씩 읽으세요. 최신 목록을 확인하지 못하면 과거 참고 가격으로만 안내하세요.
 - 매시간 갱신합니다. generated_at은 파일 생성 시각이고 collected_at은 해당 가격을 수집한 시각입니다.
