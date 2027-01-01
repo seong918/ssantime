@@ -8272,7 +8272,7 @@
     "category": "생활/식품",
     "category_bucket": "생활",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "화장지",
