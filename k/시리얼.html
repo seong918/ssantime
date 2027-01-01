@@ -32,7 +32,7 @@
   <meta name="twitter:title" content="시리얼 핫딜 모음 · 가격 기록 11건">
   <meta name="twitter:description" content="시리얼 인터넷 핫딜 모음. 지금 진행 중 0건 · 지난 기록 11건. 각 딜은 등록 당시 네이버 최저가보다 평균 4,685원 쌌어요. 2026.08.05~2026.12.25 기록.">
   <meta name="twitter:image" content="https://ssantime.com/img/og-default.png">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","@id":"https://ssantime.com/k/%EC%8B%9C%EB%A6%AC%EC%96%BC.html#page","name":"시리얼 핫딜 모음","url":"https://ssantime.com/k/%EC%8B%9C%EB%A6%AC%EC%96%BC.html","description":"시리얼 인터넷 핫딜 모음. 지금 진행 중 0건 · 지난 기록 11건. 각 딜은 등록 당시 네이버 최저가보다 평균 4,685원 쌌어요. 2026.08.05~2026.12.25 기록.","inLanguage":"ko-KR","dateModified":"2026-12-26","isPartOf":{"@id":"https://ssantime.com/#website"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","@id":"https://ssantime.com/k/%EC%8B%9C%EB%A6%AC%EC%96%BC.html#page","name":"시리얼 핫딜 모음","url":"https://ssantime.com/k/%EC%8B%9C%EB%A6%AC%EC%96%BC.html","description":"시리얼 인터넷 핫딜 모음. 지금 진행 중 0건 · 지난 기록 11건. 각 딜은 등록 당시 네이버 최저가보다 평균 4,685원 쌌어요. 2026.08.05~2026.12.25 기록.","inLanguage":"ko-KR","dateModified":"2027-01-01","isPartOf":{"@id":"https://ssantime.com/#website"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"포스트 콘푸라이트 시리얼, 1.1kg, 2개","url":"https://ssantime.com/deals/d2a85f687b93.html"},{"@type":"ListItem","position":2,"name":"포스트 콘푸라이트 시리얼, 1.1kg, 1개","url":"https://ssantime.com/deals/785336b56137.html"},{"@type":"ListItem","position":3,"name":"켈로그 크랜베리 아몬드 그래놀라 시리얼, 1.2kg, 1개","url":"https://ssantime.com/deals/8226ef2f169d.html"},{"@type":"ListItem","position":4,"name":"켈로그 아몬드 푸레이크 시리얼, 1.2kg, 1개","url":"https://ssantime.com/deals/7037b8dadbe9.html"},{"@type":"ListItem","position":5,"name":"첵스초코 시리얼, 1.2kg, 1개","url":"https://ssantime.com/deals/ad2930afbaf6.html"},{"@type":"ListItem","position":6,"name":"콘푸로스트 시리얼, 1.32kg, 1개","url":"https://ssantime.com/deals/55dd03e1f962.html"},{"@type":"ListItem","position":7,"name":"켈로그 콘푸로스트 컵시리얼 40g 12개","url":"https://ssantime.com/deals/96199e85df94.html"},{"@type":"ListItem","position":8,"name":"포스트 오레오오즈 시리얼, 250g, 2개","url":"https://ssantime.com/deals/e9f5032e4925.html"},{"@type":"ListItem","position":9,"name":"포스트 오곡 코코볼 시리얼, 1kg, 4개","url":"https://ssantime.com/deals/2f7d6bf27157.html"},{"@type":"ListItem","position":10,"name":"첵스초코 오곡으로 만든 시리얼, 570g, 2개","url":"https://ssantime.com/deals/c053baa08881.html"},{"@type":"ListItem","position":11,"name":"첵스초코 오곡 컵 시리얼, 40g, 12개","url":"https://ssantime.com/deals/e15a9a723064.html"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"싼타임 핫딜","item":"https://ssantime.com/"},{"@type":"ListItem","position":2,"name":"식품 핫딜","item":"https://ssantime.com/category/food.html"},{"@type":"ListItem","position":3,"name":"시리얼 핫딜 모음","item":"https://ssantime.com/k/%EC%8B%9C%EB%A6%AC%EC%96%BC.html"}]}</script>
   <title>시리얼 핫딜 모음 · 가격 기록 11건 · 싼타임 핫딜</title>
@@ -50,7 +50,7 @@
     </div>
     <h1 class="cat-title">시리얼 핫딜 모음</h1>
     <p class="cat-intro hub-summary">지금 진행 중 <b>0건</b> · 지난 기록 <b>11건</b></p>
-    <p class="time-note">12/26 기준 집계</p>
+    <p class="time-note">1/1 기준 집계</p>
   </header>
   <main class="hub" id="main-content">
     <h2 class="hub-h" id="hub-live-h">지금 살 수 있는 시리얼 딜</h2>
@@ -122,7 +122,9 @@ function ssInapp(){return /KAKAOTALK/i.test(navigator.userAgent||'');}if(ssInapp
 var slot=document.getElementById('home-banner');
 if(slot&&(navigator.userAgent||'').indexOf('SsantimeApp')>=0){slot.hidden=true;}
 ssFillTimes();
-var grid=document.getElementById('deal-grid');if(!grid)return;
+var guideAlert=document.getElementById('guide-app-alert');
+if(guideAlert&&(navigator.userAgent||'').indexOf('SsantimeApp')>=0){guideAlert.hidden=false;ssGa('keyword_cta_show',{placement:'price_guide',target:'app'});guideAlert.addEventListener('click',function(){ssGa('keyword_cta_click',{placement:'price_guide',target:'app'});});}
+var grid=document.getElementById('deal-grid');if(!grid){if(document.querySelector('.price-guide')){ssFavInit();ssFavBind();ssScrollDepth();}return;}
 var cards=[].slice.call(grid.querySelectorAll('.card'));
 var origin=cards.slice();
 var now=document.querySelector('[data-now]');
@@ -199,9 +201,12 @@ function loadRest(cb){
 function num(c,k){return parseFloat(c.getAttribute(k))||0;}
 function relScore(c,q,qns){
   var t=c.getAttribute('data-title')||'',s=c.getAttribute('data-search')||'';
+  if(c.hasAttribute('data-part')&&/(^| )(노트북|게이밍모니터|모니터|laptop|notebook|monitor)($| )/.test(q)&&!/받침|거치|필름|케이스|조명|파우치|스탠드|쿨러|모니터암|가방|충전기|어댑터|스크린바|스피커|쿨링패드|백팩|슬리브|키스킨|케이블|배터리|메모리|도킹|모니터 암|(?:^| )램(?: |$)|포터블|액정 보호/.test(q))return 0;
+  var model=c.getAttribute('data-model');  if(model&&q.split(/\s+/).some(function(w){return /[a-z]/.test(w)&&(w.match(/\d/g)||[]).length>=3&&model!==w&&(model.indexOf(w)>=0||w.indexOf(model)>=0);}))return 0;
   if(t.lastIndexOf(q,0)===0)return 3;
   if(t.indexOf(q)>-1||(qns&&t.indexOf(qns)>-1))return 2;
   if(s.indexOf(q)>-1||(qns&&s.indexOf(qns)>-1))return 1;
+  if(c.hasAttribute('data-device')&&q.split(/\s+/).every(function(w){return s.indexOf(w)>=0;}))return 1;
   return 0;
 }
 function hl(el,q){var t=el.textContent;if(!q){el.textContent=t;return;}var i=t.toLowerCase().indexOf(q);if(i<0){el.textContent=t;return;}function e(s){return s.replace(/[&<>]/g,function(c){return c==='&'?'&amp;':c==='<'?'&lt;':'&gt;';});}el.innerHTML=e(t.slice(0,i))+'<mark>'+e(t.slice(i,i+q.length))+'</mark>'+e(t.slice(i+q.length));}
