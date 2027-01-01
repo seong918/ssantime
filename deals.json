@@ -1,5 +1,43 @@
 [
   {
+    "deal_id": "a712f427c885",
+    "title": "[카카오] DOXX 인산철 고속충전 보조배터리 1만/2만mAh (19,800원~/무료)",
+    "deal_total": 19800,
+    "shipping_known": true,
+    "shipping_fee": 0,
+    "lprice": 29900,
+    "gap": 10100,
+    "mall_name": null,
+    "buy_url": "https://store.kakao.com/miwhole/products/832778272",
+    "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=120&&no=760021",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_6233948/62339489524.1.jpg?type=f300",
+    "created_iso": "2027-01-01T09:23:49.220815+00:00",
+    "naver_url": null,
+    "naver_product_id": "62339489524",
+    "buy_url_orig": "",
+    "price_label": "",
+    "discount_guide": "※ 1/1 17:00 ~ 1/4 23:59까지 톡딜가 19,800원~ 한정할인",
+    "product_summary": "DOXX 리튬 인산철 고속충전 보조배터리로, 1만mAh와 2만mAh 두 가지 용량입니다.\n1만mAh 모델은 32.5Wh, 무게 231g, 두께 17mm입니다.\n2만mAh 모델은 65Wh, 무게 360g, 두께 28mm입니다.\nKC 안전인증과 중국 CCC 인증을 받은 제품입니다.",
+    "source_site": "ppomppu",
+    "category": "기타",
+    "category_bucket": "전자",
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [],
+    "tags": [
+      "DOXX",
+      "인산철 보조배터리",
+      "리튬인산철",
+      "LFP",
+      "고속충전",
+      "보조배터리",
+      "10000mAh",
+      "20000mAh",
+      "기내반입",
+      "CCC인증"
+    ]
+  },
+  {
     "deal_id": "2410a33b03a0",
     "title": "[쿠팡] LG전자 24인치 FHD IPS 100Hz 모니터 24MS500",
     "deal_total": 122280,
@@ -8374,7 +8412,7 @@
     "category": "가전/가구",
     "category_bucket": "전자",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "홈리아",
@@ -8411,7 +8449,7 @@
     "category": "식품/건강",
     "category_bucket": "식품",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [
       "https://store.kakao.com/home/pcms/documents/7ea6ef0beba8421194d42514cfdddb9c"
     ],
