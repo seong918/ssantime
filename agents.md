@@ -6,7 +6,7 @@
 
 Streamable HTTP MCP endpoint: https://ssantime-mcp-721130909189.asia-northeast3.run.app/mcp
 
-원격 MCP는 한국 IP만 허용합니다. 403이면 자동 재시도하지 마세요. 429이면 Retry-After를 따르세요.
+국내외에서 연결할 수 있는 공개 상품 조회 전용 서버입니다. 403이면 자동 재시도하지 마세요. 429이면 Retry-After를 따르세요.
 
 - GET /agents/deals.json 으로 전체 제휴 상품을 읽고 deals 배열에서 상품명, 규격, 판매처, 카테고리를 비교하세요.
 - JSON이 열리지 않으면 /agents/deals.txt 에서 같은 상품을 한 줄씩 읽으세요. 최신 목록을 확인하지 못하면 과거 참고 가격으로만 안내하세요.
