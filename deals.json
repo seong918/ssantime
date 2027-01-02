@@ -1,5 +1,40 @@
 [
   {
+    "deal_id": "b6ddb6a4b322",
+    "title": "[롯데온] 미시간 남성 쉐르파 자켓 (16,900원/무료)",
+    "deal_total": 16900,
+    "shipping_known": true,
+    "shipping_fee": 0,
+    "lprice": 23610,
+    "gap": 6710,
+    "mall_name": "네이버",
+    "buy_url": "https://www.lotteon.com/product/LO2844247887",
+    "source_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&page=1&divpage=120&&no=760166",
+    "image_src_url": "https://shopping-phinf.pstatic.net/main_5296550/52965502826.20261125093701.jpg?type=f300",
+    "created_iso": "2027-01-02T14:41:40.444779+00:00",
+    "naver_url": "https://search.shopping.naver.com/catalog/52965502826",
+    "naver_product_id": "52965502826",
+    "buy_url_orig": "",
+    "price_label": "",
+    "discount_guide": null,
+    "product_summary": "미시간 남성 쉐르파 자켓입니다.\n1벌에 16,900원이며 무료배송입니다.\n선택 가능한 사이즈는 100, 105 두 가지입니다.",
+    "source_site": "ppomppu",
+    "category": "의류/잡화",
+    "category_bucket": "패션",
+    "is_end": false,
+    "is_expired": false,
+    "coupon_urls": [],
+    "tags": [
+      "미시간",
+      "MICHIGAN",
+      "쉐르파 자켓",
+      "셰르파 재킷",
+      "남성 자켓",
+      "남성 아우터",
+      "남성 쉐르파"
+    ]
+  },
+  {
     "deal_id": "40b8b5985913",
     "title": "[G마켓] 케라시스 퍼퓸 샴푸/린스 3종 1L 3개 (12,900원/무료배송)",
     "deal_total": 12900,
@@ -8065,7 +8100,7 @@
     "category": "생활/식품",
     "category_bucket": "식품",
     "is_end": true,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "듀록",
@@ -8102,7 +8137,7 @@
     "category": "패션/의류",
     "category_bucket": "패션",
     "is_end": true,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "젝시믹스",
@@ -8138,7 +8173,7 @@
     "category": "생활/식품",
     "category_bucket": "패션",
     "is_end": false,
-    "is_expired": false,
+    "is_expired": true,
     "coupon_urls": [],
     "tags": [
       "큐디즈",
